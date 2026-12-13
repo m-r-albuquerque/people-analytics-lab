@@ -1,4 +1,4 @@
-id_respondente,campus,operacao,modo_trabalho,tempo_casa_meses,nota_liderança,nota_reconhecimento,nota_desenvolvimento,nota_bem-estar,nota_pertencimento
+id_respondente,campus,operacao,modo_trabalho,tempo_casa_meses,nota_lideranca,nota_reconhecimento,nota_desenvolvimento,nota_bem_estar,nota_pertencimento
 R00001,São Paulo,Vendas,presencial,32,4,5,3,2,4
 R00002,Natal,Atendimento,presencial,72,4,4,5,3,3
 R00003,São Paulo,Atendimento,híbrido,98,4,2,3,4,4

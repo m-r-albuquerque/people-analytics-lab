@@ -12,7 +12,7 @@ random.seed(42)
 CAMPI = ["Natal", "São Paulo", "Curitiba", "Belo Horizonte"]
 OPERACOES = ["Atendimento", "Suporte técnico", "Vendas", "Back office"]
 MODOS = ["presencial", "remoto", "híbrido"]
-BLOCOS = ["liderança", "reconhecimento", "desenvolvimento", "bem-estar", "pertencimento"]
+BLOCOS = ["lideranca", "reconhecimento", "desenvolvimento", "bem_estar", "pertencimento"]
 
 N = 6000
 
