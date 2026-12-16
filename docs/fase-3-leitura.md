@@ -1,0 +1,65 @@
+# Fase 3 — leitura executiva: experiência e comportamento no mesmo painel
+
+Transformei o diagnóstico das fases 1 e 2 em um modelo analítico único:
+duas tabelas fato — admissões e respondentes do listening — ligadas às
+mesmas dimensões de campus, modo de trabalho e operação. É essa
+conformação que permite colocar, campus a campus, o que as pessoas
+diziam da experiência ao lado do que as coortes mostraram do
+comportamento, sem juntar planilhas na mão.
+
+## Decisões de desenho
+
+- **Censura como regra do modelo, não do gráfico.** As flags de janela
+  completa (30/60/90/180 dias) nascem no mart SQL e filtram todas as
+  medidas de saída. Nenhuma safra recente parece reter mais só por não
+  ter tido tempo de sair — o cuidado metodológico da fase 2 virou
+  estrutura, não lembrança de quem monta o visual.
+- **Normalização antes do modelo.** O modo de trabalho vinha grafado de
+  um jeito no listening e de outro nas admissões; o mart padroniza
+  antes de conformar a dimensão, senão o cruzamento quebra em dois
+  valores para o mesmo conceito.
+- **Medidas versionadas.** As medidas DAX ficam em arquivo no
+  repositório, legíveis e revisáveis, em vez de escondidas dentro de um
+  binário. A definição de cada indicador — saída até 90 dias, retenção,
+  percentual favorável, margem de erro — pode ser auditada linha a linha.
+- **Painel em Streamlit, modelo pensado para Power BI.** O desenho é o
+  de um modelo estrela clássico de BI; a renderização foi feita em
+  Streamlit sobre o mesmo mart, por restrição prática da máquina de
+  trabalho. Trocar a camada de apresentação não muda nenhuma definição:
+  as medidas e os cortes são os mesmos.
+
+## Conferência
+
+Um painel só vale se reproduz a análise que o originou. Recalculei os
+números a partir das bases e eles batem com a leitura da fase 2:
+saída até 90 dias de 28,6% no presencial, 21,1% no híbrido e 19,9% no
+remoto; Natal com 28,2% contra 22,8% de São Paulo; faixa salarial até
+R$ 1.900 com 30,2% contra 22,9% acima dela; retenção geral de 75,3%
+em 90 dias.
+
+## O que o painel mostra
+
+- **Visão geral:** os indicadores que resumem a empresa fictícia —
+  admissões, retenção e saída em 90 dias, o gap entre presencial e
+  remoto e o clima médio do listening.
+- **Saída até 90 dias** por modo, campus e faixa salarial, com
+  intervalos de confiança de 95% e evolução por safra mensal: a
+  incerteza fica visível em vez de escondida atrás de um percentual
+  seco.
+- **Sobrevivência:** curvas de Kaplan-Meier por modo ou campus, com a
+  retenção em 30/60/90/180/365 dias — onde exatamente a curva do
+  presencial se descola das demais.
+- **Listening:** mapa de calor campus × bloco de perguntas, com
+  percentual favorável e margem de erro por campus.
+- **Listening × coortes:** cada campus como um ponto — experiência de
+  um lado, saída precoce do outro. Com apenas quatro campi, esse
+  cruzamento é leitura de padrão, não prova estatística, e o painel
+  declara essa ressalva na própria tela.
+
+## O que isso sugere
+
+A fase 1 ouviu onde a experiência era mais frágil; a fase 2 mediu onde
+a saída precoce se concentrava. A fase 3 coloca as duas leituras no
+mesmo modelo, com as mesmas dimensões e as mesmas regras — que é a
+condição para, nas fases seguintes, pontuar risco, mapear território e
+governar metas sem reconstruir a base a cada pergunta nova.

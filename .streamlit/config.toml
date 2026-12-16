@@ -1,0 +1,10 @@
+# Tema escuro do painel (fase 3) — sem isto o Streamlit usa o tema
+# claro padrão e escurece captions, abas inativas e tabelas sobre o
+# fundo azul-marinho do painel.
+[theme]
+base = "dark"
+primaryColor = "#C9A227"
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#111C30"
+textColor = "#F2F5FA"
+font = "sans serif"
