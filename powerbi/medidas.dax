@@ -1,0 +1,42 @@
+// Fase 3 — medidas DAX (colar uma a uma no Power BI Desktop)
+// Regra do modelo: saída/retenção sempre filtram janela_completa_90,
+// para nenhuma safra recente parecer reter mais por falta de observação.
+
+Admissoes = COUNTROWS ( fato_admissoes )
+
+Base 90 dias =
+CALCULATE ( [Admissoes], fato_admissoes[janela_completa_90] = TRUE () )
+
+Saidas ate 90 dias =
+CALCULATE (
+    [Admissoes],
+    fato_admissoes[janela_completa_90] = TRUE (),
+    fato_admissoes[dias_ate_saida] <= 90
+)
+
+Saida ate 90 dias % =
+DIVIDE ( [Saidas ate 90 dias], [Base 90 dias] )
+
+Retencao 90 dias % = 1 - [Saida ate 90 dias %]
+
+// Diferença do corte atual para o geral, em pontos percentuais
+Saida 90 vs geral (pp) =
+VAR geral =
+    CALCULATE ( [Saida ate 90 dias %], ALL ( dim_campus ), ALL ( dim_modo_trabalho ), ALL ( dim_operacao ) )
+RETURN
+    ( [Saida ate 90 dias %] - geral ) * 100
+
+Respondentes = COUNTROWS ( fato_respondentes )
+
+Favoravel bem-estar % =
+DIVIDE (
+    CALCULATE ( [Respondentes], fato_respondentes[nota_bem_estar] >= 4 ),
+    [Respondentes]
+)
+
+// Margem de erro da proporção, IC 95% (mesma fórmula do mart da fase 1)
+Margem de erro (pp) =
+VAR p = [Favoravel bem-estar %]
+VAR n = [Respondentes]
+RETURN
+    IF ( n > 0, 100 * 1.96 * SQRT ( p * ( 1 - p ) / n ) )
