@@ -1,0 +1,188 @@
+unidade_id,unidade,nivel,unidade_pai_id,diretoria,area,campus,papel_gestor,titular_codigo,headcount,modo_predominante,salario_mensal_sintetico,bonus_alvo_pct,dado_sintetico
+EMP,Empresa,Empresa,,Empresa,Empresa,Todos,Presidência,GES-001,3774,—,,,sim
+DOP,Diretoria de Operações,Diretoria,EMP,Diretoria de Operações,—,Todos,Diretor(a) de Operações,GES-002,2764,—,28511.92,40.0,sim
+DCO,Diretoria Comercial,Diretoria,EMP,Diretoria Comercial,—,Todos,Diretor(a) Comercial,GES-003,722,—,26252.83,40.0,sim
+DPC,Diretoria de Pessoas e Cultura,Diretoria,EMP,Diretoria de Pessoas e Cultura,—,Todos,Diretor(a) de Pessoas e Cultura,GES-004,116,—,29260.76,40.0,sim
+DTD,Diretoria de Tecnologia e Dados,Diretoria,EMP,Diretoria de Tecnologia e Dados,—,Todos,Diretor(a) de Tecnologia e Dados,GES-005,172,—,29580.15,40.0,sim
+ATE,Atendimento,Área,DOP,Diretoria de Operações,Atendimento,Todos,Gerente executivo(a) de Atendimento,GES-006,1680,Presencial,18541.7,35.0,sim
+ATE-NAT,Atendimento — Natal,Gerência,ATE,Diretoria de Operações,Atendimento,Natal,Gerente de Atendimento (Natal),GES-007,570,Presencial,13828.04,30.0,sim
+ATE-NAT-C1,Atendimento — Natal · Coordenação 1,Coordenação,ATE-NAT,Diretoria de Operações,Atendimento,Natal,Coordenador(a) de Atendimento (Natal),GES-008,190,Presencial,9572.87,20.0,sim
+ATE-NAT-C1-E1,Atendimento — Natal · Equipe 1.1,Equipe,ATE-NAT-C1,Diretoria de Operações,Atendimento,Natal,Supervisão de equipe,,95,Presencial,,,sim
+ATE-NAT-C1-E2,Atendimento — Natal · Equipe 1.2,Equipe,ATE-NAT-C1,Diretoria de Operações,Atendimento,Natal,Supervisão de equipe,,95,Presencial,,,sim
+ATE-NAT-C2,Atendimento — Natal · Coordenação 2,Coordenação,ATE-NAT,Diretoria de Operações,Atendimento,Natal,Coordenador(a) de Atendimento (Natal),GES-009,190,Presencial,9319.74,20.0,sim
+ATE-NAT-C2-E1,Atendimento — Natal · Equipe 2.1,Equipe,ATE-NAT-C2,Diretoria de Operações,Atendimento,Natal,Supervisão de equipe,,95,Presencial,,,sim
+ATE-NAT-C2-E2,Atendimento — Natal · Equipe 2.2,Equipe,ATE-NAT-C2,Diretoria de Operações,Atendimento,Natal,Supervisão de equipe,,95,Presencial,,,sim
+ATE-NAT-C3,Atendimento — Natal · Coordenação 3,Coordenação,ATE-NAT,Diretoria de Operações,Atendimento,Natal,Coordenador(a) de Atendimento (Natal),GES-010,190,Presencial,9490.42,20.0,sim
+ATE-NAT-C3-E1,Atendimento — Natal · Equipe 3.1,Equipe,ATE-NAT-C3,Diretoria de Operações,Atendimento,Natal,Supervisão de equipe,,95,Presencial,,,sim
+ATE-NAT-C3-E2,Atendimento — Natal · Equipe 3.2,Equipe,ATE-NAT-C3,Diretoria de Operações,Atendimento,Natal,Supervisão de equipe,,95,Presencial,,,sim
+ATE-SAO,Atendimento — São Paulo,Gerência,ATE,Diretoria de Operações,Atendimento,São Paulo,Gerente de Atendimento (São Paulo),GES-011,486,Presencial,14232.26,30.0,sim
+ATE-SAO-C1,Atendimento — São Paulo · Coordenação 1,Coordenação,ATE-SAO,Diretoria de Operações,Atendimento,São Paulo,Coordenador(a) de Atendimento (São Paulo),GES-012,162,Presencial,10001.26,20.0,sim
+ATE-SAO-C1-E1,Atendimento — São Paulo · Equipe 1.1,Equipe,ATE-SAO-C1,Diretoria de Operações,Atendimento,São Paulo,Supervisão de equipe,,81,Presencial,,,sim
+ATE-SAO-C1-E2,Atendimento — São Paulo · Equipe 1.2,Equipe,ATE-SAO-C1,Diretoria de Operações,Atendimento,São Paulo,Supervisão de equipe,,81,Presencial,,,sim
+ATE-SAO-C2,Atendimento — São Paulo · Coordenação 2,Coordenação,ATE-SAO,Diretoria de Operações,Atendimento,São Paulo,Coordenador(a) de Atendimento (São Paulo),GES-013,162,Presencial,9943.34,20.0,sim
+ATE-SAO-C2-E1,Atendimento — São Paulo · Equipe 2.1,Equipe,ATE-SAO-C2,Diretoria de Operações,Atendimento,São Paulo,Supervisão de equipe,,81,Presencial,,,sim
+ATE-SAO-C2-E2,Atendimento — São Paulo · Equipe 2.2,Equipe,ATE-SAO-C2,Diretoria de Operações,Atendimento,São Paulo,Supervisão de equipe,,81,Presencial,,,sim
+ATE-SAO-C3,Atendimento — São Paulo · Coordenação 3,Coordenação,ATE-SAO,Diretoria de Operações,Atendimento,São Paulo,Coordenador(a) de Atendimento (São Paulo),GES-014,162,Presencial,9537.64,20.0,sim
+ATE-SAO-C3-E1,Atendimento — São Paulo · Equipe 3.1,Equipe,ATE-SAO-C3,Diretoria de Operações,Atendimento,São Paulo,Supervisão de equipe,,81,Presencial,,,sim
+ATE-SAO-C3-E2,Atendimento — São Paulo · Equipe 3.2,Equipe,ATE-SAO-C3,Diretoria de Operações,Atendimento,São Paulo,Supervisão de equipe,,81,Presencial,,,sim
+ATE-CWB,Atendimento — Curitiba,Gerência,ATE,Diretoria de Operações,Atendimento,Curitiba,Gerente de Atendimento (Curitiba),GES-015,336,Presencial,16014.52,30.0,sim
+ATE-CWB-C1,Atendimento — Curitiba · Coordenação 1,Coordenação,ATE-CWB,Diretoria de Operações,Atendimento,Curitiba,Coordenador(a) de Atendimento (Curitiba),GES-016,112,Presencial,9766.48,20.0,sim
+ATE-CWB-C1-E1,Atendimento — Curitiba · Equipe 1.1,Equipe,ATE-CWB-C1,Diretoria de Operações,Atendimento,Curitiba,Supervisão de equipe,,56,Presencial,,,sim
+ATE-CWB-C1-E2,Atendimento — Curitiba · Equipe 1.2,Equipe,ATE-CWB-C1,Diretoria de Operações,Atendimento,Curitiba,Supervisão de equipe,,56,Presencial,,,sim
+ATE-CWB-C2,Atendimento — Curitiba · Coordenação 2,Coordenação,ATE-CWB,Diretoria de Operações,Atendimento,Curitiba,Coordenador(a) de Atendimento (Curitiba),GES-017,112,Presencial,9010.2,20.0,sim
+ATE-CWB-C2-E1,Atendimento — Curitiba · Equipe 2.1,Equipe,ATE-CWB-C2,Diretoria de Operações,Atendimento,Curitiba,Supervisão de equipe,,56,Presencial,,,sim
+ATE-CWB-C2-E2,Atendimento — Curitiba · Equipe 2.2,Equipe,ATE-CWB-C2,Diretoria de Operações,Atendimento,Curitiba,Supervisão de equipe,,56,Presencial,,,sim
+ATE-CWB-C3,Atendimento — Curitiba · Coordenação 3,Coordenação,ATE-CWB,Diretoria de Operações,Atendimento,Curitiba,Coordenador(a) de Atendimento (Curitiba),GES-018,112,Presencial,9710.19,20.0,sim
+ATE-CWB-C3-E1,Atendimento — Curitiba · Equipe 3.1,Equipe,ATE-CWB-C3,Diretoria de Operações,Atendimento,Curitiba,Supervisão de equipe,,56,Presencial,,,sim
+ATE-CWB-C3-E2,Atendimento — Curitiba · Equipe 3.2,Equipe,ATE-CWB-C3,Diretoria de Operações,Atendimento,Curitiba,Supervisão de equipe,,56,Presencial,,,sim
+ATE-BHZ,Atendimento — Belo Horizonte,Gerência,ATE,Diretoria de Operações,Atendimento,Belo Horizonte,Gerente de Atendimento (Belo Horizonte),GES-019,288,Presencial,14137.01,30.0,sim
+ATE-BHZ-C1,Atendimento — Belo Horizonte · Coordenação 1,Coordenação,ATE-BHZ,Diretoria de Operações,Atendimento,Belo Horizonte,Coordenador(a) de Atendimento (Belo Horizonte),GES-020,96,Presencial,10000.72,20.0,sim
+ATE-BHZ-C1-E1,Atendimento — Belo Horizonte · Equipe 1.1,Equipe,ATE-BHZ-C1,Diretoria de Operações,Atendimento,Belo Horizonte,Supervisão de equipe,,48,Presencial,,,sim
+ATE-BHZ-C1-E2,Atendimento — Belo Horizonte · Equipe 1.2,Equipe,ATE-BHZ-C1,Diretoria de Operações,Atendimento,Belo Horizonte,Supervisão de equipe,,48,Presencial,,,sim
+ATE-BHZ-C2,Atendimento — Belo Horizonte · Coordenação 2,Coordenação,ATE-BHZ,Diretoria de Operações,Atendimento,Belo Horizonte,Coordenador(a) de Atendimento (Belo Horizonte),GES-021,96,Presencial,9471.54,20.0,sim
+ATE-BHZ-C2-E1,Atendimento — Belo Horizonte · Equipe 2.1,Equipe,ATE-BHZ-C2,Diretoria de Operações,Atendimento,Belo Horizonte,Supervisão de equipe,,48,Presencial,,,sim
+ATE-BHZ-C2-E2,Atendimento — Belo Horizonte · Equipe 2.2,Equipe,ATE-BHZ-C2,Diretoria de Operações,Atendimento,Belo Horizonte,Supervisão de equipe,,48,Presencial,,,sim
+ATE-BHZ-C3,Atendimento — Belo Horizonte · Coordenação 3,Coordenação,ATE-BHZ,Diretoria de Operações,Atendimento,Belo Horizonte,Coordenador(a) de Atendimento (Belo Horizonte),GES-022,96,Presencial,9394.63,20.0,sim
+ATE-BHZ-C3-E1,Atendimento — Belo Horizonte · Equipe 3.1,Equipe,ATE-BHZ-C3,Diretoria de Operações,Atendimento,Belo Horizonte,Supervisão de equipe,,48,Presencial,,,sim
+ATE-BHZ-C3-E2,Atendimento — Belo Horizonte · Equipe 3.2,Equipe,ATE-BHZ-C3,Diretoria de Operações,Atendimento,Belo Horizonte,Supervisão de equipe,,48,Presencial,,,sim
+VEN,Vendas,Área,DCO,Diretoria Comercial,Vendas,Todos,Gerente executivo(a) de Vendas,GES-023,722,Híbrido,20142.03,35.0,sim
+VEN-NAT,Vendas — Natal,Gerência,VEN,Diretoria Comercial,Vendas,Natal,Gerente de Vendas (Natal),GES-024,246,Híbrido,16100.29,30.0,sim
+VEN-NAT-C1,Vendas — Natal · Coordenação 1,Coordenação,VEN-NAT,Diretoria Comercial,Vendas,Natal,Coordenador(a) de Vendas (Natal),GES-025,82,Híbrido,9411.92,20.0,sim
+VEN-NAT-C1-E1,Vendas — Natal · Equipe 1.1,Equipe,VEN-NAT-C1,Diretoria Comercial,Vendas,Natal,Supervisão de equipe,,41,Híbrido,,,sim
+VEN-NAT-C1-E2,Vendas — Natal · Equipe 1.2,Equipe,VEN-NAT-C1,Diretoria Comercial,Vendas,Natal,Supervisão de equipe,,41,Híbrido,,,sim
+VEN-NAT-C2,Vendas — Natal · Coordenação 2,Coordenação,VEN-NAT,Diretoria Comercial,Vendas,Natal,Coordenador(a) de Vendas (Natal),GES-026,82,Híbrido,9255.85,20.0,sim
+VEN-NAT-C2-E1,Vendas — Natal · Equipe 2.1,Equipe,VEN-NAT-C2,Diretoria Comercial,Vendas,Natal,Supervisão de equipe,,41,Híbrido,,,sim
+VEN-NAT-C2-E2,Vendas — Natal · Equipe 2.2,Equipe,VEN-NAT-C2,Diretoria Comercial,Vendas,Natal,Supervisão de equipe,,41,Híbrido,,,sim
+VEN-NAT-C3,Vendas — Natal · Coordenação 3,Coordenação,VEN-NAT,Diretoria Comercial,Vendas,Natal,Coordenador(a) de Vendas (Natal),GES-027,82,Híbrido,9299.28,20.0,sim
+VEN-NAT-C3-E1,Vendas — Natal · Equipe 3.1,Equipe,VEN-NAT-C3,Diretoria Comercial,Vendas,Natal,Supervisão de equipe,,41,Híbrido,,,sim
+VEN-NAT-C3-E2,Vendas — Natal · Equipe 3.2,Equipe,VEN-NAT-C3,Diretoria Comercial,Vendas,Natal,Supervisão de equipe,,41,Híbrido,,,sim
+VEN-SAO,Vendas — São Paulo,Gerência,VEN,Diretoria Comercial,Vendas,São Paulo,Gerente de Vendas (São Paulo),GES-028,208,Híbrido,15479.08,30.0,sim
+VEN-SAO-C1,Vendas — São Paulo · Coordenação 1,Coordenação,VEN-SAO,Diretoria Comercial,Vendas,São Paulo,Coordenador(a) de Vendas (São Paulo),GES-029,104,Híbrido,9708.3,20.0,sim
+VEN-SAO-C1-E1,Vendas — São Paulo · Equipe 1.1,Equipe,VEN-SAO-C1,Diretoria Comercial,Vendas,São Paulo,Supervisão de equipe,,52,Híbrido,,,sim
+VEN-SAO-C1-E2,Vendas — São Paulo · Equipe 1.2,Equipe,VEN-SAO-C1,Diretoria Comercial,Vendas,São Paulo,Supervisão de equipe,,52,Híbrido,,,sim
+VEN-SAO-C2,Vendas — São Paulo · Coordenação 2,Coordenação,VEN-SAO,Diretoria Comercial,Vendas,São Paulo,Coordenador(a) de Vendas (São Paulo),GES-030,104,Híbrido,9735.26,20.0,sim
+VEN-SAO-C2-E1,Vendas — São Paulo · Equipe 2.1,Equipe,VEN-SAO-C2,Diretoria Comercial,Vendas,São Paulo,Supervisão de equipe,,52,Híbrido,,,sim
+VEN-SAO-C2-E2,Vendas — São Paulo · Equipe 2.2,Equipe,VEN-SAO-C2,Diretoria Comercial,Vendas,São Paulo,Supervisão de equipe,,52,Híbrido,,,sim
+VEN-CWB,Vendas — Curitiba,Gerência,VEN,Diretoria Comercial,Vendas,Curitiba,Gerente de Vendas (Curitiba),GES-031,144,Híbrido,15387.74,30.0,sim
+VEN-CWB-C1,Vendas — Curitiba · Coordenação 1,Coordenação,VEN-CWB,Diretoria Comercial,Vendas,Curitiba,Coordenador(a) de Vendas (Curitiba),GES-032,72,Híbrido,10720.74,20.0,sim
+VEN-CWB-C1-E1,Vendas — Curitiba · Equipe 1.1,Equipe,VEN-CWB-C1,Diretoria Comercial,Vendas,Curitiba,Supervisão de equipe,,36,Híbrido,,,sim
+VEN-CWB-C1-E2,Vendas — Curitiba · Equipe 1.2,Equipe,VEN-CWB-C1,Diretoria Comercial,Vendas,Curitiba,Supervisão de equipe,,36,Híbrido,,,sim
+VEN-CWB-C2,Vendas — Curitiba · Coordenação 2,Coordenação,VEN-CWB,Diretoria Comercial,Vendas,Curitiba,Coordenador(a) de Vendas (Curitiba),GES-033,72,Híbrido,9268.34,20.0,sim
+VEN-CWB-C2-E1,Vendas — Curitiba · Equipe 2.1,Equipe,VEN-CWB-C2,Diretoria Comercial,Vendas,Curitiba,Supervisão de equipe,,36,Híbrido,,,sim
+VEN-CWB-C2-E2,Vendas — Curitiba · Equipe 2.2,Equipe,VEN-CWB-C2,Diretoria Comercial,Vendas,Curitiba,Supervisão de equipe,,36,Híbrido,,,sim
+VEN-BHZ,Vendas — Belo Horizonte,Gerência,VEN,Diretoria Comercial,Vendas,Belo Horizonte,Gerente de Vendas (Belo Horizonte),GES-034,124,Híbrido,14538.98,30.0,sim
+VEN-BHZ-C1,Vendas — Belo Horizonte · Coordenação 1,Coordenação,VEN-BHZ,Diretoria Comercial,Vendas,Belo Horizonte,Coordenador(a) de Vendas (Belo Horizonte),GES-035,62,Híbrido,9036.15,20.0,sim
+VEN-BHZ-C1-E1,Vendas — Belo Horizonte · Equipe 1.1,Equipe,VEN-BHZ-C1,Diretoria Comercial,Vendas,Belo Horizonte,Supervisão de equipe,,31,Híbrido,,,sim
+VEN-BHZ-C1-E2,Vendas — Belo Horizonte · Equipe 1.2,Equipe,VEN-BHZ-C1,Diretoria Comercial,Vendas,Belo Horizonte,Supervisão de equipe,,31,Híbrido,,,sim
+VEN-BHZ-C2,Vendas — Belo Horizonte · Coordenação 2,Coordenação,VEN-BHZ,Diretoria Comercial,Vendas,Belo Horizonte,Coordenador(a) de Vendas (Belo Horizonte),GES-036,62,Híbrido,9851.11,20.0,sim
+VEN-BHZ-C2-E1,Vendas — Belo Horizonte · Equipe 2.1,Equipe,VEN-BHZ-C2,Diretoria Comercial,Vendas,Belo Horizonte,Supervisão de equipe,,31,Híbrido,,,sim
+VEN-BHZ-C2-E2,Vendas — Belo Horizonte · Equipe 2.2,Equipe,VEN-BHZ-C2,Diretoria Comercial,Vendas,Belo Horizonte,Supervisão de equipe,,31,Híbrido,,,sim
+SUP,Suporte técnico,Área,DOP,Diretoria de Operações,Suporte técnico,Todos,Gerente executivo(a) de Suporte técnico,GES-037,604,Híbrido,22422.51,35.0,sim
+SUP-NAT,Suporte técnico — Natal,Gerência,SUP,Diretoria de Operações,Suporte técnico,Natal,Gerente de Suporte técnico (Natal),GES-038,204,Híbrido,14897.45,30.0,sim
+SUP-NAT-C1,Suporte técnico — Natal · Coordenação 1,Coordenação,SUP-NAT,Diretoria de Operações,Suporte técnico,Natal,Coordenador(a) de Suporte técnico (Natal),GES-039,102,Híbrido,9021.11,20.0,sim
+SUP-NAT-C1-E1,Suporte técnico — Natal · Equipe 1.1,Equipe,SUP-NAT-C1,Diretoria de Operações,Suporte técnico,Natal,Supervisão de equipe,,51,Híbrido,,,sim
+SUP-NAT-C1-E2,Suporte técnico — Natal · Equipe 1.2,Equipe,SUP-NAT-C1,Diretoria de Operações,Suporte técnico,Natal,Supervisão de equipe,,51,Híbrido,,,sim
+SUP-NAT-C2,Suporte técnico — Natal · Coordenação 2,Coordenação,SUP-NAT,Diretoria de Operações,Suporte técnico,Natal,Coordenador(a) de Suporte técnico (Natal),GES-040,102,Híbrido,9030.05,20.0,sim
+SUP-NAT-C2-E1,Suporte técnico — Natal · Equipe 2.1,Equipe,SUP-NAT-C2,Diretoria de Operações,Suporte técnico,Natal,Supervisão de equipe,,51,Híbrido,,,sim
+SUP-NAT-C2-E2,Suporte técnico — Natal · Equipe 2.2,Equipe,SUP-NAT-C2,Diretoria de Operações,Suporte técnico,Natal,Supervisão de equipe,,51,Híbrido,,,sim
+SUP-SAO,Suporte técnico — São Paulo,Gerência,SUP,Diretoria de Operações,Suporte técnico,São Paulo,Gerente de Suporte técnico (São Paulo),GES-041,176,Híbrido,15585.53,30.0,sim
+SUP-SAO-C1,Suporte técnico — São Paulo · Coordenação 1,Coordenação,SUP-SAO,Diretoria de Operações,Suporte técnico,São Paulo,Coordenador(a) de Suporte técnico (São Paulo),GES-042,88,Híbrido,9923.65,20.0,sim
+SUP-SAO-C1-E1,Suporte técnico — São Paulo · Equipe 1.1,Equipe,SUP-SAO-C1,Diretoria de Operações,Suporte técnico,São Paulo,Supervisão de equipe,,44,Híbrido,,,sim
+SUP-SAO-C1-E2,Suporte técnico — São Paulo · Equipe 1.2,Equipe,SUP-SAO-C1,Diretoria de Operações,Suporte técnico,São Paulo,Supervisão de equipe,,44,Híbrido,,,sim
+SUP-SAO-C2,Suporte técnico — São Paulo · Coordenação 2,Coordenação,SUP-SAO,Diretoria de Operações,Suporte técnico,São Paulo,Coordenador(a) de Suporte técnico (São Paulo),GES-043,88,Híbrido,9809.6,20.0,sim
+SUP-SAO-C2-E1,Suporte técnico — São Paulo · Equipe 2.1,Equipe,SUP-SAO-C2,Diretoria de Operações,Suporte técnico,São Paulo,Supervisão de equipe,,44,Híbrido,,,sim
+SUP-SAO-C2-E2,Suporte técnico — São Paulo · Equipe 2.2,Equipe,SUP-SAO-C2,Diretoria de Operações,Suporte técnico,São Paulo,Supervisão de equipe,,44,Híbrido,,,sim
+SUP-CWB,Suporte técnico — Curitiba,Gerência,SUP,Diretoria de Operações,Suporte técnico,Curitiba,Gerente de Suporte técnico (Curitiba),GES-044,120,Híbrido,14401.04,30.0,sim
+SUP-CWB-C1,Suporte técnico — Curitiba · Coordenação 1,Coordenação,SUP-CWB,Diretoria de Operações,Suporte técnico,Curitiba,Coordenador(a) de Suporte técnico (Curitiba),GES-045,60,Híbrido,9632.33,20.0,sim
+SUP-CWB-C1-E1,Suporte técnico — Curitiba · Equipe 1.1,Equipe,SUP-CWB-C1,Diretoria de Operações,Suporte técnico,Curitiba,Supervisão de equipe,,30,Híbrido,,,sim
+SUP-CWB-C1-E2,Suporte técnico — Curitiba · Equipe 1.2,Equipe,SUP-CWB-C1,Diretoria de Operações,Suporte técnico,Curitiba,Supervisão de equipe,,30,Híbrido,,,sim
+SUP-CWB-C2,Suporte técnico — Curitiba · Coordenação 2,Coordenação,SUP-CWB,Diretoria de Operações,Suporte técnico,Curitiba,Coordenador(a) de Suporte técnico (Curitiba),GES-046,60,Híbrido,9566.51,20.0,sim
+SUP-CWB-C2-E1,Suporte técnico — Curitiba · Equipe 2.1,Equipe,SUP-CWB-C2,Diretoria de Operações,Suporte técnico,Curitiba,Supervisão de equipe,,30,Híbrido,,,sim
+SUP-CWB-C2-E2,Suporte técnico — Curitiba · Equipe 2.2,Equipe,SUP-CWB-C2,Diretoria de Operações,Suporte técnico,Curitiba,Supervisão de equipe,,30,Híbrido,,,sim
+SUP-BHZ,Suporte técnico — Belo Horizonte,Gerência,SUP,Diretoria de Operações,Suporte técnico,Belo Horizonte,Gerente de Suporte técnico (Belo Horizonte),GES-047,104,Híbrido,15196.82,30.0,sim
+SUP-BHZ-C1,Suporte técnico — Belo Horizonte · Coordenação 1,Coordenação,SUP-BHZ,Diretoria de Operações,Suporte técnico,Belo Horizonte,Coordenador(a) de Suporte técnico (Belo Horizonte),GES-048,52,Híbrido,9996.71,20.0,sim
+SUP-BHZ-C1-E1,Suporte técnico — Belo Horizonte · Equipe 1.1,Equipe,SUP-BHZ-C1,Diretoria de Operações,Suporte técnico,Belo Horizonte,Supervisão de equipe,,26,Híbrido,,,sim
+SUP-BHZ-C1-E2,Suporte técnico — Belo Horizonte · Equipe 1.2,Equipe,SUP-BHZ-C1,Diretoria de Operações,Suporte técnico,Belo Horizonte,Supervisão de equipe,,26,Híbrido,,,sim
+SUP-BHZ-C2,Suporte técnico — Belo Horizonte · Coordenação 2,Coordenação,SUP-BHZ,Diretoria de Operações,Suporte técnico,Belo Horizonte,Coordenador(a) de Suporte técnico (Belo Horizonte),GES-049,52,Híbrido,9627.45,20.0,sim
+SUP-BHZ-C2-E1,Suporte técnico — Belo Horizonte · Equipe 2.1,Equipe,SUP-BHZ-C2,Diretoria de Operações,Suporte técnico,Belo Horizonte,Supervisão de equipe,,26,Híbrido,,,sim
+SUP-BHZ-C2-E2,Suporte técnico — Belo Horizonte · Equipe 2.2,Equipe,SUP-BHZ-C2,Diretoria de Operações,Suporte técnico,Belo Horizonte,Supervisão de equipe,,26,Híbrido,,,sim
+BKO,Backoffice,Área,DOP,Diretoria de Operações,Backoffice,Todos,Gerente executivo(a) de Backoffice,GES-050,480,Remoto,21855.43,35.0,sim
+BKO-NAT,Backoffice — Natal,Gerência,BKO,Diretoria de Operações,Backoffice,Natal,Gerente de Backoffice (Natal),GES-051,164,Remoto,15060.82,30.0,sim
+BKO-NAT-C1,Backoffice — Natal · Coordenação 1,Coordenação,BKO-NAT,Diretoria de Operações,Backoffice,Natal,Coordenador(a) de Backoffice (Natal),GES-052,82,Remoto,9664.8,20.0,sim
+BKO-NAT-C1-E1,Backoffice — Natal · Equipe 1.1,Equipe,BKO-NAT-C1,Diretoria de Operações,Backoffice,Natal,Supervisão de equipe,,41,Remoto,,,sim
+BKO-NAT-C1-E2,Backoffice — Natal · Equipe 1.2,Equipe,BKO-NAT-C1,Diretoria de Operações,Backoffice,Natal,Supervisão de equipe,,41,Remoto,,,sim
+BKO-NAT-C2,Backoffice — Natal · Coordenação 2,Coordenação,BKO-NAT,Diretoria de Operações,Backoffice,Natal,Coordenador(a) de Backoffice (Natal),GES-053,82,Remoto,9859.83,20.0,sim
+BKO-NAT-C2-E1,Backoffice — Natal · Equipe 2.1,Equipe,BKO-NAT-C2,Diretoria de Operações,Backoffice,Natal,Supervisão de equipe,,41,Remoto,,,sim
+BKO-NAT-C2-E2,Backoffice — Natal · Equipe 2.2,Equipe,BKO-NAT-C2,Diretoria de Operações,Backoffice,Natal,Supervisão de equipe,,41,Remoto,,,sim
+BKO-SAO,Backoffice — São Paulo,Gerência,BKO,Diretoria de Operações,Backoffice,São Paulo,Gerente de Backoffice (São Paulo),GES-054,140,Remoto,13688.56,30.0,sim
+BKO-SAO-C1,Backoffice — São Paulo · Coordenação 1,Coordenação,BKO-SAO,Diretoria de Operações,Backoffice,São Paulo,Coordenador(a) de Backoffice (São Paulo),GES-055,70,Remoto,9317.79,20.0,sim
+BKO-SAO-C1-E1,Backoffice — São Paulo · Equipe 1.1,Equipe,BKO-SAO-C1,Diretoria de Operações,Backoffice,São Paulo,Supervisão de equipe,,35,Remoto,,,sim
+BKO-SAO-C1-E2,Backoffice — São Paulo · Equipe 1.2,Equipe,BKO-SAO-C1,Diretoria de Operações,Backoffice,São Paulo,Supervisão de equipe,,35,Remoto,,,sim
+BKO-SAO-C2,Backoffice — São Paulo · Coordenação 2,Coordenação,BKO-SAO,Diretoria de Operações,Backoffice,São Paulo,Coordenador(a) de Backoffice (São Paulo),GES-056,70,Remoto,9231.89,20.0,sim
+BKO-SAO-C2-E1,Backoffice — São Paulo · Equipe 2.1,Equipe,BKO-SAO-C2,Diretoria de Operações,Backoffice,São Paulo,Supervisão de equipe,,35,Remoto,,,sim
+BKO-SAO-C2-E2,Backoffice — São Paulo · Equipe 2.2,Equipe,BKO-SAO-C2,Diretoria de Operações,Backoffice,São Paulo,Supervisão de equipe,,35,Remoto,,,sim
+BKO-CWB,Backoffice — Curitiba,Gerência,BKO,Diretoria de Operações,Backoffice,Curitiba,Gerente de Backoffice (Curitiba),GES-057,96,Remoto,14425.01,30.0,sim
+BKO-CWB-C1,Backoffice — Curitiba · Coordenação 1,Coordenação,BKO-CWB,Diretoria de Operações,Backoffice,Curitiba,Coordenador(a) de Backoffice (Curitiba),GES-058,48,Remoto,9343.17,20.0,sim
+BKO-CWB-C1-E1,Backoffice — Curitiba · Equipe 1.1,Equipe,BKO-CWB-C1,Diretoria de Operações,Backoffice,Curitiba,Supervisão de equipe,,24,Remoto,,,sim
+BKO-CWB-C1-E2,Backoffice — Curitiba · Equipe 1.2,Equipe,BKO-CWB-C1,Diretoria de Operações,Backoffice,Curitiba,Supervisão de equipe,,24,Remoto,,,sim
+BKO-CWB-C2,Backoffice — Curitiba · Coordenação 2,Coordenação,BKO-CWB,Diretoria de Operações,Backoffice,Curitiba,Coordenador(a) de Backoffice (Curitiba),GES-059,48,Remoto,10352.12,20.0,sim
+BKO-CWB-C2-E1,Backoffice — Curitiba · Equipe 2.1,Equipe,BKO-CWB-C2,Diretoria de Operações,Backoffice,Curitiba,Supervisão de equipe,,24,Remoto,,,sim
+BKO-CWB-C2-E2,Backoffice — Curitiba · Equipe 2.2,Equipe,BKO-CWB-C2,Diretoria de Operações,Backoffice,Curitiba,Supervisão de equipe,,24,Remoto,,,sim
+BKO-BHZ,Backoffice — Belo Horizonte,Gerência,BKO,Diretoria de Operações,Backoffice,Belo Horizonte,Gerente de Backoffice (Belo Horizonte),GES-060,80,Remoto,14220.75,30.0,sim
+BKO-BHZ-C1,Backoffice — Belo Horizonte · Coordenação 1,Coordenação,BKO-BHZ,Diretoria de Operações,Backoffice,Belo Horizonte,Coordenador(a) de Backoffice (Belo Horizonte),GES-061,40,Remoto,10051.92,20.0,sim
+BKO-BHZ-C1-E1,Backoffice — Belo Horizonte · Equipe 1.1,Equipe,BKO-BHZ-C1,Diretoria de Operações,Backoffice,Belo Horizonte,Supervisão de equipe,,20,Remoto,,,sim
+BKO-BHZ-C1-E2,Backoffice — Belo Horizonte · Equipe 1.2,Equipe,BKO-BHZ-C1,Diretoria de Operações,Backoffice,Belo Horizonte,Supervisão de equipe,,20,Remoto,,,sim
+BKO-BHZ-C2,Backoffice — Belo Horizonte · Coordenação 2,Coordenação,BKO-BHZ,Diretoria de Operações,Backoffice,Belo Horizonte,Coordenador(a) de Backoffice (Belo Horizonte),GES-062,40,Remoto,8540.76,20.0,sim
+BKO-BHZ-C2-E1,Backoffice — Belo Horizonte · Equipe 2.1,Equipe,BKO-BHZ-C2,Diretoria de Operações,Backoffice,Belo Horizonte,Supervisão de equipe,,20,Remoto,,,sim
+BKO-BHZ-C2-E2,Backoffice — Belo Horizonte · Equipe 2.2,Equipe,BKO-BHZ-C2,Diretoria de Operações,Backoffice,Belo Horizonte,Supervisão de equipe,,20,Remoto,,,sim
+PES,Pessoas e Cultura,Área,DPC,Diretoria de Pessoas e Cultura,Pessoas e Cultura,Todos,Gerente executivo(a) de Pessoas e Cultura,GES-063,116,Híbrido,20578.04,35.0,sim
+PES-NAT,Pessoas e Cultura — Natal,Gerência,PES,Diretoria de Pessoas e Cultura,Pessoas e Cultura,Natal,Gerente de Pessoas e Cultura (Natal),GES-064,40,Híbrido,15146.48,30.0,sim
+PES-NAT-C1,Pessoas e Cultura — Natal · Coordenação 1,Coordenação,PES-NAT,Diretoria de Pessoas e Cultura,Pessoas e Cultura,Natal,Coordenador(a) de Pessoas e Cultura (Natal),GES-065,20,Híbrido,9834.15,20.0,sim
+PES-NAT-C1-E1,Pessoas e Cultura — Natal · Equipe 1.1,Equipe,PES-NAT-C1,Diretoria de Pessoas e Cultura,Pessoas e Cultura,Natal,Supervisão de equipe,,10,Híbrido,,,sim
+PES-NAT-C1-E2,Pessoas e Cultura — Natal · Equipe 1.2,Equipe,PES-NAT-C1,Diretoria de Pessoas e Cultura,Pessoas e Cultura,Natal,Supervisão de equipe,,10,Híbrido,,,sim
+PES-NAT-C2,Pessoas e Cultura — Natal · Coordenação 2,Coordenação,PES-NAT,Diretoria de Pessoas e Cultura,Pessoas e Cultura,Natal,Coordenador(a) de Pessoas e Cultura (Natal),GES-066,20,Híbrido,9905.4,20.0,sim
+PES-NAT-C2-E1,Pessoas e Cultura — Natal · Equipe 2.1,Equipe,PES-NAT-C2,Diretoria de Pessoas e Cultura,Pessoas e Cultura,Natal,Supervisão de equipe,,10,Híbrido,,,sim
+PES-NAT-C2-E2,Pessoas e Cultura — Natal · Equipe 2.2,Equipe,PES-NAT-C2,Diretoria de Pessoas e Cultura,Pessoas e Cultura,Natal,Supervisão de equipe,,10,Híbrido,,,sim
+PES-SAO,Pessoas e Cultura — São Paulo,Gerência,PES,Diretoria de Pessoas e Cultura,Pessoas e Cultura,São Paulo,Gerente de Pessoas e Cultura (São Paulo),GES-067,32,Híbrido,15714.01,30.0,sim
+PES-SAO-C1,Pessoas e Cultura — São Paulo · Coordenação 1,Coordenação,PES-SAO,Diretoria de Pessoas e Cultura,Pessoas e Cultura,São Paulo,Coordenador(a) de Pessoas e Cultura (São Paulo),GES-068,16,Híbrido,9301.23,20.0,sim
+PES-SAO-C1-E1,Pessoas e Cultura — São Paulo · Equipe 1.1,Equipe,PES-SAO-C1,Diretoria de Pessoas e Cultura,Pessoas e Cultura,São Paulo,Supervisão de equipe,,8,Híbrido,,,sim
+PES-SAO-C1-E2,Pessoas e Cultura — São Paulo · Equipe 1.2,Equipe,PES-SAO-C1,Diretoria de Pessoas e Cultura,Pessoas e Cultura,São Paulo,Supervisão de equipe,,8,Híbrido,,,sim
+PES-SAO-C2,Pessoas e Cultura — São Paulo · Coordenação 2,Coordenação,PES-SAO,Diretoria de Pessoas e Cultura,Pessoas e Cultura,São Paulo,Coordenador(a) de Pessoas e Cultura (São Paulo),GES-069,16,Híbrido,9236.46,20.0,sim
+PES-SAO-C2-E1,Pessoas e Cultura — São Paulo · Equipe 2.1,Equipe,PES-SAO-C2,Diretoria de Pessoas e Cultura,Pessoas e Cultura,São Paulo,Supervisão de equipe,,8,Híbrido,,,sim
+PES-SAO-C2-E2,Pessoas e Cultura — São Paulo · Equipe 2.2,Equipe,PES-SAO-C2,Diretoria de Pessoas e Cultura,Pessoas e Cultura,São Paulo,Supervisão de equipe,,8,Híbrido,,,sim
+PES-CWB,Pessoas e Cultura — Curitiba,Gerência,PES,Diretoria de Pessoas e Cultura,Pessoas e Cultura,Curitiba,Gerente de Pessoas e Cultura (Curitiba),GES-070,24,Híbrido,15772.18,30.0,sim
+PES-CWB-C1,Pessoas e Cultura — Curitiba · Coordenação 1,Coordenação,PES-CWB,Diretoria de Pessoas e Cultura,Pessoas e Cultura,Curitiba,Coordenador(a) de Pessoas e Cultura (Curitiba),GES-071,12,Híbrido,9390.96,20.0,sim
+PES-CWB-C1-E1,Pessoas e Cultura — Curitiba · Equipe 1.1,Equipe,PES-CWB-C1,Diretoria de Pessoas e Cultura,Pessoas e Cultura,Curitiba,Supervisão de equipe,,6,Híbrido,,,sim
+PES-CWB-C1-E2,Pessoas e Cultura — Curitiba · Equipe 1.2,Equipe,PES-CWB-C1,Diretoria de Pessoas e Cultura,Pessoas e Cultura,Curitiba,Supervisão de equipe,,6,Híbrido,,,sim
+PES-CWB-C2,Pessoas e Cultura — Curitiba · Coordenação 2,Coordenação,PES-CWB,Diretoria de Pessoas e Cultura,Pessoas e Cultura,Curitiba,Coordenador(a) de Pessoas e Cultura (Curitiba),GES-072,12,Híbrido,8772.86,20.0,sim
+PES-CWB-C2-E1,Pessoas e Cultura — Curitiba · Equipe 2.1,Equipe,PES-CWB-C2,Diretoria de Pessoas e Cultura,Pessoas e Cultura,Curitiba,Supervisão de equipe,,6,Híbrido,,,sim
+PES-CWB-C2-E2,Pessoas e Cultura — Curitiba · Equipe 2.2,Equipe,PES-CWB-C2,Diretoria de Pessoas e Cultura,Pessoas e Cultura,Curitiba,Supervisão de equipe,,6,Híbrido,,,sim
+PES-BHZ,Pessoas e Cultura — Belo Horizonte,Gerência,PES,Diretoria de Pessoas e Cultura,Pessoas e Cultura,Belo Horizonte,Gerente de Pessoas e Cultura (Belo Horizonte),GES-073,20,Híbrido,13980.04,30.0,sim
+PES-BHZ-C1,Pessoas e Cultura — Belo Horizonte · Coordenação 1,Coordenação,PES-BHZ,Diretoria de Pessoas e Cultura,Pessoas e Cultura,Belo Horizonte,Coordenador(a) de Pessoas e Cultura (Belo Horizonte),GES-074,10,Híbrido,8975.91,20.0,sim
+PES-BHZ-C1-E1,Pessoas e Cultura — Belo Horizonte · Equipe 1.1,Equipe,PES-BHZ-C1,Diretoria de Pessoas e Cultura,Pessoas e Cultura,Belo Horizonte,Supervisão de equipe,,5,Híbrido,,,sim
+PES-BHZ-C1-E2,Pessoas e Cultura — Belo Horizonte · Equipe 1.2,Equipe,PES-BHZ-C1,Diretoria de Pessoas e Cultura,Pessoas e Cultura,Belo Horizonte,Supervisão de equipe,,5,Híbrido,,,sim
+PES-BHZ-C2,Pessoas e Cultura — Belo Horizonte · Coordenação 2,Coordenação,PES-BHZ,Diretoria de Pessoas e Cultura,Pessoas e Cultura,Belo Horizonte,Coordenador(a) de Pessoas e Cultura (Belo Horizonte),GES-075,10,Híbrido,9783.38,20.0,sim
+PES-BHZ-C2-E1,Pessoas e Cultura — Belo Horizonte · Equipe 2.1,Equipe,PES-BHZ-C2,Diretoria de Pessoas e Cultura,Pessoas e Cultura,Belo Horizonte,Supervisão de equipe,,5,Híbrido,,,sim
+PES-BHZ-C2-E2,Pessoas e Cultura — Belo Horizonte · Equipe 2.2,Equipe,PES-BHZ-C2,Diretoria de Pessoas e Cultura,Pessoas e Cultura,Belo Horizonte,Supervisão de equipe,,5,Híbrido,,,sim
+TEC,Tecnologia e Dados,Área,DTD,Diretoria de Tecnologia e Dados,Tecnologia e Dados,Todos,Gerente executivo(a) de Tecnologia e Dados,GES-076,172,Remoto,21179.46,35.0,sim
+TEC-SAO,Tecnologia e Dados — São Paulo,Gerência,TEC,Diretoria de Tecnologia e Dados,Tecnologia e Dados,São Paulo,Gerente de Tecnologia e Dados (São Paulo),GES-077,76,Remoto,15621.44,30.0,sim
+TEC-SAO-C1,Tecnologia e Dados — São Paulo · Coordenação 1,Coordenação,TEC-SAO,Diretoria de Tecnologia e Dados,Tecnologia e Dados,São Paulo,Coordenador(a) de Tecnologia e Dados (São Paulo),GES-078,38,Remoto,9256.47,20.0,sim
+TEC-SAO-C1-E1,Tecnologia e Dados — São Paulo · Equipe 1.1,Equipe,TEC-SAO-C1,Diretoria de Tecnologia e Dados,Tecnologia e Dados,São Paulo,Supervisão de equipe,,19,Remoto,,,sim
+TEC-SAO-C1-E2,Tecnologia e Dados — São Paulo · Equipe 1.2,Equipe,TEC-SAO-C1,Diretoria de Tecnologia e Dados,Tecnologia e Dados,São Paulo,Supervisão de equipe,,19,Remoto,,,sim
+TEC-SAO-C2,Tecnologia e Dados — São Paulo · Coordenação 2,Coordenação,TEC-SAO,Diretoria de Tecnologia e Dados,Tecnologia e Dados,São Paulo,Coordenador(a) de Tecnologia e Dados (São Paulo),GES-079,38,Remoto,9590.37,20.0,sim
+TEC-SAO-C2-E1,Tecnologia e Dados — São Paulo · Equipe 2.1,Equipe,TEC-SAO-C2,Diretoria de Tecnologia e Dados,Tecnologia e Dados,São Paulo,Supervisão de equipe,,19,Remoto,,,sim
+TEC-SAO-C2-E2,Tecnologia e Dados — São Paulo · Equipe 2.2,Equipe,TEC-SAO-C2,Diretoria de Tecnologia e Dados,Tecnologia e Dados,São Paulo,Supervisão de equipe,,19,Remoto,,,sim
+TEC-CWB,Tecnologia e Dados — Curitiba,Gerência,TEC,Diretoria de Tecnologia e Dados,Tecnologia e Dados,Curitiba,Gerente de Tecnologia e Dados (Curitiba),GES-080,52,Remoto,15563.03,30.0,sim
+TEC-CWB-C1,Tecnologia e Dados — Curitiba · Coordenação 1,Coordenação,TEC-CWB,Diretoria de Tecnologia e Dados,Tecnologia e Dados,Curitiba,Coordenador(a) de Tecnologia e Dados (Curitiba),GES-081,26,Remoto,9323.67,20.0,sim
+TEC-CWB-C1-E1,Tecnologia e Dados — Curitiba · Equipe 1.1,Equipe,TEC-CWB-C1,Diretoria de Tecnologia e Dados,Tecnologia e Dados,Curitiba,Supervisão de equipe,,13,Remoto,,,sim
+TEC-CWB-C1-E2,Tecnologia e Dados — Curitiba · Equipe 1.2,Equipe,TEC-CWB-C1,Diretoria de Tecnologia e Dados,Tecnologia e Dados,Curitiba,Supervisão de equipe,,13,Remoto,,,sim
+TEC-CWB-C2,Tecnologia e Dados — Curitiba · Coordenação 2,Coordenação,TEC-CWB,Diretoria de Tecnologia e Dados,Tecnologia e Dados,Curitiba,Coordenador(a) de Tecnologia e Dados (Curitiba),GES-082,26,Remoto,9760.36,20.0,sim
+TEC-CWB-C2-E1,Tecnologia e Dados — Curitiba · Equipe 2.1,Equipe,TEC-CWB-C2,Diretoria de Tecnologia e Dados,Tecnologia e Dados,Curitiba,Supervisão de equipe,,13,Remoto,,,sim
+TEC-CWB-C2-E2,Tecnologia e Dados — Curitiba · Equipe 2.2,Equipe,TEC-CWB-C2,Diretoria de Tecnologia e Dados,Tecnologia e Dados,Curitiba,Supervisão de equipe,,13,Remoto,,,sim
+TEC-BHZ,Tecnologia e Dados — Belo Horizonte,Gerência,TEC,Diretoria de Tecnologia e Dados,Tecnologia e Dados,Belo Horizonte,Gerente de Tecnologia e Dados (Belo Horizonte),GES-083,44,Remoto,14404.27,30.0,sim
+TEC-BHZ-C1,Tecnologia e Dados — Belo Horizonte · Coordenação 1,Coordenação,TEC-BHZ,Diretoria de Tecnologia e Dados,Tecnologia e Dados,Belo Horizonte,Coordenador(a) de Tecnologia e Dados (Belo Horizonte),GES-084,22,Remoto,9293.06,20.0,sim
+TEC-BHZ-C1-E1,Tecnologia e Dados — Belo Horizonte · Equipe 1.1,Equipe,TEC-BHZ-C1,Diretoria de Tecnologia e Dados,Tecnologia e Dados,Belo Horizonte,Supervisão de equipe,,11,Remoto,,,sim
+TEC-BHZ-C1-E2,Tecnologia e Dados — Belo Horizonte · Equipe 1.2,Equipe,TEC-BHZ-C1,Diretoria de Tecnologia e Dados,Tecnologia e Dados,Belo Horizonte,Supervisão de equipe,,11,Remoto,,,sim
+TEC-BHZ-C2,Tecnologia e Dados — Belo Horizonte · Coordenação 2,Coordenação,TEC-BHZ,Diretoria de Tecnologia e Dados,Tecnologia e Dados,Belo Horizonte,Coordenador(a) de Tecnologia e Dados (Belo Horizonte),GES-085,22,Remoto,9282.41,20.0,sim
+TEC-BHZ-C2-E1,Tecnologia e Dados — Belo Horizonte · Equipe 2.1,Equipe,TEC-BHZ-C2,Diretoria de Tecnologia e Dados,Tecnologia e Dados,Belo Horizonte,Supervisão de equipe,,11,Remoto,,,sim
+TEC-BHZ-C2-E2,Tecnologia e Dados — Belo Horizonte · Equipe 2.2,Equipe,TEC-BHZ-C2,Diretoria de Tecnologia e Dados,Tecnologia e Dados,Belo Horizonte,Supervisão de equipe,,11,Remoto,,,sim

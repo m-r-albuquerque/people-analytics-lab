@@ -1,0 +1,504 @@
+unidade_id,meta_id,resultado,sistema_fonte,extraido_em,dado_sintetico
+EMP,ABS,4.6,Sistema de ponto,2026-12-31,sim
+EMP,CLIMA,62.12,Pesquisa de clima,2026-12-31,sim
+EMP,CSAT,88.88,Pesquisa de satisfação,2026-12-31,sim
+EMP,REC,499966.17,ERP financeiro,2026-12-31,sim
+EMP,TO90,21.58,Sistema de RH,2026-12-31,sim
+DOP,ABS,4.58,Sistema de ponto,2026-12-31,sim
+DOP,CLIMA,60.58,Pesquisa de clima,2026-12-31,sim
+DOP,CSAT,85.62,Pesquisa de satisfação,2026-12-31,sim
+DOP,CUSTO,40.29,ERP financeiro,2026-12-31,sim
+DOP,PROD,95.12,Plataforma operacional,2026-12-31,sim
+DOP,QA,96.45,Monitoria de qualidade,2026-12-31,sim
+DOP,SLA,96.4,Plataforma de atendimento,2026-12-31,sim
+DOP,TO90,21.43,Sistema de RH,2026-12-31,sim
+DCO,ABS,4.92,Sistema de ponto,2026-12-31,sim
+DCO,CLIMA,58.71,Pesquisa de clima,2026-12-31,sim
+DCO,CONV,18.34,CRM,2026-12-31,sim
+DCO,CSAT,91.37,Pesquisa de satisfação,2026-12-31,sim
+DCO,REC,491821.4,ERP financeiro,2026-12-31,sim
+DCO,TO90,20.92,Sistema de RH,2026-12-31,sim
+DPC,ABS,4.49,Sistema de ponto,2026-12-31,sim
+DPC,CLIMA,58.15,Pesquisa de clima,2026-12-31,sim
+DPC,PROD,105.37,Plataforma operacional,2026-12-31,sim
+DPC,SLA,112.47,Plataforma de atendimento,2026-12-31,sim
+DPC,TO90,20.98,Sistema de RH,2026-12-31,sim
+DTD,CLIMA,61.53,Pesquisa de clima,2026-12-31,sim
+DTD,PROD,102.23,Plataforma operacional,2026-12-31,sim
+DTD,QA,87.11,Monitoria de qualidade,2026-12-31,sim
+DTD,SLA,91.69,Plataforma de atendimento,2026-12-31,sim
+DTD,TO90,24.24,Sistema de RH,2026-12-31,sim
+ATE,ABS,4.31,Sistema de ponto,2026-12-31,sim
+ATE,CLIMA,60.53,Pesquisa de clima,2026-12-31,sim
+ATE,CSAT,82.71,Pesquisa de satisfação,2026-12-31,sim
+ATE,CUSTO,43.42,ERP financeiro,2026-12-31,sim
+ATE,QA,92.13,Monitoria de qualidade,2026-12-31,sim
+ATE,SLA,97.29,Plataforma de atendimento,2026-12-31,sim
+ATE,TO90,20.55,Sistema de RH,2026-12-31,sim
+ATE-NAT,ABS,5.22,Sistema de ponto,2026-12-31,sim
+ATE-NAT,CLIMA,60.59,Pesquisa de clima,2026-12-31,sim
+ATE-NAT,CSAT,89.65,Pesquisa de satisfação,2026-12-31,sim
+ATE-NAT,CUSTO,45.91,ERP financeiro,2026-12-31,sim
+ATE-NAT,QA,86.39,Monitoria de qualidade,2026-12-31,sim
+ATE-NAT,SLA,102.96,Plataforma de atendimento,2026-12-31,sim
+ATE-NAT,TO90,25.76,Sistema de RH,2026-12-31,sim
+ATE-NAT-C1,ABS,5.08,Sistema de ponto,2026-12-31,sim
+ATE-NAT-C1,CLIMA,58.65,Pesquisa de clima,2026-12-31,sim
+ATE-NAT-C1,CSAT,91.61,Pesquisa de satisfação,2026-12-31,sim
+ATE-NAT-C1,CUSTO,43.73,ERP financeiro,2026-12-31,sim
+ATE-NAT-C1,QA,90.7,Monitoria de qualidade,2026-12-31,sim
+ATE-NAT-C1,SLA,88.51,Plataforma de atendimento,2026-12-31,sim
+ATE-NAT-C1,TO90,25.05,Sistema de RH,2026-12-31,sim
+ATE-NAT-C2,ABS,5.39,Sistema de ponto,2026-12-31,sim
+ATE-NAT-C2,CLIMA,64.05,Pesquisa de clima,2026-12-31,sim
+ATE-NAT-C2,CSAT,81.31,Pesquisa de satisfação,2026-12-31,sim
+ATE-NAT-C2,CUSTO,42.69,ERP financeiro,2026-12-31,sim
+ATE-NAT-C2,QA,87.1,Monitoria de qualidade,2026-12-31,sim
+ATE-NAT-C2,SLA,96.74,Plataforma de atendimento,2026-12-31,sim
+ATE-NAT-C2,TO90,28.46,Sistema de RH,2026-12-31,sim
+ATE-NAT-C3,ABS,5.46,Sistema de ponto,2026-12-31,sim
+ATE-NAT-C3,CLIMA,56.65,Pesquisa de clima,2026-12-31,sim
+ATE-NAT-C3,CSAT,82.5,Pesquisa de satisfação,2026-12-31,sim
+ATE-NAT-C3,CUSTO,40.64,ERP financeiro,2026-12-31,sim
+ATE-NAT-C3,QA,91.33,Monitoria de qualidade,2026-12-31,sim
+ATE-NAT-C3,SLA,86.57,Plataforma de atendimento,2026-12-31,sim
+ATE-NAT-C3,TO90,24.48,Sistema de RH,2026-12-31,sim
+ATE-SAO,ABS,4.6,Sistema de ponto,2026-12-31,sim
+ATE-SAO,CLIMA,59.76,Pesquisa de clima,2026-12-31,sim
+ATE-SAO,CSAT,89.93,Pesquisa de satisfação,2026-12-31,sim
+ATE-SAO,CUSTO,43.6,ERP financeiro,2026-12-31,sim
+ATE-SAO,QA,85.41,Monitoria de qualidade,2026-12-31,sim
+ATE-SAO,SLA,93.9,Plataforma de atendimento,2026-12-31,sim
+ATE-SAO,TO90,21.92,Sistema de RH,2026-12-31,sim
+ATE-SAO-C1,ABS,4.52,Sistema de ponto,2026-12-31,sim
+ATE-SAO-C1,CLIMA,63.02,Pesquisa de clima,2026-12-31,sim
+ATE-SAO-C1,CSAT,96.25,Pesquisa de satisfação,2026-12-31,sim
+ATE-SAO-C1,CUSTO,45.77,ERP financeiro,2026-12-31,sim
+ATE-SAO-C1,QA,86.3,Monitoria de qualidade,2026-12-31,sim
+ATE-SAO-C1,SLA,97.78,Plataforma de atendimento,2026-12-31,sim
+ATE-SAO-C1,TO90,20.51,Sistema de RH,2026-12-31,sim
+ATE-SAO-C2,ABS,4.55,Sistema de ponto,2026-12-31,sim
+ATE-SAO-C2,CLIMA,61.82,Pesquisa de clima,2026-12-31,sim
+ATE-SAO-C2,CSAT,86.98,Pesquisa de satisfação,2026-12-31,sim
+ATE-SAO-C2,CUSTO,38.83,ERP financeiro,2026-12-31,sim
+ATE-SAO-C2,QA,93.18,Monitoria de qualidade,2026-12-31,sim
+ATE-SAO-C2,SLA,93.75,Plataforma de atendimento,2026-12-31,sim
+ATE-SAO-C2,TO90,22.62,Sistema de RH,2026-12-31,sim
+ATE-SAO-C3,ABS,4.26,Sistema de ponto,2026-12-31,sim
+ATE-SAO-C3,CLIMA,66.56,Pesquisa de clima,2026-12-31,sim
+ATE-SAO-C3,CSAT,95.06,Pesquisa de satisfação,2026-12-31,sim
+ATE-SAO-C3,CUSTO,45.76,ERP financeiro,2026-12-31,sim
+ATE-SAO-C3,QA,96.0,Monitoria de qualidade,2026-12-31,sim
+ATE-SAO-C3,SLA,94.55,Plataforma de atendimento,2026-12-31,sim
+ATE-SAO-C3,TO90,21.72,Sistema de RH,2026-12-31,sim
+ATE-CWB,ABS,4.75,Sistema de ponto,2026-12-31,sim
+ATE-CWB,CLIMA,65.74,Pesquisa de clima,2026-12-31,sim
+ATE-CWB,CSAT,85.03,Pesquisa de satisfação,2026-12-31,sim
+ATE-CWB,CUSTO,40.63,ERP financeiro,2026-12-31,sim
+ATE-CWB,QA,98.7,Monitoria de qualidade,2026-12-31,sim
+ATE-CWB,SLA,90.62,Plataforma de atendimento,2026-12-31,sim
+ATE-CWB,TO90,20.65,Sistema de RH,2026-12-31,sim
+ATE-CWB-C1,ABS,4.52,Sistema de ponto,2026-12-31,sim
+ATE-CWB-C1,CLIMA,63.76,Pesquisa de clima,2026-12-31,sim
+ATE-CWB-C1,CSAT,77.66,Pesquisa de satisfação,2026-12-31,sim
+ATE-CWB-C1,CUSTO,43.37,ERP financeiro,2026-12-31,sim
+ATE-CWB-C1,QA,100.49,Monitoria de qualidade,2026-12-31,sim
+ATE-CWB-C1,SLA,101.15,Plataforma de atendimento,2026-12-31,sim
+ATE-CWB-C1,TO90,22.99,Sistema de RH,2026-12-31,sim
+ATE-CWB-C2,ABS,4.46,Sistema de ponto,2026-12-31,sim
+ATE-CWB-C2,CLIMA,63.54,Pesquisa de clima,2026-12-31,sim
+ATE-CWB-C2,CSAT,82.08,Pesquisa de satisfação,2026-12-31,sim
+ATE-CWB-C2,CUSTO,45.59,ERP financeiro,2026-12-31,sim
+ATE-CWB-C2,QA,89.6,Monitoria de qualidade,2026-12-31,sim
+ATE-CWB-C2,SLA,101.0,Plataforma de atendimento,2026-12-31,sim
+ATE-CWB-C2,TO90,23.72,Sistema de RH,2026-12-31,sim
+ATE-CWB-C3,ABS,4.02,Sistema de ponto,2026-12-31,sim
+ATE-CWB-C3,CLIMA,61.53,Pesquisa de clima,2026-12-31,sim
+ATE-CWB-C3,CSAT,92.7,Pesquisa de satisfação,2026-12-31,sim
+ATE-CWB-C3,CUSTO,38.81,ERP financeiro,2026-12-31,sim
+ATE-CWB-C3,QA,89.12,Monitoria de qualidade,2026-12-31,sim
+ATE-CWB-C3,SLA,99.51,Plataforma de atendimento,2026-12-31,sim
+ATE-CWB-C3,TO90,20.45,Sistema de RH,2026-12-31,sim
+ATE-BHZ,ABS,4.36,Sistema de ponto,2026-12-31,sim
+ATE-BHZ,CLIMA,67.22,Pesquisa de clima,2026-12-31,sim
+ATE-BHZ,CSAT,83.44,Pesquisa de satisfação,2026-12-31,sim
+ATE-BHZ,CUSTO,42.6,ERP financeiro,2026-12-31,sim
+ATE-BHZ,QA,91.06,Monitoria de qualidade,2026-12-31,sim
+ATE-BHZ,SLA,94.48,Plataforma de atendimento,2026-12-31,sim
+ATE-BHZ,TO90,21.77,Sistema de RH,2026-12-31,sim
+ATE-BHZ-C1,ABS,4.46,Sistema de ponto,2026-12-31,sim
+ATE-BHZ-C1,CLIMA,66.55,Pesquisa de clima,2026-12-31,sim
+ATE-BHZ-C1,CSAT,93.52,Pesquisa de satisfação,2026-12-31,sim
+ATE-BHZ-C1,CUSTO,45.32,ERP financeiro,2026-12-31,sim
+ATE-BHZ-C1,QA,88.29,Monitoria de qualidade,2026-12-31,sim
+ATE-BHZ-C1,SLA,87.32,Plataforma de atendimento,2026-12-31,sim
+ATE-BHZ-C1,TO90,20.21,Sistema de RH,2026-12-31,sim
+ATE-BHZ-C2,ABS,4.38,Sistema de ponto,2026-12-31,sim
+ATE-BHZ-C2,CLIMA,59.72,Pesquisa de clima,2026-12-31,sim
+ATE-BHZ-C2,CSAT,84.19,Pesquisa de satisfação,2026-12-31,sim
+ATE-BHZ-C2,CUSTO,39.57,ERP financeiro,2026-12-31,sim
+ATE-BHZ-C2,QA,94.13,Monitoria de qualidade,2026-12-31,sim
+ATE-BHZ-C2,SLA,97.05,Plataforma de atendimento,2026-12-31,sim
+ATE-BHZ-C2,TO90,22.45,Sistema de RH,2026-12-31,sim
+ATE-BHZ-C3,ABS,4.43,Sistema de ponto,2026-12-31,sim
+ATE-BHZ-C3,CLIMA,67.14,Pesquisa de clima,2026-12-31,sim
+ATE-BHZ-C3,CSAT,97.75,Pesquisa de satisfação,2026-12-31,sim
+ATE-BHZ-C3,CUSTO,42.6,ERP financeiro,2026-12-31,sim
+ATE-BHZ-C3,QA,88.94,Monitoria de qualidade,2026-12-31,sim
+ATE-BHZ-C3,SLA,95.59,Plataforma de atendimento,2026-12-31,sim
+ATE-BHZ-C3,TO90,19.84,Sistema de RH,2026-12-31,sim
+VEN,ABS,4.99,Sistema de ponto,2026-12-31,sim
+VEN,CLIMA,59.55,Pesquisa de clima,2026-12-31,sim
+VEN,CONV,17.74,CRM,2026-12-31,sim
+VEN,CSAT,87.1,Pesquisa de satisfação,2026-12-31,sim
+VEN,REC,498746.12,ERP financeiro,2026-12-31,sim
+VEN,TO90,23.33,Sistema de RH,2026-12-31,sim
+VEN-NAT,ABS,5.23,Sistema de ponto,2026-12-31,sim
+VEN-NAT,CLIMA,59.29,Pesquisa de clima,2026-12-31,sim
+VEN-NAT,CONV,17.3,CRM,2026-12-31,sim
+VEN-NAT,CSAT,80.96,Pesquisa de satisfação,2026-12-31,sim
+VEN-NAT,REC,169990.29,ERP financeiro,2026-12-31,sim
+VEN-NAT,TO90,26.3,Sistema de RH,2026-12-31,sim
+VEN-NAT-C1,ABS,4.99,Sistema de ponto,2026-12-31,sim
+VEN-NAT-C1,CLIMA,53.25,Pesquisa de clima,2026-12-31,sim
+VEN-NAT-C1,CONV,19.19,CRM,2026-12-31,sim
+VEN-NAT-C1,CSAT,77.15,Pesquisa de satisfação,2026-12-31,sim
+VEN-NAT-C1,REC,54962.56,ERP financeiro,2026-12-31,sim
+VEN-NAT-C1,TO90,28.43,Sistema de RH,2026-12-31,sim
+VEN-NAT-C2,ABS,5.17,Sistema de ponto,2026-12-31,sim
+VEN-NAT-C2,CLIMA,61.87,Pesquisa de clima,2026-12-31,sim
+VEN-NAT-C2,CONV,18.8,CRM,2026-12-31,sim
+VEN-NAT-C2,CSAT,88.47,Pesquisa de satisfação,2026-12-31,sim
+VEN-NAT-C2,REC,71454.94,ERP financeiro,2026-12-31,sim
+VEN-NAT-C2,TO90,24.37,Sistema de RH,2026-12-31,sim
+VEN-NAT-C3,ABS,5.24,Sistema de ponto,2026-12-31,sim
+VEN-NAT-C3,CLIMA,64.68,Pesquisa de clima,2026-12-31,sim
+VEN-NAT-C3,CONV,17.11,CRM,2026-12-31,sim
+VEN-NAT-C3,CSAT,86.54,Pesquisa de satisfação,2026-12-31,sim
+VEN-NAT-C3,REC,59984.7,ERP financeiro,2026-12-31,sim
+VEN-NAT-C3,TO90,25.1,Sistema de RH,2026-12-31,sim
+VEN-SAO,ABS,4.55,Sistema de ponto,2026-12-31,sim
+VEN-SAO,CLIMA,61.36,Pesquisa de clima,2026-12-31,sim
+VEN-SAO,CONV,18.27,CRM,2026-12-31,sim
+VEN-SAO,CSAT,89.05,Pesquisa de satisfação,2026-12-31,sim
+VEN-SAO,REC,144969.37,ERP financeiro,2026-12-31,sim
+VEN-SAO,TO90,23.3,Sistema de RH,2026-12-31,sim
+VEN-SAO-C1,ABS,4.24,Sistema de ponto,2026-12-31,sim
+VEN-SAO-C1,CLIMA,58.69,Pesquisa de clima,2026-12-31,sim
+VEN-SAO-C1,CONV,18.41,CRM,2026-12-31,sim
+VEN-SAO-C1,CSAT,82.85,Pesquisa de satisfação,2026-12-31,sim
+VEN-SAO-C1,REC,58715.13,ERP financeiro,2026-12-31,sim
+VEN-SAO-C1,TO90,22.49,Sistema de RH,2026-12-31,sim
+VEN-SAO-C2,ABS,4.59,Sistema de ponto,2026-12-31,sim
+VEN-SAO-C2,CLIMA,62.5,Pesquisa de clima,2026-12-31,sim
+VEN-SAO-C2,CONV,19.19,CRM,2026-12-31,sim
+VEN-SAO-C2,CSAT,86.09,Pesquisa de satisfação,2026-12-31,sim
+VEN-SAO-C2,REC,57071.44,ERP financeiro,2026-12-31,sim
+VEN-SAO-C2,TO90,20.75,Sistema de RH,2026-12-31,sim
+VEN-CWB,ABS,4.28,Sistema de ponto,2026-12-31,sim
+VEN-CWB,CLIMA,67.94,Pesquisa de clima,2026-12-31,sim
+VEN-CWB,CONV,18.15,CRM,2026-12-31,sim
+VEN-CWB,CSAT,79.76,Pesquisa de satisfação,2026-12-31,sim
+VEN-CWB,REC,89715.95,ERP financeiro,2026-12-31,sim
+VEN-CWB,TO90,21.41,Sistema de RH,2026-12-31,sim
+VEN-CWB-C1,ABS,4.82,Sistema de ponto,2026-12-31,sim
+VEN-CWB-C1,CLIMA,59.84,Pesquisa de clima,2026-12-31,sim
+VEN-CWB-C1,CONV,18.93,CRM,2026-12-31,sim
+VEN-CWB-C1,CSAT,78.74,Pesquisa de satisfação,2026-12-31,sim
+VEN-CWB-C1,REC,39728.33,ERP financeiro,2026-12-31,sim
+VEN-CWB-C1,TO90,22.21,Sistema de RH,2026-12-31,sim
+VEN-CWB-C2,ABS,4.61,Sistema de ponto,2026-12-31,sim
+VEN-CWB-C2,CLIMA,66.93,Pesquisa de clima,2026-12-31,sim
+VEN-CWB-C2,CONV,18.06,CRM,2026-12-31,sim
+VEN-CWB-C2,CSAT,83.68,Pesquisa de satisfação,2026-12-31,sim
+VEN-CWB-C2,REC,39587.04,ERP financeiro,2026-12-31,sim
+VEN-CWB-C2,TO90,21.52,Sistema de RH,2026-12-31,sim
+VEN-BHZ,ABS,4.28,Sistema de ponto,2026-12-31,sim
+VEN-BHZ,CLIMA,63.97,Pesquisa de clima,2026-12-31,sim
+VEN-BHZ,CONV,17.86,CRM,2026-12-31,sim
+VEN-BHZ,CSAT,88.37,Pesquisa de satisfação,2026-12-31,sim
+VEN-BHZ,REC,84361.99,ERP financeiro,2026-12-31,sim
+VEN-BHZ,TO90,21.38,Sistema de RH,2026-12-31,sim
+VEN-BHZ-C1,ABS,3.89,Sistema de ponto,2026-12-31,sim
+VEN-BHZ-C1,CLIMA,64.78,Pesquisa de clima,2026-12-31,sim
+VEN-BHZ-C1,CONV,18.19,CRM,2026-12-31,sim
+VEN-BHZ-C1,CSAT,82.3,Pesquisa de satisfação,2026-12-31,sim
+VEN-BHZ-C1,REC,33857.45,ERP financeiro,2026-12-31,sim
+VEN-BHZ-C1,TO90,19.79,Sistema de RH,2026-12-31,sim
+VEN-BHZ-C2,ABS,4.07,Sistema de ponto,2026-12-31,sim
+VEN-BHZ-C2,CLIMA,65.57,Pesquisa de clima,2026-12-31,sim
+VEN-BHZ-C2,CONV,16.26,CRM,2026-12-31,sim
+VEN-BHZ-C2,CSAT,84.28,Pesquisa de satisfação,2026-12-31,sim
+VEN-BHZ-C2,REC,28198.97,ERP financeiro,2026-12-31,sim
+VEN-BHZ-C2,TO90,21.25,Sistema de RH,2026-12-31,sim
+SUP,CLIMA,64.96,Pesquisa de clima,2026-12-31,sim
+SUP,CSAT,85.91,Pesquisa de satisfação,2026-12-31,sim
+SUP,PROD,104.61,Plataforma operacional,2026-12-31,sim
+SUP,QA,90.72,Monitoria de qualidade,2026-12-31,sim
+SUP,SLA,92.65,Plataforma de atendimento,2026-12-31,sim
+SUP,TO90,24.08,Sistema de RH,2026-12-31,sim
+SUP-NAT,CLIMA,51.92,Pesquisa de clima,2026-12-31,sim
+SUP-NAT,CSAT,80.47,Pesquisa de satisfação,2026-12-31,sim
+SUP-NAT,PROD,93.43,Plataforma operacional,2026-12-31,sim
+SUP-NAT,QA,90.78,Monitoria de qualidade,2026-12-31,sim
+SUP-NAT,SLA,95.04,Plataforma de atendimento,2026-12-31,sim
+SUP-NAT,TO90,25.35,Sistema de RH,2026-12-31,sim
+SUP-NAT-C1,CLIMA,61.31,Pesquisa de clima,2026-12-31,sim
+SUP-NAT-C1,CSAT,88.02,Pesquisa de satisfação,2026-12-31,sim
+SUP-NAT-C1,PROD,99.6,Plataforma operacional,2026-12-31,sim
+SUP-NAT-C1,QA,86.16,Monitoria de qualidade,2026-12-31,sim
+SUP-NAT-C1,SLA,97.82,Plataforma de atendimento,2026-12-31,sim
+SUP-NAT-C1,TO90,24.33,Sistema de RH,2026-12-31,sim
+SUP-NAT-C2,CLIMA,63.72,Pesquisa de clima,2026-12-31,sim
+SUP-NAT-C2,CSAT,88.53,Pesquisa de satisfação,2026-12-31,sim
+SUP-NAT-C2,PROD,93.48,Plataforma operacional,2026-12-31,sim
+SUP-NAT-C2,QA,93.09,Monitoria de qualidade,2026-12-31,sim
+SUP-NAT-C2,SLA,94.91,Plataforma de atendimento,2026-12-31,sim
+SUP-NAT-C2,TO90,25.88,Sistema de RH,2026-12-31,sim
+SUP-SAO,CLIMA,66.9,Pesquisa de clima,2026-12-31,sim
+SUP-SAO,CSAT,77.0,Pesquisa de satisfação,2026-12-31,sim
+SUP-SAO,PROD,105.7,Plataforma operacional,2026-12-31,sim
+SUP-SAO,QA,96.44,Monitoria de qualidade,2026-12-31,sim
+SUP-SAO,SLA,90.54,Plataforma de atendimento,2026-12-31,sim
+SUP-SAO,TO90,22.19,Sistema de RH,2026-12-31,sim
+SUP-SAO-C1,CLIMA,64.74,Pesquisa de clima,2026-12-31,sim
+SUP-SAO-C1,CSAT,88.98,Pesquisa de satisfação,2026-12-31,sim
+SUP-SAO-C1,PROD,105.03,Plataforma operacional,2026-12-31,sim
+SUP-SAO-C1,QA,96.24,Monitoria de qualidade,2026-12-31,sim
+SUP-SAO-C1,SLA,86.39,Plataforma de atendimento,2026-12-31,sim
+SUP-SAO-C1,TO90,21.89,Sistema de RH,2026-12-31,sim
+SUP-SAO-C2,CLIMA,67.06,Pesquisa de clima,2026-12-31,sim
+SUP-SAO-C2,CSAT,87.4,Pesquisa de satisfação,2026-12-31,sim
+SUP-SAO-C2,PROD,101.79,Plataforma operacional,2026-12-31,sim
+SUP-SAO-C2,QA,85.91,Monitoria de qualidade,2026-12-31,sim
+SUP-SAO-C2,SLA,95.02,Plataforma de atendimento,2026-12-31,sim
+SUP-SAO-C2,TO90,23.98,Sistema de RH,2026-12-31,sim
+SUP-CWB,CLIMA,61.26,Pesquisa de clima,2026-12-31,sim
+SUP-CWB,CSAT,80.04,Pesquisa de satisfação,2026-12-31,sim
+SUP-CWB,PROD,103.07,Plataforma operacional,2026-12-31,sim
+SUP-CWB,QA,92.34,Monitoria de qualidade,2026-12-31,sim
+SUP-CWB,SLA,102.78,Plataforma de atendimento,2026-12-31,sim
+SUP-CWB,TO90,22.34,Sistema de RH,2026-12-31,sim
+SUP-CWB-C1,CLIMA,66.74,Pesquisa de clima,2026-12-31,sim
+SUP-CWB-C1,CSAT,80.46,Pesquisa de satisfação,2026-12-31,sim
+SUP-CWB-C1,PROD,101.43,Plataforma operacional,2026-12-31,sim
+SUP-CWB-C1,QA,91.23,Monitoria de qualidade,2026-12-31,sim
+SUP-CWB-C1,SLA,93.98,Plataforma de atendimento,2026-12-31,sim
+SUP-CWB-C1,TO90,22.37,Sistema de RH,2026-12-31,sim
+SUP-CWB-C2,CLIMA,66.95,Pesquisa de clima,2026-12-31,sim
+SUP-CWB-C2,CSAT,75.71,Pesquisa de satisfação,2026-12-31,sim
+SUP-CWB-C2,PROD,99.16,Plataforma operacional,2026-12-31,sim
+SUP-CWB-C2,QA,93.73,Monitoria de qualidade,2026-12-31,sim
+SUP-CWB-C2,SLA,83.26,Plataforma de atendimento,2026-12-31,sim
+SUP-CWB-C2,TO90,24.08,Sistema de RH,2026-12-31,sim
+SUP-BHZ,CLIMA,70.71,Pesquisa de clima,2026-12-31,sim
+SUP-BHZ,CSAT,86.08,Pesquisa de satisfação,2026-12-31,sim
+SUP-BHZ,PROD,102.23,Plataforma operacional,2026-12-31,sim
+SUP-BHZ,QA,93.28,Monitoria de qualidade,2026-12-31,sim
+SUP-BHZ,SLA,97.49,Plataforma de atendimento,2026-12-31,sim
+SUP-BHZ,TO90,22.38,Sistema de RH,2026-12-31,sim
+SUP-BHZ-C1,CLIMA,66.62,Pesquisa de clima,2026-12-31,sim
+SUP-BHZ-C1,CSAT,86.69,Pesquisa de satisfação,2026-12-31,sim
+SUP-BHZ-C1,PROD,103.11,Plataforma operacional,2026-12-31,sim
+SUP-BHZ-C1,QA,94.34,Monitoria de qualidade,2026-12-31,sim
+SUP-BHZ-C1,SLA,87.24,Plataforma de atendimento,2026-12-31,sim
+SUP-BHZ-C1,TO90,20.88,Sistema de RH,2026-12-31,sim
+SUP-BHZ-C2,CLIMA,65.56,Pesquisa de clima,2026-12-31,sim
+SUP-BHZ-C2,CSAT,81.84,Pesquisa de satisfação,2026-12-31,sim
+SUP-BHZ-C2,PROD,101.43,Plataforma operacional,2026-12-31,sim
+SUP-BHZ-C2,QA,81.3,Monitoria de qualidade,2026-12-31,sim
+SUP-BHZ-C2,SLA,94.31,Plataforma de atendimento,2026-12-31,sim
+SUP-BHZ-C2,TO90,20.74,Sistema de RH,2026-12-31,sim
+BKO,ABS,4.55,Sistema de ponto,2026-12-31,sim
+BKO,CLIMA,61.45,Pesquisa de clima,2026-12-31,sim
+BKO,CUSTO,37.51,ERP financeiro,2026-12-31,sim
+BKO,PROD,96.78,Plataforma operacional,2026-12-31,sim
+BKO,QA,92.35,Monitoria de qualidade,2026-12-31,sim
+BKO,SLA,100.7,Plataforma de atendimento,2026-12-31,sim
+BKO-NAT,ABS,5.19,Sistema de ponto,2026-12-31,sim
+BKO-NAT,CLIMA,64.55,Pesquisa de clima,2026-12-31,sim
+BKO-NAT,CUSTO,46.73,ERP financeiro,2026-12-31,sim
+BKO-NAT,PROD,93.31,Plataforma operacional,2026-12-31,sim
+BKO-NAT,QA,87.06,Monitoria de qualidade,2026-12-31,sim
+BKO-NAT,SLA,96.96,Plataforma de atendimento,2026-12-31,sim
+BKO-NAT-C1,ABS,5.34,Sistema de ponto,2026-12-31,sim
+BKO-NAT-C1,CLIMA,53.38,Pesquisa de clima,2026-12-31,sim
+BKO-NAT-C1,CUSTO,40.1,ERP financeiro,2026-12-31,sim
+BKO-NAT-C1,PROD,97.45,Plataforma operacional,2026-12-31,sim
+BKO-NAT-C1,QA,101.85,Monitoria de qualidade,2026-12-31,sim
+BKO-NAT-C1,SLA,97.5,Plataforma de atendimento,2026-12-31,sim
+BKO-NAT-C2,ABS,5.61,Sistema de ponto,2026-12-31,sim
+BKO-NAT-C2,CLIMA,61.37,Pesquisa de clima,2026-12-31,sim
+BKO-NAT-C2,CUSTO,41.62,ERP financeiro,2026-12-31,sim
+BKO-NAT-C2,PROD,106.05,Plataforma operacional,2026-12-31,sim
+BKO-NAT-C2,QA,97.11,Monitoria de qualidade,2026-12-31,sim
+BKO-NAT-C2,SLA,102.14,Plataforma de atendimento,2026-12-31,sim
+BKO-SAO,ABS,3.63,Sistema de ponto,2026-12-31,sim
+BKO-SAO,CLIMA,62.98,Pesquisa de clima,2026-12-31,sim
+BKO-SAO,CUSTO,41.78,ERP financeiro,2026-12-31,sim
+BKO-SAO,PROD,107.42,Plataforma operacional,2026-12-31,sim
+BKO-SAO,QA,103.4,Monitoria de qualidade,2026-12-31,sim
+BKO-SAO,SLA,97.61,Plataforma de atendimento,2026-12-31,sim
+BKO-SAO-C1,ABS,4.18,Sistema de ponto,2026-12-31,sim
+BKO-SAO-C1,CLIMA,59.65,Pesquisa de clima,2026-12-31,sim
+BKO-SAO-C1,CUSTO,44.72,ERP financeiro,2026-12-31,sim
+BKO-SAO-C1,PROD,99.69,Plataforma operacional,2026-12-31,sim
+BKO-SAO-C1,QA,95.75,Monitoria de qualidade,2026-12-31,sim
+BKO-SAO-C1,SLA,89.31,Plataforma de atendimento,2026-12-31,sim
+BKO-SAO-C2,ABS,4.16,Sistema de ponto,2026-12-31,sim
+BKO-SAO-C2,CLIMA,64.93,Pesquisa de clima,2026-12-31,sim
+BKO-SAO-C2,CUSTO,45.91,ERP financeiro,2026-12-31,sim
+BKO-SAO-C2,PROD,101.17,Plataforma operacional,2026-12-31,sim
+BKO-SAO-C2,QA,89.8,Monitoria de qualidade,2026-12-31,sim
+BKO-SAO-C2,SLA,103.92,Plataforma de atendimento,2026-12-31,sim
+BKO-CWB,ABS,4.58,Sistema de ponto,2026-12-31,sim
+BKO-CWB,CLIMA,65.18,Pesquisa de clima,2026-12-31,sim
+BKO-CWB,CUSTO,40.51,ERP financeiro,2026-12-31,sim
+BKO-CWB,PROD,103.64,Plataforma operacional,2026-12-31,sim
+BKO-CWB,QA,96.02,Monitoria de qualidade,2026-12-31,sim
+BKO-CWB,SLA,94.97,Plataforma de atendimento,2026-12-31,sim
+BKO-CWB-C1,ABS,4.09,Sistema de ponto,2026-12-31,sim
+BKO-CWB-C1,CLIMA,58.33,Pesquisa de clima,2026-12-31,sim
+BKO-CWB-C1,CUSTO,41.6,ERP financeiro,2026-12-31,sim
+BKO-CWB-C1,PROD,103.63,Plataforma operacional,2026-12-31,sim
+BKO-CWB-C1,QA,96.16,Monitoria de qualidade,2026-12-31,sim
+BKO-CWB-C1,SLA,99.97,Plataforma de atendimento,2026-12-31,sim
+BKO-CWB-C2,ABS,4.78,Sistema de ponto,2026-12-31,sim
+BKO-CWB-C2,CLIMA,63.6,Pesquisa de clima,2026-12-31,sim
+BKO-CWB-C2,CUSTO,43.16,ERP financeiro,2026-12-31,sim
+BKO-CWB-C2,PROD,100.07,Plataforma operacional,2026-12-31,sim
+BKO-CWB-C2,QA,92.2,Monitoria de qualidade,2026-12-31,sim
+BKO-CWB-C2,SLA,100.61,Plataforma de atendimento,2026-12-31,sim
+BKO-BHZ,ABS,4.06,Sistema de ponto,2026-12-31,sim
+BKO-BHZ,CLIMA,67.58,Pesquisa de clima,2026-12-31,sim
+BKO-BHZ,CUSTO,42.89,ERP financeiro,2026-12-31,sim
+BKO-BHZ,PROD,98.39,Plataforma operacional,2026-12-31,sim
+BKO-BHZ,QA,104.92,Monitoria de qualidade,2026-12-31,sim
+BKO-BHZ,SLA,102.03,Plataforma de atendimento,2026-12-31,sim
+BKO-BHZ-C1,ABS,4.65,Sistema de ponto,2026-12-31,sim
+BKO-BHZ-C1,CLIMA,69.63,Pesquisa de clima,2026-12-31,sim
+BKO-BHZ-C1,CUSTO,41.85,ERP financeiro,2026-12-31,sim
+BKO-BHZ-C1,PROD,102.12,Plataforma operacional,2026-12-31,sim
+BKO-BHZ-C1,QA,93.13,Monitoria de qualidade,2026-12-31,sim
+BKO-BHZ-C1,SLA,89.51,Plataforma de atendimento,2026-12-31,sim
+BKO-BHZ-C2,ABS,5.05,Sistema de ponto,2026-12-31,sim
+BKO-BHZ-C2,CLIMA,70.59,Pesquisa de clima,2026-12-31,sim
+BKO-BHZ-C2,CUSTO,41.94,ERP financeiro,2026-12-31,sim
+BKO-BHZ-C2,PROD,101.19,Plataforma operacional,2026-12-31,sim
+BKO-BHZ-C2,QA,90.47,Monitoria de qualidade,2026-12-31,sim
+BKO-BHZ-C2,SLA,86.43,Plataforma de atendimento,2026-12-31,sim
+PES,ABS,4.6,Sistema de ponto,2026-12-31,sim
+PES,CLIMA,66.14,Pesquisa de clima,2026-12-31,sim
+PES,PROD,104.52,Plataforma operacional,2026-12-31,sim
+PES,SLA,102.76,Plataforma de atendimento,2026-12-31,sim
+PES,TO90,23.06,Sistema de RH,2026-12-31,sim
+PES-NAT,ABS,4.9,Sistema de ponto,2026-12-31,sim
+PES-NAT,CLIMA,62.73,Pesquisa de clima,2026-12-31,sim
+PES-NAT,PROD,100.18,Plataforma operacional,2026-12-31,sim
+PES-NAT,SLA,93.35,Plataforma de atendimento,2026-12-31,sim
+PES-NAT,TO90,25.75,Sistema de RH,2026-12-31,sim
+PES-NAT-C1,ABS,5.18,Sistema de ponto,2026-12-31,sim
+PES-NAT-C1,CLIMA,58.06,Pesquisa de clima,2026-12-31,sim
+PES-NAT-C1,PROD,98.87,Plataforma operacional,2026-12-31,sim
+PES-NAT-C1,SLA,96.31,Plataforma de atendimento,2026-12-31,sim
+PES-NAT-C1,TO90,23.05,Sistema de RH,2026-12-31,sim
+PES-NAT-C2,ABS,5.46,Sistema de ponto,2026-12-31,sim
+PES-NAT-C2,CLIMA,59.37,Pesquisa de clima,2026-12-31,sim
+PES-NAT-C2,PROD,100.45,Plataforma operacional,2026-12-31,sim
+PES-NAT-C2,SLA,84.5,Plataforma de atendimento,2026-12-31,sim
+PES-NAT-C2,TO90,24.58,Sistema de RH,2026-12-31,sim
+PES-SAO,ABS,4.82,Sistema de ponto,2026-12-31,sim
+PES-SAO,CLIMA,65.69,Pesquisa de clima,2026-12-31,sim
+PES-SAO,PROD,97.63,Plataforma operacional,2026-12-31,sim
+PES-SAO,SLA,96.59,Plataforma de atendimento,2026-12-31,sim
+PES-SAO,TO90,24.33,Sistema de RH,2026-12-31,sim
+PES-SAO-C1,ABS,4.14,Sistema de ponto,2026-12-31,sim
+PES-SAO-C1,CLIMA,58.91,Pesquisa de clima,2026-12-31,sim
+PES-SAO-C1,PROD,112.58,Plataforma operacional,2026-12-31,sim
+PES-SAO-C1,SLA,93.27,Plataforma de atendimento,2026-12-31,sim
+PES-SAO-C1,TO90,20.06,Sistema de RH,2026-12-31,sim
+PES-SAO-C2,ABS,4.53,Sistema de ponto,2026-12-31,sim
+PES-SAO-C2,CLIMA,63.92,Pesquisa de clima,2026-12-31,sim
+PES-SAO-C2,PROD,104.09,Plataforma operacional,2026-12-31,sim
+PES-SAO-C2,SLA,98.15,Plataforma de atendimento,2026-12-31,sim
+PES-SAO-C2,TO90,20.88,Sistema de RH,2026-12-31,sim
+PES-CWB,ABS,4.84,Sistema de ponto,2026-12-31,sim
+PES-CWB,CLIMA,64.73,Pesquisa de clima,2026-12-31,sim
+PES-CWB,PROD,113.01,Plataforma operacional,2026-12-31,sim
+PES-CWB,SLA,90.69,Plataforma de atendimento,2026-12-31,sim
+PES-CWB,TO90,21.08,Sistema de RH,2026-12-31,sim
+PES-CWB-C1,ABS,4.34,Sistema de ponto,2026-12-31,sim
+PES-CWB-C1,CLIMA,58.98,Pesquisa de clima,2026-12-31,sim
+PES-CWB-C1,PROD,104.01,Plataforma operacional,2026-12-31,sim
+PES-CWB-C1,SLA,94.53,Plataforma de atendimento,2026-12-31,sim
+PES-CWB-C1,TO90,21.22,Sistema de RH,2026-12-31,sim
+PES-CWB-C2,ABS,4.81,Sistema de ponto,2026-12-31,sim
+PES-CWB-C2,CLIMA,66.69,Pesquisa de clima,2026-12-31,sim
+PES-CWB-C2,PROD,105.15,Plataforma operacional,2026-12-31,sim
+PES-CWB-C2,SLA,98.45,Plataforma de atendimento,2026-12-31,sim
+PES-CWB-C2,TO90,21.54,Sistema de RH,2026-12-31,sim
+PES-BHZ,ABS,4.28,Sistema de ponto,2026-12-31,sim
+PES-BHZ,CLIMA,63.49,Pesquisa de clima,2026-12-31,sim
+PES-BHZ,PROD,103.66,Plataforma operacional,2026-12-31,sim
+PES-BHZ,SLA,104.1,Plataforma de atendimento,2026-12-31,sim
+PES-BHZ,TO90,19.77,Sistema de RH,2026-12-31,sim
+PES-BHZ-C1,ABS,3.84,Sistema de ponto,2026-12-31,sim
+PES-BHZ-C1,CLIMA,60.62,Pesquisa de clima,2026-12-31,sim
+PES-BHZ-C1,PROD,109.68,Plataforma operacional,2026-12-31,sim
+PES-BHZ-C1,SLA,96.43,Plataforma de atendimento,2026-12-31,sim
+PES-BHZ-C1,TO90,19.91,Sistema de RH,2026-12-31,sim
+PES-BHZ-C2,ABS,4.36,Sistema de ponto,2026-12-31,sim
+PES-BHZ-C2,CLIMA,64.91,Pesquisa de clima,2026-12-31,sim
+PES-BHZ-C2,PROD,99.82,Plataforma operacional,2026-12-31,sim
+PES-BHZ-C2,SLA,98.27,Plataforma de atendimento,2026-12-31,sim
+PES-BHZ-C2,TO90,21.62,Sistema de RH,2026-12-31,sim
+TEC,CLIMA,62.08,Pesquisa de clima,2026-12-31,sim
+TEC,PROD,108.89,Plataforma operacional,2026-12-31,sim
+TEC,QA,91.62,Monitoria de qualidade,2026-12-31,sim
+TEC,SLA,84.94,Plataforma de atendimento,2026-12-31,sim
+TEC,TO90,22.71,Sistema de RH,2026-12-31,sim
+TEC-SAO,CLIMA,66.16,Pesquisa de clima,2026-12-31,sim
+TEC-SAO,PROD,98.22,Plataforma operacional,2026-12-31,sim
+TEC-SAO,QA,81.43,Monitoria de qualidade,2026-12-31,sim
+TEC-SAO,SLA,100.1,Plataforma de atendimento,2026-12-31,sim
+TEC-SAO,TO90,21.47,Sistema de RH,2026-12-31,sim
+TEC-SAO-C1,CLIMA,65.19,Pesquisa de clima,2026-12-31,sim
+TEC-SAO-C1,PROD,86.68,Plataforma operacional,2026-12-31,sim
+TEC-SAO-C1,QA,97.92,Monitoria de qualidade,2026-12-31,sim
+TEC-SAO-C1,SLA,91.58,Plataforma de atendimento,2026-12-31,sim
+TEC-SAO-C1,TO90,23.3,Sistema de RH,2026-12-31,sim
+TEC-SAO-C2,CLIMA,63.49,Pesquisa de clima,2026-12-31,sim
+TEC-SAO-C2,PROD,105.77,Plataforma operacional,2026-12-31,sim
+TEC-SAO-C2,QA,89.08,Monitoria de qualidade,2026-12-31,sim
+TEC-SAO-C2,SLA,87.29,Plataforma de atendimento,2026-12-31,sim
+TEC-SAO-C2,TO90,23.76,Sistema de RH,2026-12-31,sim
+TEC-CWB,CLIMA,57.77,Pesquisa de clima,2026-12-31,sim
+TEC-CWB,PROD,102.7,Plataforma operacional,2026-12-31,sim
+TEC-CWB,QA,104.05,Monitoria de qualidade,2026-12-31,sim
+TEC-CWB,SLA,100.24,Plataforma de atendimento,2026-12-31,sim
+TEC-CWB,TO90,22.33,Sistema de RH,2026-12-31,sim
+TEC-CWB-C1,CLIMA,69.61,Pesquisa de clima,2026-12-31,sim
+TEC-CWB-C1,PROD,96.72,Plataforma operacional,2026-12-31,sim
+TEC-CWB-C1,QA,94.43,Monitoria de qualidade,2026-12-31,sim
+TEC-CWB-C1,SLA,99.16,Plataforma de atendimento,2026-12-31,sim
+TEC-CWB-C1,TO90,22.3,Sistema de RH,2026-12-31,sim
+TEC-CWB-C2,CLIMA,61.25,Pesquisa de clima,2026-12-31,sim
+TEC-CWB-C2,PROD,105.22,Plataforma operacional,2026-12-31,sim
+TEC-CWB-C2,QA,97.29,Monitoria de qualidade,2026-12-31,sim
+TEC-CWB-C2,SLA,98.09,Plataforma de atendimento,2026-12-31,sim
+TEC-CWB-C2,TO90,23.5,Sistema de RH,2026-12-31,sim
+TEC-BHZ,CLIMA,60.75,Pesquisa de clima,2026-12-31,sim
+TEC-BHZ,PROD,102.48,Plataforma operacional,2026-12-31,sim
+TEC-BHZ,QA,93.77,Monitoria de qualidade,2026-12-31,sim
+TEC-BHZ,SLA,103.41,Plataforma de atendimento,2026-12-31,sim
+TEC-BHZ,TO90,17.49,Sistema de RH,2026-12-31,sim
+TEC-BHZ-C1,CLIMA,62.95,Pesquisa de clima,2026-12-31,sim
+TEC-BHZ-C1,PROD,95.72,Plataforma operacional,2026-12-31,sim
+TEC-BHZ-C1,QA,99.4,Monitoria de qualidade,2026-12-31,sim
+TEC-BHZ-C1,SLA,97.47,Plataforma de atendimento,2026-12-31,sim
+TEC-BHZ-C1,TO90,22.7,Sistema de RH,2026-12-31,sim
+TEC-BHZ-C2,CLIMA,65.54,Pesquisa de clima,2026-12-31,sim
+TEC-BHZ-C2,PROD,97.64,Plataforma operacional,2026-12-31,sim
+TEC-BHZ-C2,QA,95.53,Monitoria de qualidade,2026-12-31,sim
+TEC-BHZ-C2,SLA,99.08,Plataforma de atendimento,2026-12-31,sim
+TEC-BHZ-C2,TO90,21.41,Sistema de RH,2026-12-31,sim
