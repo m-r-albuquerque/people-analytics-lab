@@ -21,9 +21,9 @@ import math
 import random
 from pathlib import Path
 
-BASE = (Path.home() / "workspace/desenvolvimento-profissional/"
-        "people-analytics-lab/dados/candidatas.csv")
-SAIDA = Path(__file__).resolve().parent
+RAIZ = Path(__file__).resolve().parent.parent
+BASE = RAIZ / "dados" / "candidatas.csv"
+SAIDA = RAIZ / "dados"
 
 EXCLUIDAS = {"Rio de Janeiro", "Brasília", "Porto Alegre"}
 

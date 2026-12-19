@@ -27,7 +27,7 @@ grow with criteria, pay by clear rules.**
 Phase 1 listens: a SQL survey pipeline (raw → staging → mart) with
 margins of error, raking to correct for who did not respond, and
 small-cell suppression to protect anonymity. Phase 2 measures:
-cohort analysis of 8,000 hires with complete observation windows, so
+cohort analysis of 8,000 hires, restricted to complete observation windows (7,357 for the 90-day horizon), so
 recent cohorts do not look better simply for not having had time to
 leave. Phase 3 puts experience and behaviour in one star model and
 dashboard that must reproduce the analysis numbers exactly — a panel
@@ -104,21 +104,31 @@ dos atos:
 2. **Medir** — [`docs/fase-2-leitura.md`](docs/fase-2-leitura.md),
    [`docs/fase-2-roteiro.md`](docs/fase-2-roteiro.md) e
    [`python/gerar_admissoes_sinteticas.py`](python/gerar_admissoes_sinteticas.py).
-3. **Ver junto** — o painel em
+3. **Ver junto** — [`docs/fase-3-leitura.md`](docs/fase-3-leitura.md), o painel em
    [`python/painel_coortes.py`](python/painel_coortes.py) e as
    medidas versionadas em [`powerbi/medidas.dax`](powerbi/medidas.dax).
 4. **Agir sem vetar** — [`docs/fase-4-leitura.md`](docs/fase-4-leitura.md),
+   [`docs/fase-4-model-card.md`](docs/fase-4-model-card.md),
    [`python/scoring.py`](python/scoring.py),
    [`python/auditoria_vies.py`](python/auditoria_vies.py) e
    [`python/comparacao_modelos.py`](python/comparacao_modelos.py).
 5. **Crescer** — [`docs/fase-5-leitura.md`](docs/fase-5-leitura.md),
-   [`python/gerar_candidatas.py`](python/gerar_candidatas.py) e
-   [`dados/candidatas.csv`](dados/candidatas.csv).
-6. **Governar** — [`docs/fase-6-leitura.md`](docs/fase-6-leitura.md)
+   [`python/gerar_candidatas.py`](python/gerar_candidatas.py),
+   [`docs/fase-5-metodologia.md`](docs/fase-5-metodologia.md) e
+   [`docs/fase-5-roteiro-visita.md`](docs/fase-5-roteiro-visita.md).
+   A base `dados/candidatas.csv` é gerada pelo script e versionada
+   para conferência imediata.
+6. **Governar** — [`docs/fase-6-leitura.md`](docs/fase-6-leitura.md),
+   [`docs/fase-6-desenho.md`](docs/fase-6-desenho.md)
    e o painel de metas em
    [`python/painel_metas.py`](python/painel_metas.py).
 7. **Storytelling** — [`docs/fase-7-historia.md`](docs/fase-7-historia.md),
    que amarra os seis atos e declara as limitações em bloco.
+
+Apresentações: `docs/fase-5-apresentacao-diretoria.pptx`,
+`docs/fase-6-apresentacao-board.pptx` e
+`docs/fase-7-apresentacao-atos.pptx`; história em PDF:
+`docs/fase-7-historia.pdf`.
 
 ## Como rodar o essencial
 
@@ -131,9 +141,7 @@ streamlit run python/painel_metas.py     # painel da fase 6
 ```
 
 Os scripts de análise rodam direto, por exemplo
-`python python/raking.py` (fase 1) e `python python/scoring.py`
-(fase 4; requer também `scikit-learn`, fora do `requirements.txt`
-básico dos painéis). Os geradores em `python/gerar_*.py` recriam as
+`python python/raking.py` (fase 1) e `python python/scoring.py` (fase 4). Os geradores em `python/gerar_*.py` recriam as
 bases sintéticas em `dados/` — cada número deste README pode ser
 refeito a partir deles. Sem promessa além disso: não há serviço no
 ar nem pipeline agendado; é um laboratório executável e documentado.

@@ -24,8 +24,15 @@ score alto vira cuidado, nunca veto.
   grandeza do scoring que operei em 2010: ordena risco, não prevê
   o destino de ninguém.
 - Calibração por decil no teste: a saída real sobe de 19,9% no decil
-  de menor probabilidade prevista para 32,2% no de maior, com a
-  probabilidade média de cada decil próxima do realizado.
+  de menor probabilidade prevista para 32,2% no de maior, com desvio
+  médio ponderado de 2,0 pontos entre previsto e realizado e um decil
+  fora de ordem (o terceiro, 14,1%) — calibração suficiente para
+  priorizar, não para prometer taxa por faixa.
+- O limiar de sinalização e as faixas por recorte são quantis da
+  própria safra avaliada (leitura retrospectiva). Em operação, o
+  limiar viria da safra anterior fechada e seria aplicado na
+  admissão; a validação aqui também não aplica embargo de 90 dias
+  entre treino e teste.
 
 ## Auditoria por recorte (teste)
 Sinalizado = estar nos 20% de maior probabilidade prevista

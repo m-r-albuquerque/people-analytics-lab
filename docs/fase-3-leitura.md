@@ -24,9 +24,10 @@ comportamento, sem juntar planilhas na mão.
   percentual favorável, margem de erro — pode ser auditada linha a linha.
 - **Painel em Streamlit, modelo pensado para Power BI.** O desenho é o
   de um modelo estrela clássico de BI; a renderização foi feita em
-  Streamlit sobre o mesmo mart, por restrição prática da máquina de
-  trabalho. Trocar a camada de apresentação não muda nenhuma definição:
-  as medidas e os cortes são os mesmos.
+  Streamlit sobre os mesmos CSVs, reaplicando as regras do mart. As
+  definições de saída e retenção são as mesmas; o percentual favorável
+  do painel agrega os cinco blocos, enquanto a medida DAX versionada
+  é só do bloco bem-estar.
 
 ## Conferência
 

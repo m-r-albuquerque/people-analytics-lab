@@ -17,7 +17,7 @@ Estrutura de variáveis, por dimensão, com peso (1 a 8) e
 direção declarados para a etapa de scoring:
 
 Labor Workforce
-- populacao (real): peso 8, maior/melhor
+- populacao (real): entra em log, peso 3, maior/melhor (ver metodologia)
 - faixa_18_35_pct_sintetico: peso 7, maior/melhor
 - escolaridade_media_anos_sintetico: peso 6, maior/melhor
 - universidades_sintetico (fator acelerador): peso 5, maior/melhor

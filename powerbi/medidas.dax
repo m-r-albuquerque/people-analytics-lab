@@ -1,4 +1,6 @@
 // Fase 3 — medidas DAX (colar uma a uma no Power BI Desktop)
+// Desenho de medidas versionado; ainda não executado num .pbix.
+// A renderização entregue é o painel Streamlit sobre os CSVs.
 // Regra do modelo: saída/retenção sempre filtram janela_completa_90,
 // para nenhuma safra recente parecer reter mais por falta de observação.
 
@@ -11,6 +13,7 @@ Saidas ate 90 dias =
 CALCULATE (
     [Admissoes],
     fato_admissoes[janela_completa_90] = TRUE (),
+    fato_admissoes[dias_ate_saida] <> BLANK (),
     fato_admissoes[dias_ate_saida] <= 90
 )
 

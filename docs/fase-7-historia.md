@@ -45,7 +45,7 @@ Toda operação de pessoas começa, ou deveria começar, ouvindo. A pesquisa de 
 
 Por isso a primeira pergunta deste ato não é "qual é o clima?". É anterior: quem respondeu, quem faltou, e o que a ausência faz com a média? Ouvir bem começa por medir a própria escuta.
 
-A base sintética desta fase tem 6.000 respondentes, distribuídos por quatro campi, respondendo a cinco blocos de perguntas. É uma escala parecida com a das pesquisas reais que operei: grande o bastante para recortes, pequena o bastante para que cada recorte precise de cuidado estatístico. E o primeiro achado já separa os campi. Belo Horizonte registra bem-estar de 3,82 e pertencimento de 3,81. Natal registra 3,67 e 3,65 nos mesmos blocos. No indicador favorável, a distância é de 65,2% contra 58,0%.
+A base sintética desta fase tem 6.000 respondentes, distribuídos por quatro campi, respondendo a cinco blocos de perguntas. É uma escala parecida com a das pesquisas reais que operei: grande o bastante para recortes, pequena o bastante para que cada recorte precise de cuidado estatístico. E o primeiro achado já separa os campi. Belo Horizonte registra bem-estar de 3,82 e pertencimento de 3,81. Natal registra 3,67 e 3,65 nos mesmos blocos. No favorável de bem-estar, a distância é de 65,2% contra 58,0%.
 
 Número sozinho, porém, não decide nada. A pergunta seguinte é se essa diferença é real ou ruído de amostra. As margens de erro são de 3,2 pontos percentuais em um campus e 2,1 no outro — intervalos que não se sobrepõem. A diferença de experiência entre Belo Horizonte e Natal não é flutuação de quem calhou de responder. É um padrão que pede explicação, e que os atos seguintes vão reencontrar pelo comportamento: quem sai cedo, onde sai, em que modo de trabalho.
 
@@ -57,7 +57,7 @@ O segundo cuidado é o anonimato. Células pequenas são suprimidas com um n mí
 
 O que este ato sustenta, então, não é um ranking de campi. É uma disciplina: ouvir é medir, inclusive a própria escuta. A experiência declarada aponta um campus mais frágil. A pergunta que fica é se o comportamento confirma — se as pessoas de Natal não só declaram uma experiência pior, mas também saem mais cedo. É a pergunta do Ato II.
 
-> **Porta aberta —** Quem não respondeu à última pesquisa da sua operação — e o que a ausência fez com a média que foi apresentada? Para aprofundar: a leitura da fase 1, o dicionário de dados e o checklist de LGPD do listening estão no repositório, com o pipeline e a ponderação reproduzíveis.
+> **Porta aberta —** Quem não respondeu à última pesquisa da sua operação — e o que a ausência fez com a média que foi apresentada? Para aprofundar: o roteiro da fase 1, o dicionário de dados e o checklist de LGPD do listening estão no repositório, com o pipeline e a ponderação reproduzíveis.
 
 ---
 
@@ -69,7 +69,7 @@ Todo mundo sabe que "o turnover está alto". Quase ninguém sabe onde ele mora. 
 
 Antes do primeiro número, um cuidado que decide se a medida é medida ou ilusão: a censura à direita. Uma safra contratada há pouco tempo parece reter mais simplesmente porque ainda não teve tempo de sair. Comparar uma safra recente com uma antiga, sem janela completa de observação, é comparar quem já enfrentou o risco inteiro com quem enfrentou só o começo dele. A regra aqui é simples e inegociável: só entra na comparação quem teve a janela completa para sair. É a segunda recusa do projeto — não comparar safra sem janela.
 
-Com essa regra, a base reúne 8.000 admissões sintéticas, com retenção de 75,3% em 90 dias. Um quarto das pessoas, aproximadamente, não completa o primeiro trimestre. A pergunta é onde esse quarto está.
+Com essa regra, a base reúne 8.000 admissões sintéticas; entre as 7.357 com janela completa de 90 dias, a retenção é de 75,3%. Um quarto das pessoas, aproximadamente, não completa o primeiro trimestre. A pergunta é onde esse quarto está.
 
 O maior divisor é o modo de trabalho. A saída precoce é de 28,6% no presencial contra 19,9% no remoto — uma diferença de 8,7 pontos percentuais, com intervalo de confiança de 95% entre 6,2 e 11,2 pontos. O intervalo inteiro está longe de zero: não é ruído, é estrutura. As curvas de sobrevivência em 90 dias contam a mesma história por outro ângulo: 71,4% no presencial, 78,7% no híbrido, 79,8% no remoto. A curva do presencial se descola cedo e não volta.
 
@@ -121,7 +121,7 @@ A base do modelo reúne 7.357 admissões com janela completa de observação, co
 
 A validação é temporal: o modelo é testado em safras posteriores às que o treinaram, como aconteceria no uso real. O resultado é um AUC de 0,582. Convém traduzir sem enfeite: é um sinal modesto. A saída real vai de 19,9% no decil de menor score a 32,2% no decil de maior score — o modelo ordena o risco, separa quem sai mais de quem sai menos, mas está longe de saber quem vai sair. Quem promete mais que isso, com variáveis de admissão, está vendendo certeza que os dados não têm.
 
-Um modelo mais complexo foi testado como régua: gradient boosting, com AUC de 0,540, sem ganho sobre o modelo explicável. Fica o modelo que se consegue explicar para um gestor, para um auditor e, se preciso, para a própria pessoa pontuada. Complexidade que não entrega desempenho é só custo de explicação — e, num instrumento que toca a entrada de pessoas na empresa, explicação não é luxo. É requisito.
+Um modelo mais complexo foi testado como régua: gradient boosting, com AUC de 0,540, pior que o modelo explicável neste corte — e mal calibrado: o decil mais alto prevê 47,6% e realiza 32,0%. Fica o modelo que se consegue explicar para um gestor, para um auditor e, se preciso, para a própria pessoa pontuada. Complexidade que não entrega desempenho é só custo de explicação — e, num instrumento que toca a entrada de pessoas na empresa, explicação não é luxo. É requisito.
 
 > **Evidência —** Validação temporal com AUC de 0,582; saída real de 19,9% no decil mais baixo a 32,2% no mais alto. Gradient boosting em 0,540, sem ganho: fica o modelo explicável.
 
@@ -133,7 +133,7 @@ A decisão, então, foi sinalizar dentro de cada recorte campus × modo de traba
 
 E porque apoiar custa tempo de gente, o desenho inclui um grupo de controle de 20% das admissões, sem exibição do score, para que o efeito das ações possa ser medido em vez de presumido. Aqui a honestidade precisa ser completa: o controle está desenhado, o efeito ainda não foi estimado. O modelo não reduziu turnover neste projeto; ele foi desenhado para que a redução, se vier, possa ser provada. Declarar essa fronteira é parte do rigor — e é também o que separa este trabalho de marketing vazio.
 
-A carga operacional foi simulada sobre a safra mais recente, para que a decisão não fosse tomada no escuro. A lista operacional tem 2.056 linhas. São 71 check-ins de treinamento por 100 admissões, já descontado o grupo de controle. É trabalho real, que precisa caber na agenda de quem recebe gente nova. Um desenho que ignora a própria carga morre na primeira semana de operação, por melhor que seja a estatística.
+A carga operacional foi simulada sobre a safra mais recente, para que a decisão não fosse tomada no escuro. A lista operacional tem 2.056 linhas. São cerca de 71 check-ins de treinamento por 100 admissões nesta simulação (72 no desenho), já descontado o grupo de controle. É trabalho real, que precisa caber na agenda de quem recebe gente nova. Um desenho que ignora a própria carga morre na primeira semana de operação, por melhor que seja a estatística.
 
 Por que vale o esforço? O diagnóstico de reposição responde. Para manter 100 pessoas após 90 dias, Natal presencial exige 46,4 reposições. Belo Horizonte remoto exige 19,0. O custo da saída precoce não está espalhado pela empresa; está concentrado em recortes nomeáveis, e é exatamente lá que o acompanhamento rende. Apoiar quem entra onde a entrada é mais frágil não é gesto de boa vontade. É onde o retorno mora.
 
@@ -155,11 +155,11 @@ Antes de qualquer cálculo, três princípios foram declarados. Primeiro: escala
 
 Desses princípios decorre o desenho. O piso é de 400 mil habitantes. Vinte cidades candidatas, estratificadas por região, entram na comparação. A população é real, do IBGE 2025; as demais variáveis são sintéticas e rotuladas como tal — quem lê sabe exatamente onde termina o dado público e onde começa a simulação. Os pesos dos atributos são declarados, de 1 a 8, escolhidos antes do cálculo e expostos para discussão, não estimados a partir de um resultado desejado. A população entra em logaritmo, com peso 3 de um total de 79 — 3,8% da decisão. As contagens viram taxa por 100 mil habitantes. O tamanho conta. Conta uma vez, no lugar dele.
 
-Na primeira rodada, com as 20 candidatas, o topo é Rio de Janeiro, com 63,8 pontos, seguido de Florianópolis, com 56,4, e Maceió, com 54,4. A quarta colocada está a apenas 0,5 ponto da terceira, e as margens entre as candidatas do bloco da frente ficam entre 0,5 e 0,9 ponto. Margem pequena é informação, não defeito: ela diz que o modelo, com a incerteza das variáveis que tem, não distingue essas cidades com a precisão que um veredito exigiria. Margem pequena recomenda lista curta, não coroação.
+Na primeira rodada, com as 20 candidatas, o topo é Rio de Janeiro, com 63,8 pontos, seguido de Florianópolis, com 56,4, e Maceió, com 54,4. A quarta colocada está a apenas 0,5 ponto da terceira, e a quinta, a 0,9: do terceiro lugar para baixo, o bloco é praticamente equivalente. Margem pequena é informação, não defeito: ela diz que o modelo, com a incerteza das variáveis que tem, não distingue essas cidades com a precisão que um veredito exigiria. Margem pequena recomenda lista curta, não coroação.
 
 Um teste simples confirma que o desenho fez o que prometeu. A correlação de Spearman entre a posição no ranking e a população é de −0,31: tamanho influencia a posição, sem decidir sozinho. Se o ranking fosse só população disfarçada, essa correlação contaria outra história.
 
-> **Evidência —** Nas 20 candidatas: Rio de Janeiro 63,8, Florianópolis 56,4, Maceió 54,4, com margens de 0,5 a 0,9 ponto no bloco da frente. Spearman de −0,31 entre posição e população: o tamanho influencia, sem decidir sozinho.
+> **Evidência —** Nas 20 candidatas: Rio de Janeiro 63,8, Florianópolis 56,4, Maceió 54,4, com a quarta a 0,5 ponto da terceira e a quinta a 0,9. Spearman de −0,31 entre posição e população: o tamanho influencia, sem decidir sozinho.
 
 Então entra a diretoria — e entra do jeito certo: declarando. Rio de Janeiro, Brasília e Porto Alegre foram excluídas por decisão qualitativa registrada, antes do recálculo, com os motivos escritos. Isso mantém auditável a fronteira entre o que o modelo mede e o que a diretoria decide. Modelo não decide sozinho; diretoria não decide escondida atrás do modelo. Cada um assina a sua parte.
 
@@ -179,7 +179,7 @@ Um comparativo amarra este ato aos anteriores. As cinco primeiras candidatas pon
 
 No fim do ano, todo sistema de metas vira uma pergunta simples e perigosa: quanto cada um recebe, e quem decide a regra? Se a regra nasce depois do resultado, ela não é regra. É negociação — e negociação sobre bônus, depois que todos já sabem quanto alcançaram, corrói a confiança no sistema inteiro, mesmo quando cada ajuste individual parece razoável. A quinta recusa do projeto é não escrever a regra do bônus depois do resultado.
 
-Governar, neste ato, começa pela estrutura. A hierarquia tem 187 unidades. A cascata reúne 843 metas: 503 quantitativas, vindas de sistema fonte, e 340 qualitativas, com evidência registrada — porque meta qualitativa sem evidência vira opinião com peso no pagamento. O template de preenchimento é compartilhável e mostra a origem de cada campo por cor: o que veio do sistema, o que é preenchimento manual, o que é cálculo. A importação interrompe diante de erro em vez de consolidar em silêncio; erro de importação descoberto no fechamento é erro que já virou pagamento. E o acesso é travado por subárvore hierárquica: cada gestor enxerga a própria unidade e as subordinadas, nada além. Dado de remuneração não é dado de curiosidade.
+Governar, neste ato, começa pela estrutura. A hierarquia tem 187 unidades. A cascata reúne 843 metas: 503 quantitativas (502 de sistema fonte e um ajuste manual justificado no fechamento simulado) e 340 qualitativas, com evidência registrada — porque meta qualitativa sem evidência vira opinião com peso no pagamento. O template de preenchimento é compartilhável e mostra a origem de cada campo por cor: o que veio do sistema, o que é preenchimento manual, o que é cálculo. A importação interrompe diante de erro em vez de consolidar em silêncio; erro de importação descoberto no fechamento é erro que já virou pagamento. E o acesso é travado por subárvore hierárquica: cada gestor enxerga a própria unidade e as subordinadas, nada além. Dado de remuneração não é dado de curiosidade.
 
 O fechamento do ciclo mostra por que a regra precisa existir antes. O alcance da empresa é de 100,3%. Se o pagamento fosse a média dos alcances, a história terminaria aí, com bônus cheio e teto ignorado. Mas o fator final médio é de 0,919. Entre o alcance e o pagamento moram as travas declaradas: alcance acima do teto não paga sem limite, meta abaixo do piso não é compensada pelo brilho das outras, e nenhuma redução aparece sem causa nomeada. São 84 unidades elegíveis ao bônus. Oito tiveram trava aplicada, cada uma com a causa registrada. O bônus calculado é de R$ 3.210.019,63, sobre um alvo de R$ 3.472.188,60.
 

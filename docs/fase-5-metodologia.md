@@ -1,5 +1,8 @@
 # Fase 5 — Metodologia de seleção de nova localidade
 
+> Etapa quantitativa. A decisão final — exclusões de diretoria e pool de cinco visitas — está em `docs/fase-5-diretoria.md` e `docs/fase-5-leitura.md`.
+
+
 ## 1. Pergunta de decisão
 
 A pergunta que orienta esta fase é onde expandir a operação para
