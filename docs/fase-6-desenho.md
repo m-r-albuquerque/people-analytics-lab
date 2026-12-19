@@ -14,7 +14,7 @@ o insumo da seguinte, e nenhuma etapa reescreve a anterior.
 
 ## Premissas de partida
 
-Quatro princípios governam o desenho, declarados antes de qualquer
+Cinco princípios governam o desenho, declarados antes de qualquer
 cálculo:
 
 1. **Meta nasce em cascata, não por negociação isolada.** A referência
@@ -27,6 +27,13 @@ cálculo:
 4. **Alcance, pagamento e governança são grandezas distintas.** A
    curva de pagamento tem piso e teto; travas de governança atuam
    depois da ponderação e ficam nomeadas unidade a unidade.
+5. **Visibilidade segue a hierarquia.** Cada papel gestor enxerga
+   apenas a própria unidade e a respectiva subárvore de subordinados,
+   diretos e indiretos. Detalhe de meta, resultado e bônus é
+   informação de gestão da linha hierárquica responsável, não de
+   consulta irrestrita: unidade pai, irmã ou de outra diretoria está
+   fora do universo visível, e a restrição é aplicada na base
+   carregada, antes de qualquer visão, filtro, ranking ou download.
 
 ## Estrutura hierárquica
 
@@ -146,13 +153,49 @@ operação.
 ## Painel de metas
 
 O painel, no mesmo padrão visual do painel da fase 3, apresenta
-indicadores do recorte, alcance por campus e por área, alcance médio
-por meta com o piso de pagamento assinalado, ranking de unidades,
-bônus alvo e calculado por nível, unidades com trava e distribuição
-das notas qualitativas. Filtros por campus, área e nível atuam sobre
-todas as abas, e o fechamento do recorte pode ser baixado em CSV. A
+indicadores do recorte visível, alcance por campus e por área, alcance
+médio por meta com o piso de pagamento assinalado, ranking de
+unidades, bônus alvo e calculado por nível, unidades com trava e
+distribuição das notas qualitativas. Filtros por campus, área e nível
+atuam sobre todas as abas, sempre dentro do universo visível do papel
+gestor, e o fechamento do recorte visível pode ser baixado em CSV. A
 leitura executiva do painel separa alcance, fator e travas, para que
 nenhuma redução de bônus apareça sem causa.
+
+## Acesso por hierarquia e tela do gestor
+
+A seleção do papel gestor, pelo código da unidade gestora, simula o
+login: em ambiente real, a identidade viria da autenticação
+corporativa e o vínculo com a unidade seria resolvido no servidor.
+Autenticam os papéis titulares da empresa à coordenação; equipes não
+têm titular nem metas próprias nesta fase e não autenticam.
+
+A regra de acesso é uma só e precede qualquer renderização: o
+universo visível é a subárvore da unidade do papel gestor. A
+restrição é aplicada às bases de fechamento e de metas no momento da
+carga, de modo que agregações, rankings e downloads já nascem
+restritos — unidade fora da subárvore não é apenas escondida da
+interface, não entra em nenhuma visão. A tela individual de uma
+unidade passa por verificação explícita de acesso antes de exibir
+metas, resultados, alcances, itens qualitativos, travas e fator de
+bônus; fora da subárvore, a resposta é negação sem exibição de dado,
+inclusive sem confirmar detalhes da unidade solicitada.
+
+Dentro do universo visível, a navegação segue a granularidade da
+hierarquia: árvore de subordinados com indentação por profundidade,
+caminho da unidade do papel gestor até a unidade selecionada sem
+expor ancestrais acima do papel, tela individual por gestor com o
+detalhe completo das metas quantitativas e dos itens qualitativos, e
+visão consolidada dos subordinados diretos e indiretos, com alcance
+médio por nível e fechamento baixável restrito à subárvore. Equipes
+aparecem na árvore para headcount e contexto operacional, com a
+indicação de que a cascata para na coordenação responsável.
+
+A regra é lógica pura sobre a tabela de estrutura, isolada da
+interface e coberta por teste automatizado do permitido — própria
+unidade, subordinado direto e indireto — e do negado — unidade pai,
+irmã, de outra diretoria e inexistente —, além do filtro aplicado às
+bases do painel.
 
 ## Limitações honestas
 
@@ -169,6 +212,10 @@ nenhuma redução de bônus apareça sem causa.
 - Metas de equipe não entram no fechamento de bônus desta fase; a
   cascata para no nível de coordenação, e equipes constam da
   estrutura para headcount e contexto operacional.
+- A seleção do papel gestor no painel simula o login para fins do
+  exercício; não é autenticação. Em ambiente real, identidade,
+  vínculo com a unidade gestora e a restrição por subárvore pertencem
+  ao servidor e à trilha de auditoria de acesso, não à interface.
 
 ## Como rodar
 
@@ -182,7 +229,8 @@ Dependências além das fases anteriores: `openpyxl`, para o template.
 4. python python/importar_template.py template/template_metas_exemplo.xlsx --resultados dados/resultados_automatizados.csv
 5. python python/motor_metas_bonus.py
 6. python python/testar_fase6.py
-7. streamlit run python/painel_metas.py
+7. python python/testar_acesso_gestor.py
+8. streamlit run python/painel_metas.py
 ```
 
 O passo 3 gera o exemplo preenchido que exercita o ciclo de ponta a
