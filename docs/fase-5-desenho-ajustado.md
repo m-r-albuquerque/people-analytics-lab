@@ -1,4 +1,6 @@
-# Fase 5 — desenho ajustado (18/12/2026)
+# Fase 5 — desenho ajustado
+
+> **Registro de desenho, superado na conclusão.** Documento de processo da fase 5; a etapa quantitativa está em `docs/fase-5-metodologia.md` e a decisão final — exclusões qualitativas e pool de cinco visitas — em `docs/fase-5-diretoria.md` e `docs/fase-5-leitura.md`. A conclusão de três finalistas registrada aqui não é a conclusão vigente.
 
 ## Expansão para onde ainda não está
 

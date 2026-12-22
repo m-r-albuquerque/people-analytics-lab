@@ -1,12 +1,14 @@
 # Fase 3 — Power BI/DAX em modelo estrela
 
+> **Registro de desenho, superado na camada de apresentação.** Documento de processo da fase 3; a entrega vigente — painel em Streamlit sobre os CSVs, reaplicando as regras do mart, com medidas DAX versionadas — está descrita em `docs/fase-3-leitura.md`. Passos referentes a arquivo .pbix e exportação de páginas não correspondem à entrega final.
+
 ## Objetivo
 Transformar o diagnóstico das fases 1 e 2 em painel executivo: o listening
 (fase 1) e as coortes (fase 2) da mesma empresa fictícia, no mesmo modelo,
 com as medidas em DAX versionadas no repositório — não escondidas dentro do
 arquivo .pbix.
 
-## Decisões de desenho (para aprovar antes de montar)
+## Decisões de desenho
 1. **Duas tabelas fato, dimensões conformadas.** `fato_admissoes` (1 linha por
    admissão, 8.000) e `fato_respondentes` (1 linha por respondente da fase 1)
    compartilham `dim_campus`, `dim_modo_trabalho`, `dim_operacao` e
@@ -25,7 +27,6 @@ arquivo .pbix.
    em imagem/PDF para o portfólio.
 
 ## Passos
-1. Conferir Power BI Desktop instalado e logado (conta pessoal).
 2. Rodar `sql/05_mart_estrela.sql`: fato de admissões com flags de janela e
    dias até a saída, fato de respondentes normalizado e dimensões.
 3. Importar os marts no Power BI (PostgreSQL local ou CSV exportado) e montar

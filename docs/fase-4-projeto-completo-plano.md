@@ -1,5 +1,7 @@
 # Fase 4 aprofundada — projeto completo de combate à propensão ao turnover em 90 dias
 
+> **Registro de desenho, executado.** Plano do aprofundamento da fase 4, mantido como registro histórico; as etapas foram executadas e os resultados estão em `docs/fase-4-leitura.md`, com as apresentações de operações e técnica em `docs/`.
+
 ## Briefing simulado
 
 A diretoria geral de operações incumbiu a área de criar um modelo
@@ -18,7 +20,7 @@ turnover em 90 dias.
    método, validação, calibração, auditoria de viés, model card e
    desenho de implantação com grupo de controle.
 
-## Etapas propostas
+## Etapas do desenho
 
 1. Comparação de modelos: regressão logística (principal,
    explicável) vs. gradient boosting (régua), mesmo corte temporal,

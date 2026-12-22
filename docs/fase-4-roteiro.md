@@ -1,14 +1,16 @@
 # Fase 4 — Scoring de propensão à saída precoce (refeito)
 
+> **Registro de desenho.** Documento de processo da fase 4, mantido como registro histórico do desenho; resultados, aprofundamento e regra de uso vigentes estão em `docs/fase-4-leitura.md` e `docs/fase-4-model-card.md`.
+
 ## Objetivo
 Reconstruir, sobre a mesma empresa fictícia das fases 1–3, a lógica do
 scoring de turnover: estimar já na admissão a probabilidade de saída até
 90 dias, para priorizar acompanhamento — não para barrar contratação.
-É a fase que conversa direto com o OnTarget, com os cuidados que hoje
+É a fase que conversa direto com o OnTarget — o scoring operacional de propensão ao turnover implantado com fornecedor global em 2013–2015 —, com os cuidados que hoje
 fazem parte do desenho: validação fora da amostra, grupo de controle e
 auditoria de viés.
 
-## Decisões de desenho (para aprovar antes de montar)
+## Decisões de desenho
 1. **Alvo e janela.** Saída até 90 dias, só com janela completa (a flag
    `janela_completa_90` do mart da fase 3). Quem ainda não teve 90 dias
    não entra nem como "ficou" — a censura da fase 2 continua valendo.
@@ -28,7 +30,7 @@ auditoria de viés.
    deixa registrado o desenho de implantação: 20% sem exibição do score
    para medir o efeito da intervenção. Como os dados são sintéticos e
    históricos, o efeito não é estimado — o desenho é o entregável,
-   igual à ressalva honesta que acompanha o claim do OnTarget.
+   igual à ressalva honesta que acompanha o claim do OnTarget (o scoring operacional da época, implantado com fornecedor).
 6. **Auditoria de viés por recorte.** Taxa de sinalização e erro do
    modelo por campus e modo de trabalho, para mostrar onde o score
    concentra risco e se erra mais em algum grupo. Score alto vira

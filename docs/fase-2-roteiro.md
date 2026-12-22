@@ -1,5 +1,7 @@
 # Fase 2 — coortes em Python/pandas
 
+> **Registro de desenho.** Documento de processo da fase 2, mantido como registro histórico do desenho; os resultados e a leitura vigente estão em `docs/fase-2-leitura.md`. Itens assinalados descrevem o desenho executado.
+
 ## Objetivo
 Provar, em Python executável, a análise de desligamentos por safra que operei por anos: retenção por coorte de admissão, saída até 90 dias, curvas de sobrevivência e significância dos deltas.
 
@@ -12,7 +14,7 @@ Provar, em Python executável, a análise de desligamentos por safra que operei 
 6. Leitura executiva curta: onde a saída precoce se concentra e o que isso sugere (`docs/fase-2-leitura.md`). ✔
 7. Dicionário de dados da fase e atualização do README. ✔
 
-## Sinergia entre fases (aprovado em 14/12/2026)
+## Sinergia entre fases
 Empresa fictícia única, mesmos campi/operações/modos da fase 1; fio narrativo no README; banco, schemas e dicionário compartilhados. Sete fases no total:
 1. Pipeline SQL de survey (listening).
 2. Coortes em Python/pandas.

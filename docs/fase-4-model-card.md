@@ -57,7 +57,7 @@ Sinalizado = estar nos 20% de maior probabilidade prevista
 - Grupo de controle de 20% sem exibição do score, para medir o
   efeito do acompanhamento — desenho registrado, efeito não estimado
   nestes dados sintéticos e históricos. É a mesma ressalva honesta
-  que acompanha o claim do OnTarget: o modelo prova ordenar risco;
+  que acompanha o claim do OnTarget — o scoring operacional de propensão ao turnover implantado com fornecedor global em 2013–2015 —: o modelo prova ordenar risco;
   só o controle provaria o efeito da intervenção.
 - Regra de uso: sinalização dentro do recorte, acompanhamento
   reforçado, proibido uso como veto ou critério de seleção.
