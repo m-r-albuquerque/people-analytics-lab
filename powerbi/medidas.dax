@@ -1,8 +1,23 @@
 // Fase 3 — medidas DAX (colar uma a uma no Power BI Desktop)
-// Desenho de medidas versionado; ainda não executado num .pbix.
-// A renderização entregue é o painel Streamlit sobre os CSVs.
+// Um dos dois desenhos oficiais da camada de apresentação; o outro é
+// o painel Streamlit sobre os CSVs. A decisão e os prós e contras de
+// cada desenho estão em docs/fase-3-desenho-apresentacao.md.
 // Regra do modelo: saída/retenção sempre filtram janela_completa_90,
 // para nenhuma safra recente parecer reter mais por falta de observação.
+// Saída conta só quem saiu: o filtro dias_ate_saida <> BLANK () é
+// obrigatório, porque em comparação numérica o branco vale zero e
+// quem não saiu entraria como saída imediata (95,3% em vez de 24,7%).
+//
+// Conferência após a montagem do .pbix, contra os valores de
+// referência recomputados dos CSVs (detalhe no documento de desenho):
+//   Admissoes = 8.000 · Base 90 dias = 7.357 · Saidas ate 90 dias = 1.817
+//   Saida ate 90 dias % = 24,7% · Retencao 90 dias % = 75,3%
+//   Presencial 28,6% (base 3.737) · Híbrido 21,1% (base 2.173)
+//   Remoto 19,9% (base 1.447) · Natal 28,2% · São Paulo 22,8%
+//   Respondentes = 6.000
+//   Favoravel bem-estar %: Belo Horizonte 65,2% · Natal 58,0%
+// Divergência não se corrige ajustando número: registra-se e
+// procura-se a definição que divergiu.
 
 Admissoes = COUNTROWS ( fato_admissoes )
 
@@ -22,7 +37,10 @@ DIVIDE ( [Saidas ate 90 dias], [Base 90 dias] )
 
 Retencao 90 dias % = 1 - [Saida ate 90 dias %]
 
-// Diferença do corte atual para o geral, em pontos percentuais
+// Diferença do corte atual para o geral, em pontos percentuais.
+// Limpa só as três dimensões conformadas: filtro por coluna da fato
+// (faixa salarial, escolaridade) contamina o "geral" — usar a medida
+// apenas em cortes de campus, modo e operação.
 Saida 90 vs geral (pp) =
 VAR geral =
     CALCULATE ( [Saida ate 90 dias %], ALL ( dim_campus ), ALL ( dim_modo_trabalho ), ALL ( dim_operacao ) )
@@ -31,6 +49,8 @@ RETURN
 
 Respondentes = COUNTROWS ( fato_respondentes )
 
+// Favorável só do bloco bem-estar. Não confundir com o favorável do
+// painel Streamlit, que agrega os cinco blocos do listening.
 Favoravel bem-estar % =
 DIVIDE (
     CALCULATE ( [Respondentes], fato_respondentes[nota_bem_estar] >= 4 ),

@@ -15,28 +15,46 @@ comportamento, sem juntar planilhas na mão.
   ter tido tempo de sair — o cuidado metodológico da fase 2 virou
   estrutura, não lembrança de quem monta o visual.
 - **Normalização antes do modelo.** O modo de trabalho vinha grafado de
-  um jeito no listening e de outro nas admissões; o mart padroniza
-  antes de conformar a dimensão, senão o cruzamento quebra em dois
-  valores para o mesmo conceito.
+  um jeito no listening e de outro nas admissões, e a operação vinha
+  "Back office" no listening e "Backoffice" nas admissões; o mart
+  padroniza antes de conformar a dimensão, senão o cruzamento quebra
+  em dois valores para o mesmo conceito.
 - **Medidas versionadas.** As medidas DAX ficam em arquivo no
   repositório, legíveis e revisáveis, em vez de escondidas dentro de um
   binário. A definição de cada indicador — saída até 90 dias, retenção,
   percentual favorável, margem de erro — pode ser auditada linha a linha.
-- **Painel em Streamlit, modelo pensado para Power BI.** O desenho é o
-  de um modelo estrela clássico de BI; a renderização foi feita em
-  Streamlit sobre os mesmos CSVs, reaplicando as regras do mart. As
-  definições de saída e retenção são as mesmas; o percentual favorável
-  do painel agrega os cinco blocos, enquanto a medida DAX versionada
-  é só do bloco bem-estar.
+- **Dois desenhos oficiais de apresentação.** O modelo estrela é
+  apresentado em Power BI, com as medidas DAX versionadas, e em painel
+  Streamlit sobre os mesmos CSVs, reaplicando as regras do mart. Cada
+  desenho prova uma coisa: o Power BI, modelagem dimensional e DAX na
+  ferramenta de mercado; o Streamlit, reprodutibilidade por código sem
+  licença, com Kaplan-Meier e intervalos de confiança no mesmo
+  artefato. Prós, contras e critério de escolha por contexto estão em
+  `docs/fase-3-desenho-apresentacao.md`. As definições de saída e
+  retenção são as mesmas nos dois; o percentual favorável do painel
+  agrega os cinco blocos, enquanto a medida DAX versionada é só do
+  bloco bem-estar.
+
+> **Estado da montagem.** O painel Streamlit está entregue e reproduz
+> os valores de referência. As medidas DAX estão versionadas e
+> corrigidas — inclusive o filtro que impede quem não saiu de contar
+> como saída —, mas a montagem do arquivo `.pbix` e a conferência
+> medida a medida dentro do Power BI ainda não foram executadas. Até
+> essa conferência ser registrada, o desenho Power BI consta como
+> oficial em montagem, não como prova executada; nenhum número desta
+> leitura depende dele.
 
 ## Conferência
 
 Um painel só vale se reproduz a análise que o originou. Recalculei os
 números a partir das bases e eles batem com a leitura da fase 2:
-saída até 90 dias de 28,6% no presencial, 21,1% no híbrido e 19,9% no
-remoto; Natal com 28,2% contra 22,8% de São Paulo; faixa salarial até
-R$ 1.900 com 30,2% contra 22,9% acima dela; retenção geral de 75,3%
-em 90 dias.
+base com janela completa de 90 dias de 7.357 admissões, saída até 90
+dias de 24,7% no geral — 28,6% no presencial (base 3.737), 21,1% no
+híbrido (base 2.173) e 19,9% no remoto (base 1.447); Natal com 28,2%
+contra 22,8% de São Paulo; faixa salarial até R$ 1.900 com 30,2%
+contra 22,9% acima dela; retenção geral de 75,3% em 90 dias. São
+esses os valores de referência que a montagem em Power BI tem de
+reproduzir, corte a corte, conforme a tabela do documento de desenho.
 
 ## O que o painel mostra
 
