@@ -13,6 +13,10 @@ conhecida. Isso não é uma ressalva tímida no fim da página: é o pacto
 de leitura. O que o projeto reconstrói é o modo de decidir; nenhum
 número aqui afirma algo sobre uma empresa ou uma cidade real.
 
+Portal profissional, com trajetória, cases e a história deste projeto em
+versão web: [m-r-albuquerque.github.io](https://m-r-albuquerque.github.io)
+· [História em 20 minutos](https://m-r-albuquerque.github.io/lab/historia/)
+
 ## English summary
 
 I rebuild, with synthetic data and a modern stack, the employee
