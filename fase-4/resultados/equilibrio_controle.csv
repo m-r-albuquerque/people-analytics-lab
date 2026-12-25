@@ -1,0 +1,31 @@
+faixa,campus,modo,n,controle_n,controle_pct
+alta,Belo Horizonte,Presencial,24,5,0.20833333333333334
+alta,Curitiba,Presencial,28,6,0.21428571428571427
+alta,Natal,Híbrido,32,6,0.1875
+alta,Natal,Presencial,261,52,0.19923371647509577
+alta,Natal,Remoto,15,3,0.2
+alta,São Paulo,Presencial,39,8,0.20512820512820512
+baixa,Belo Horizonte,Híbrido,78,16,0.20512820512820512
+baixa,Belo Horizonte,Presencial,41,8,0.1951219512195122
+baixa,Belo Horizonte,Remoto,57,11,0.19298245614035087
+baixa,Curitiba,Híbrido,108,22,0.2037037037037037
+baixa,Curitiba,Presencial,65,13,0.2
+baixa,Curitiba,Remoto,77,15,0.19480519480519481
+baixa,Natal,Híbrido,38,8,0.21052631578947367
+baixa,Natal,Presencial,9,2,0.2222222222222222
+baixa,Natal,Remoto,106,21,0.19811320754716982
+baixa,São Paulo,Híbrido,160,32,0.2
+baixa,São Paulo,Presencial,162,32,0.19753086419753085
+baixa,São Paulo,Remoto,130,26,0.2
+media,Belo Horizonte,Híbrido,11,2,0.18181818181818182
+media,Belo Horizonte,Presencial,95,19,0.2
+media,Belo Horizonte,Remoto,4,1,0.25
+media,Curitiba,Híbrido,34,7,0.20588235294117646
+media,Curitiba,Presencial,92,18,0.1956521739130435
+media,Curitiba,Remoto,6,1,0.16666666666666666
+media,Natal,Híbrido,115,23,0.2
+media,Natal,Presencial,99,20,0.20202020202020202
+media,Natal,Remoto,29,6,0.20689655172413793
+media,São Paulo,Híbrido,35,7,0.2
+media,São Paulo,Presencial,104,21,0.20192307692307693
+media,São Paulo,Remoto,2,0,0.0

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fase 4 — Score de turnover em 90 dias | people-analytics-lab</title>
+<meta name="description" content="ML aplicado supervisionado: classificação de turnover em 90 dias com validação temporal, limiar da safra anterior, controle estratificado e auditoria de cobertura. Score alto nunca é veto.">
+<style>
+:root{--bg:#0B1220;--card:#16233C;--gold:#E8A33D;--teal:#2FB3A6;--txt:#F2F5FA;--mut:#9FB0C7;--line:#2A3B5C}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);
+font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+main{max-width:56rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+.kicker{font-family:system-ui,sans-serif;letter-spacing:.14em;font-size:.78rem;
+color:var(--gold);text-transform:uppercase}
+h1{font-size:2.4rem;line-height:1.15;margin:.4rem 0 1rem}
+h2{font-size:1.5rem;margin:2.6rem 0 .8rem;border-top:1px solid var(--line);padding-top:1.6rem}
+.lead{font-size:1.15rem;color:#D8E2F0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:.8rem;margin:1.6rem 0}
+.kpi{background:var(--card);border-radius:12px;padding:1rem}
+.kpi b{display:block;font-family:system-ui,sans-serif;font-size:1.7rem;color:var(--gold)}
+.kpi span{font-family:system-ui,sans-serif;font-size:.82rem;color:var(--mut)}
+figure{margin:1.4rem 0}figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:12px}
+figcaption{font-family:system-ui,sans-serif;font-size:.86rem;color:var(--mut);margin-top:.5rem}
+table{width:100%;border-collapse:collapse;font-family:system-ui,sans-serif;font-size:.94rem;margin:1rem 0}
+th,td{padding:.55rem .7rem;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}th{color:var(--mut);font-weight:600}
+.note{background:var(--card);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;
+padding:1rem 1.25rem;margin:1.4rem 0}
+code{font-family:ui-monospace,monospace;font-size:.92em;color:var(--teal)}
+a{color:var(--gold)}
+</style>
+</head>
+<body>
+<main>
+<p class="kicker">people-analytics-lab · Fase 4</p>
+<h1>Score de turnover em 90 dias: fila de acompanhamento, nunca veto</h1>
+<p class="lead">Projeto de machine learning aplicado a People Analytics:
+classificação supervisionada de turnover em 90 dias (desligamento até 90 dias após a admissão), com validação temporal,
+calibração e regra de uso governada. O modelo é deliberadamente simples e
+explicável; o rigor está no desenho — limiar herdado da safra anterior,
+embargo, controle estratificado e auditoria de cobertura.</p>
+
+<div class="kpis">
+<div class="kpi"><b>0,577</b><span>AUC fora da amostra temporal (IC95 0,549–0,605)</span></div>
+<div class="kpi"><b>26,2%</b><span>dos casos de turnover capturados no top 20% (lift 1,31)</span></div>
+<div class="kpi"><b>11,24</b><span>casos de turnover capturados por 100 admissões, mesma capacidade</span></div>
+<div class="kpi"><b>70,9</b><span>check-ins exibidos por 100 admissões</span></div>
+<div class="kpi"><b>20%</b><span>controle estratificado, efeito desenhado, não medido</span></div>
+</div>
+
+<h2>A decisão</h2>
+<p>Priorizar acompanhamento nos primeiros 90 dias sob capacidade limitada.
+Na admissão, só com o que se sabe nela — campus, operação, modo de
+trabalho, escolaridade e faixa salarial — o score ordena a fila: faixa
+alta com check-ins nos dias 7, 30 e 60; média no dia 30; baixa sem
+check-in da fila.</p>
+
+<h2>Desenho: três safras, embargo verificável</h2>
+<figure><img src="visuais/linha-do-tempo.svg" alt="Linha do tempo: treino 2023, modelo congelado em 2024-04-01, limiar com scores de abr–dez/2024, limiar global congelado em 2024-12-31, operação e teste em 2025">
+<figcaption>Treino 2023 (n=2.624); limiar só com scores de abr–dez/2024
+(n=2.012, sem rótulos dessa safra); operação/teste jan–02/out/2025
+(n=2.056 com janela completa). Limiar global p50=0,234 e p80=0,299,
+congelado antes da operação: o teste nunca escolhe o próprio limiar.</figcaption></figure>
+
+<h2>Teto do sinal: discriminação modesta, declarada</h2>
+<figure><img src="visuais/teto-do-sinal.svg" alt="AUC e captura: logística 0,577 e 26,2%; oráculo com risco verdadeiro 0,577 e 26,2%; boosting 0,554 e 23,6%">
+<figcaption>Pontuando o teste com o risco verdadeiro do gerador sintético
+documentado, o oráculo faz AUC 0,577 e captura 26,2%. O modelo já está no
+teto do sinal plantado: não falta algoritmo, falta sinal. Boosting, como
+contraste, calibra pior (ECE 0,066 contra 0,015); a régua de complexidade
+mantém a logística explicável.</figcaption></figure>
+
+<h2>Decisão na mesma capacidade e preço das escolhas</h2>
+<figure><img src="visuais/preco-das-escolhas.svg" alt="Casos de turnover capturados por 100: regra simples 11,33; score com limiar global 11,24; oráculo 11,09; score com faixas por recorte 10,26; aleatória esperada 9,65">
+<figcaption>Mesma capacidade de cerca de 72 check-ins por 100 admissões.
+Score e regra simples empatam na prática nesta safra; ambos ganham da
+fila aleatória. Equalizar cobertura com faixas por campus × modo custa
+0,97 caso de turnover capturado por 100 — cobertura igualada não é risco igualado.
+A escolha final é limiar global, com auditoria de cobertura como
+monitoramento e o preço declarado.</figcaption></figure>
+
+<h2>Cobertura monitorada, concentração declarada</h2>
+<figure><img src="visuais/cobertura-monitoramento.svg" alt="Sinalização alta: Natal 43,8%, demais campi 6,2–7,7%; presencial 34,5%, híbrido 5,2%, remoto 3,5%">
+<figcaption>Com limiar global, a sinalização concentra-se onde o risco
+absoluto é maior. Precisão da faixa alta ao lado do monitoramento: Natal
+30,8%; presencial 34,4%; remoto 6,7% sobre n=15. Sem atributos protegidos
+na base, sem promessa de equidade demográfica.</figcaption></figure>
+
+<h2>Sucesso e retorno</h2>
+<p>Sucesso não é AUC: é capturar mais casos de turnover que as alternativas com a
+mesma capacidade, a um custo de operação cujo ponto de equilíbrio é
+declarado em cenários, com controle estratificado para medir efeito em
+uso real. No cenário central (reposição de 1× o salário médio de entrada
+de R$ 2.223; check-in de 30 min a R$ 75/h), a operação custa R$ 2.659 por
+100 admissões e o break-even é de 1,20 casos de turnover evitados por 100 — redução
+relativa de 23,9% na faixa alta exibida. O efeito mínimo detectável do
+controle (16,4 p.p., 50,7% relativo) é maior que o exigido: o desenho
+atual não detecta o efeito que pagaria a operação, e isso é dito na
+mesma página do resultado. Nenhum retorno realizado é alegado.</p>
+<div class="note">Critério de parar, pré-registrado: fila sem ganho sobre
+as alternativas na mesma capacidade, calibração degradada, carga acima da
+capacidade ou efeito abaixo do break-even com IC excluindo o necessário
+implicam revisão ou encerramento. Score não vira ritual.</div>
+
+<h2>Limites e reprodução</h2>
+<p>Dados sintéticos de empresa fictícia; efeito do acompanhamento
+desenhado, não medido; retorno só em cenários e break-even; modelo
+simples por escolha, ML aplicado em consolidação sobre base estatística
+sênior, sem produção nem MLOps alegados. Pesos e odds ratios publicados
+(faixa até R$ 1.900: 1,52; Natal: 1,45; presencial: 1,31).</p>
+<p>Reprodução em dois minutos: <code>pip install -r requirements.txt</code>,
+<code>python pipeline_fase4.py --dados admissoes.csv --saida resultados</code>,
+<code>python -m unittest discover -s testes -v</code> (8 testes travando
+população, datas, limiar, teto do oráculo, preço da equalização,
+equilíbrio do controle e números de manchete),
+<code>python gerar_visuais.py</code>. Detalhes no model card e na leitura
+executiva que acompanham esta página.</p>
+</main>
+</body>
+</html>

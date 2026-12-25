@@ -1,0 +1,227 @@
+{
+  "populacao": {
+    "admissoes": 8000,
+    "janela_completa": 7357,
+    "saida_90": 0.2469756694304744
+  },
+  "safras": {
+    "treino_n": 2624,
+    "limiar_n": 2012,
+    "teste_n": 2056,
+    "treino": "2023-01-01 a 2023-12-31",
+    "modelo_congelado": "2024-04-01",
+    "limiar": "2024-04-01 a 2024-12-31",
+    "teste": "2025-01-01 a 2025-10-02"
+  },
+  "antes_p3": {
+    "auc": 0.5815582351116625,
+    "auc_ic95": [
+      0.5543375295915655,
+      0.6112571994535448
+    ],
+    "captura_top20": 0.2661290322580645,
+    "lift_top20": 1.3312926771838944,
+    "saida_top20": 0.32116788321167883,
+    "ece": 0.01954362180851247,
+    "n_treino": 5301,
+    "n_teste": 2056,
+    "limiar_p80_teste": 0.29646820613915903,
+    "sinalizacao_por_campus": {
+      "Belo Horizonte": 0.054838709677419356,
+      "Curitiba": 0.07804878048780488,
+      "Natal": 0.43323863636363635,
+      "São Paulo": 0.09177215189873418
+    },
+    "sinalizacao_por_modo": {
+      "Híbrido": 0.006546644844517185,
+      "Presencial": 0.40039254170755645,
+      "Remoto": 0.0
+    },
+    "controle_pct": 0.20525291828793774
+  },
+  "desenho_final_logistica_limiar_global": {
+    "auc": 0.5773773521505376,
+    "auc_ic95": [
+      0.5488190341235193,
+      0.6049963645602668
+    ],
+    "captura_top20": 0.2620967741935484,
+    "lift_top20": 1.3111215760144415,
+    "saida_top20": 0.31630170316301703,
+    "ece": 0.01457464992234338,
+    "faixas": {
+      "baixa": 0.5014591439688716,
+      "media": 0.3044747081712062,
+      "alta": 0.19406614785992218
+    },
+    "sinalizacao_por_campus": {
+      "Belo Horizonte": 0.07741935483870968,
+      "Curitiba": 0.06829268292682927,
+      "Natal": 0.4375,
+      "São Paulo": 0.061708860759493674
+    },
+    "sinalizacao_por_modo": {
+      "Híbrido": 0.05237315875613748,
+      "Presencial": 0.34543670264965654,
+      "Remoto": 0.035211267605633804
+    },
+    "controle_pct": 0.19990272373540857,
+    "controle_desvio_max_pp": 20.0
+  },
+  "boosting_contraste": {
+    "auc": 0.5544244985525227,
+    "auc_ic95": [
+      0.5256053043107556,
+      0.582090354328865
+    ],
+    "captura_top20": 0.23588709677419356,
+    "lift_top20": 1.1800094184129972,
+    "saida_top20": 0.2846715328467153,
+    "ece": 0.06618964690255162
+  },
+  "oraculo_teto_sinal": {
+    "auc": 0.5770135442514475,
+    "auc_ic95": [
+      0.549524712694243,
+      0.6054711935879752
+    ],
+    "captura_top20": 0.2620967741935484,
+    "lift_top20": 1.3111215760144415,
+    "saida_top20": 0.31630170316301703,
+    "ece": 0.011089494163424123
+  },
+  "limiar_global": {
+    "n_limiar": 2012,
+    "p50": 0.2337851035262948,
+    "p80": 0.2992382993937703
+  },
+  "limiares_recorte_comparacao": {
+    "Belo Horizonte|Híbrido": {
+      "n_limiar": 82,
+      "reserva_modo": true,
+      "p50": 0.20547976775118063,
+      "p80": 0.2664307485394439
+    },
+    "Belo Horizonte|Presencial": {
+      "n_limiar": 142,
+      "reserva_modo": false,
+      "p50": 0.24051104177141877,
+      "p80": 0.2534429547013912
+    },
+    "Belo Horizonte|Remoto": {
+      "n_limiar": 67,
+      "reserva_modo": true,
+      "p50": 0.16826087434619685,
+      "p80": 0.22577673618250188
+    },
+    "Curitiba|Híbrido": {
+      "n_limiar": 138,
+      "reserva_modo": false,
+      "p50": 0.1966612006344634,
+      "p80": 0.22071955896829626
+    },
+    "Curitiba|Presencial": {
+      "n_limiar": 199,
+      "reserva_modo": false,
+      "p50": 0.24363697457249253,
+      "p80": 0.3045840314585631
+    },
+    "Curitiba|Remoto": {
+      "n_limiar": 79,
+      "reserva_modo": true,
+      "p50": 0.16826087434619685,
+      "p80": 0.22577673618250188
+    },
+    "Natal|Híbrido": {
+      "n_limiar": 225,
+      "reserva_modo": false,
+      "p50": 0.26093828990812284,
+      "p80": 0.3243573431784953
+    },
+    "Natal|Presencial": {
+      "n_limiar": 353,
+      "reserva_modo": false,
+      "p50": 0.3144384851774062,
+      "p80": 0.3344654888270885
+    },
+    "Natal|Remoto": {
+      "n_limiar": 133,
+      "reserva_modo": false,
+      "p50": 0.22096707446212324,
+      "p80": 0.2652367169039093
+    },
+    "São Paulo|Híbrido": {
+      "n_limiar": 176,
+      "reserva_modo": false,
+      "p50": 0.18909605653888156,
+      "p80": 0.21153521692127605
+    },
+    "São Paulo|Presencial": {
+      "n_limiar": 301,
+      "reserva_modo": false,
+      "p50": 0.23292778375059228,
+      "p80": 0.2507076420927395
+    },
+    "São Paulo|Remoto": {
+      "n_limiar": 117,
+      "reserva_modo": false,
+      "p50": 0.15671815678094533,
+      "p80": 0.17076379872303124
+    }
+  },
+  "alternativas_mesma_capacidade": {
+    "score_global": {
+      "checkins_por_100": 70.91439688715954,
+      "capturadas_por_100": 11.235408560311285,
+      "capturadas_por_checkin": 0.15843621399176955
+    },
+    "score_recorte": {
+      "checkins_por_100": 71.64396887159533,
+      "capturadas_por_100": 10.262645914396886,
+      "capturadas_por_checkin": 0.143245078071962
+    },
+    "regra_simples": {
+      "checkins_por_100": 72.17898832684824,
+      "capturadas_por_100": 11.332684824902724,
+      "capturadas_por_checkin": 0.15700808625336926
+    },
+    "oraculo_global": {
+      "checkins_por_100": 72.03307392996109,
+      "capturadas_por_100": 11.089494163424124,
+      "capturadas_por_checkin": 0.15395003376097233
+    },
+    "aleatoria_esperada": {
+      "checkins_por_100": 72.0,
+      "capturadas_por_100": 9.649805447470818,
+      "capturadas_por_checkin": 0.13402507565931693
+    }
+  },
+  "poder_controle": {
+    "n_alta_exibida": 319,
+    "n_alta_controle": 80,
+    "saida_alta": 0.3233082706766917,
+    "mde_pp": 16.376005884159706,
+    "mde_relativo": 0.5065136703705212
+  },
+  "hiperparametros": {
+    "logistica": {
+      "alpha": 1.0,
+      "solver": "lbfgs",
+      "max_iter": 1000
+    },
+    "boosting": {
+      "random_state": 42,
+      "padrao_sklearn": true
+    },
+    "semente": 42
+  },
+  "preco_das_escolhas": {
+    "equalizar_cobertura_por_recorte_capturadas_por_100": -0.9727626459143988,
+    "leitura": "Diferença negativa = custo em captura da equalização; auditoria de cobertura segue como monitoramento."
+  },
+  "limites": [
+    "Efeito do acompanhamento desenhado, não medido.",
+    "Retorno só em cenários/break-even; nenhum realizado alegado.",
+    "Auditoria de cobertura operacional, sem atributos protegidos."
+  ]
+}
