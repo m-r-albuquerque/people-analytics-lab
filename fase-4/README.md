@@ -46,5 +46,5 @@ congelado em 2024-12-31, controle de 20% estratificado por faixa ×
 campus × modo. O teste nunca escolhe o próprio limiar. Visuais gerados
 só de `resultados/`, sem número manual; a página usa os SVG vetoriais.
 
-Terminologia: em português, *turnover*; em material em inglês, o termo
-usual é *attrition*.
+Terminologia: em português, *turnover*; em material em inglês,
+*early turnover*.

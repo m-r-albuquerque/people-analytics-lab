@@ -13,7 +13,7 @@
 - **Estado:** laboratório com dados sintéticos. Não é sistema em
   produção, sem MLOps nem serving alegados.
 - **Terminologia:** em português, *turnover*; em material em inglês,
-  o termo usual é *attrition*.
+  *early turnover*.
 
 ## Dados e safras
 
