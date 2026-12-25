@@ -35,12 +35,7 @@ cohort analysis of 8,000 hires, restricted to complete observation windows (7,35
 recent cohorts do not look better simply for not having had time to
 leave. Phase 3 puts experience and behaviour in one star model and
 dashboard that must reproduce the analysis numbers exactly — a panel
-that does not reproduce the analysis is decoration. Phase 4 acts
-without vetoing: an explainable early-exit score (temporal AUC
-0.582) that triggers support, never rejection, flagged within each
-campus × work-mode group after an audit showed a global threshold
-would have reached 0.0% of remote hires, with a 20% control group
-designed to measure the effect of the actions. Phase 5 grows with
+that does not reproduce the analysis is decoration. Phase 4 acts without vetoing: an explainable early-turnover score (temporal AUC 0.577, at the ceiling set by an oracle that knows the true planted risk) that triggers support, never rejection. Three disjoint cohorts separate training, threshold and operation, with a 90-day embargo; the global threshold is inherited from the previous cohort and coverage is audited as monitoring, not equalised by group — equalising would cost captured cases, and that price is stated. At the same operating capacity, the score queue captures 11.24 turnover cases per 100 hires against 11.33 for a declared simple rule: a practical tie, declared as such, with a 20% stratified control group designed to measure the effect of the actions. Phase 5 grows with
 criteria: twenty candidate cities scored with declared weights,
 population counted once, and a shortlist of five site visits instead
 of an automatic winner when margins are smaller than the uncertainty.
@@ -81,7 +76,7 @@ Número sem pergunta é ruído; número sem decisão é vaidade.
 
 | Número (dados sintéticos) | O que ele mostra | Onde conferir |
 |---|---|---|
-| Saída até 90 dias de **24,7%** | A base honesta do scoring: só admissões com janela completa de observação (7.357 linhas) | Fase 4 |
+| Saída até 90 dias de **24,7%** | A base honesta do scoring: só admissões com janela completa de observação (7.357 linhas) | [`fase-4/`](fase-4/) |
 | Presencial **28,6%** × remoto **19,9%** | O maior divisor da saída precoce — a saída se concentra onde a experiência de entrada é mais frágil | Fases 2 e 3 |
 | Alcance da empresa de **100,3%** | Alcance, pagamento e governança são coisas distintas: o fator final médio foi 0,919, com travas de causa nomeada | Fase 6 |
 | Bônus de **R$ 3.210.019,63** sobre alvo de R$ 3.472.188,60 | O fechamento com regra declarada antes: paga-se desempenho dentro da regra, não a média dos alcances | Fase 6 |
@@ -109,11 +104,8 @@ dos atos:
    [`docs/fase-2-roteiro.md`](docs/fase-2-roteiro.md) e
    [`python/gerar_admissoes_sinteticas.py`](python/gerar_admissoes_sinteticas.py).
 3. **Ver junto** — [`docs/fase-3-leitura.md`](docs/fase-3-leitura.md), o painel em [`python/painel_coortes.py`](python/painel_coortes.py) e o painel Power BI em [`powerbi/README.md`](powerbi/README.md), com capturas das cinco páginas.
-4. **Agir sem vetar** — [`docs/fase-4-leitura.md`](docs/fase-4-leitura.md),
-   [`docs/fase-4-model-card.md`](docs/fase-4-model-card.md),
-   [`python/scoring.py`](python/scoring.py),
-   [`python/auditoria_vies.py`](python/auditoria_vies.py) e
-   [`python/comparacao_modelos.py`](python/comparacao_modelos.py).
+4. **Agir sem vetar** — [`fase-4/README.md`](fase-4/README.md), com [leitura executiva](fase-4/leitura-executiva.md), [model card](fase-4/model-card.md), pipeline e testes em [`fase-4/`](fase-4/) e apresentações executiva e técnica em [`fase-4/apresentacoes/`](fase-4/apresentacoes/). Score de turnover em 90 dias com três safras disjuntas, embargo, limiar herdado da safra anterior e controle estratificado: AUC 0,577, no teto do oráculo, e empate prático com a regra simples na mesma capacidade (11,24 × 11,33 casos capturados por 100).
+
 5. **Crescer** — [`docs/fase-5-leitura.md`](docs/fase-5-leitura.md),
    [`python/gerar_candidatas.py`](python/gerar_candidatas.py),
    [`docs/fase-5-metodologia.md`](docs/fase-5-metodologia.md) e
@@ -127,7 +119,7 @@ dos atos:
 7. **Storytelling** — [`docs/fase-7-historia.md`](docs/fase-7-historia.md),
    que amarra os seis atos e declara as limitações em bloco.
 
-Apresentações: `docs/fase-5-apresentacao-diretoria.pptx`,
+Apresentações: `fase-4/apresentacoes/` (executiva e técnica, PPTX e PDF), `docs/fase-5-apresentacao-diretoria.pptx`,
 `docs/fase-6-apresentacao-board.pptx` e
 `docs/fase-7-apresentacao-atos.pptx`; história em PDF:
 `docs/fase-7-historia.pdf`.
@@ -143,7 +135,7 @@ streamlit run python/painel_metas.py     # painel da fase 6
 ```
 
 Os scripts de análise rodam direto, por exemplo
-`python python/raking.py` (fase 1) e `python python/scoring.py` (fase 4). Os geradores em `python/gerar_*.py` recriam as
+`python python/raking.py` (fase 1) e `python fase-4/pipeline_fase4.py --dados dados/admissoes.csv --saida fase-4/resultados` (fase 4, com dependências próprias em `fase-4/requirements.txt` e testes em `fase-4/testes/`). Os geradores em `python/gerar_*.py` recriam as
 bases sintéticas em `dados/` — cada número deste README pode ser
 refeito a partir deles. Sem promessa além disso: não há serviço no
 ar nem pipeline agendado; é um laboratório executável e documentado.
@@ -157,7 +149,7 @@ ar nem pipeline agendado; é um laboratório executável e documentado.
   código e, quando faz sentido, painel.
 - Limitações declaradas na mesma voz das conquistas: efeitos
   plantados e recuperados, pesos declarados e não estimados,
-  controle do scoring desenhado e ainda não estimado, login do
+  controle estratificado do score desenhado e ainda não estimado, sem efeito nem retorno financeiro alegados (só break-even em cenários), login do
   painel de metas simulado. O modelo não reduziu turnover; ele foi
   desenhado para ser medido. A cidade vencedora não foi escolhida;
   o pool de visitas foi defendido.
