@@ -108,9 +108,7 @@ dos atos:
 2. **Medir** — [`docs/fase-2-leitura.md`](docs/fase-2-leitura.md),
    [`docs/fase-2-roteiro.md`](docs/fase-2-roteiro.md) e
    [`python/gerar_admissoes_sinteticas.py`](python/gerar_admissoes_sinteticas.py).
-3. **Ver junto** — [`docs/fase-3-leitura.md`](docs/fase-3-leitura.md), o painel em
-   [`python/painel_coortes.py`](python/painel_coortes.py) e as
-   medidas versionadas em [`powerbi/medidas.dax`](powerbi/medidas.dax).
+3. **Ver junto** — [`docs/fase-3-leitura.md`](docs/fase-3-leitura.md), o painel em [`python/painel_coortes.py`](python/painel_coortes.py) e o painel Power BI em [`powerbi/README.md`](powerbi/README.md), com capturas das cinco páginas.
 4. **Agir sem vetar** — [`docs/fase-4-leitura.md`](docs/fase-4-leitura.md),
    [`docs/fase-4-model-card.md`](docs/fase-4-model-card.md),
    [`python/scoring.py`](python/scoring.py),
