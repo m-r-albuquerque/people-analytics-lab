@@ -1,0 +1,22 @@
+table dim_operacao
+	lineageTag: de1a3f67-4e02-44f8-ac64-62cff4198cfa
+
+	column operacao
+		dataType: string
+		lineageTag: bc634254-0300-4d8d-8d23-2080014e2709
+		summarizeBy: none
+		sourceColumn: operacao
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_operacao = m
+		mode: import
+		source =
+				let
+				    Fonte = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i45WcixJzUvJzE3NK8lXitWJVgoDchOLwczg0oL8opJUhZLDK5PzMpMh8k6Jydn5aWmZyalKsbEA", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [operacao = _t]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(Fonte,{{"operacao", type text}})
+				in
+				    #"Tipo Alterado"
+
+	annotation PBI_ResultType = Table
+

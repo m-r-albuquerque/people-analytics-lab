@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "fase-3-painel"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "b4187d80-e2fa-426b-b704-cc283f899107"
+  }
+}

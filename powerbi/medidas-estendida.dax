@@ -1,0 +1,175 @@
+// Fase 3 estendida — medidas novas (v8, 2026-12-24)
+// Como usar: Power BI Desktop > Modelagem > Nova medida, colar UMA
+// medida por vez (nome = antes do "="), Enter. Depois formatar:
+// taxas em % 1 casa; p.p. em numero 1 casa; contagens inteiro sem
+// unidades de exibicao. Nenhuma foi testada no Desktop ainda:
+// conferir contra "Validacao esperada" no fim e so entao usar.
+// Nomes existentes assumidos: [Admissoes], [Base 90 dias],
+// [Saidas ate 90 dias], [Saida ate 90 dias %], [Respondentes],
+// [Favoravel bem-estar %], [Margem de erro (pp)];
+// dim_campus[campus], dim_modo_trabalho[modo_trabalho],
+// dim_operacao[operacao], fato_admissoes[faixa_salarial].
+// Se um nome diferir no modelo, ajustar o nome; a logica nao muda.
+
+Saida % geral =
+CALCULATE (
+    [Saida ate 90 dias %],
+    REMOVEFILTERS ( dim_campus ),
+    REMOVEFILTERS ( dim_modo_trabalho ),
+    REMOVEFILTERS ( dim_operacao ),
+    REMOVEFILTERS ( fato_admissoes[faixa_salarial] )
+)
+
+Diferenca para a geral (pp) =
+VAR Taxa = [Saida ate 90 dias %]
+VAR Geral = [Saida % geral]
+RETURN
+    IF ( NOT ISBLANK ( Taxa ) && NOT ISBLANK ( Geral ), ( Taxa - Geral ) * 100 )
+
+Participacao na base % =
+DIVIDE (
+    [Base 90 dias],
+    CALCULATE (
+        [Base 90 dias],
+        REMOVEFILTERS ( dim_campus ),
+        REMOVEFILTERS ( dim_modo_trabalho ),
+        REMOVEFILTERS ( dim_operacao ),
+        REMOVEFILTERS ( fato_admissoes[faixa_salarial] )
+    )
+)
+// Uso: em grafico por campus/modo/operacao/faixa, participacao do
+// grupo na base total. Para participacao dentro do recorte
+// selecionado, remover so a dimensao do eixo (ver README v8).
+
+Contribuicao para a saida geral (pp) =
+DIVIDE (
+    [Saidas ate 90 dias],
+    CALCULATE (
+        [Base 90 dias],
+        REMOVEFILTERS ( dim_campus ),
+        REMOVEFILTERS ( dim_modo_trabalho ),
+        REMOVEFILTERS ( dim_operacao ),
+        REMOVEFILTERS ( fato_admissoes[faixa_salarial] )
+    )
+) * 100
+// Somando uma particao completa (todos os campi ou modos): 24,7.
+
+Fora da base 90 dias = [Admissoes] - [Base 90 dias]
+
+Fora da base 90 dias % = DIVIDE ( [Fora da base 90 dias], [Admissoes] )
+
+Margem de erro saida (pp) =
+VAR p = [Saida ate 90 dias %]
+VAR n = [Base 90 dias]
+RETURN
+    IF ( n > 0 && NOT ISBLANK ( p ), 1.96 * SQRT ( p * ( 1 - p ) / n ) * 100 )
+
+Saida % IC inferior =
+VAR p = [Saida ate 90 dias %]
+VAR n = [Base 90 dias]
+VAR z = 1.96
+VAR Denominador = 1 + DIVIDE ( z ^ 2, n )
+VAR Centro = DIVIDE ( p + DIVIDE ( z ^ 2, 2 * n ), Denominador )
+VAR MeiaLargura =
+    DIVIDE (
+        z * SQRT ( DIVIDE ( p * ( 1 - p ), n ) + DIVIDE ( z ^ 2, 4 * n ^ 2 ) ),
+        Denominador
+    )
+RETURN
+    IF ( n > 0 && NOT ISBLANK ( p ), MAX ( 0, Centro - MeiaLargura ) )
+
+Saida % IC superior =
+VAR p = [Saida ate 90 dias %]
+VAR n = [Base 90 dias]
+VAR z = 1.96
+VAR Denominador = 1 + DIVIDE ( z ^ 2, n )
+VAR Centro = DIVIDE ( p + DIVIDE ( z ^ 2, 2 * n ), Denominador )
+VAR MeiaLargura =
+    DIVIDE (
+        z * SQRT ( DIVIDE ( p * ( 1 - p ), n ) + DIVIDE ( z ^ 2, 4 * n ^ 2 ) ),
+        Denominador
+    )
+RETURN
+    IF ( n > 0 && NOT ISBLANK ( p ), MIN ( 1, Centro + MeiaLargura ) )
+
+Favoravel % IC inferior =
+VAR p = [Favoravel bem-estar %]
+VAR n = [Respondentes]
+VAR z = 1.96
+VAR Denominador = 1 + DIVIDE ( z ^ 2, n )
+VAR Centro = DIVIDE ( p + DIVIDE ( z ^ 2, 2 * n ), Denominador )
+VAR MeiaLargura =
+    DIVIDE (
+        z * SQRT ( DIVIDE ( p * ( 1 - p ), n ) + DIVIDE ( z ^ 2, 4 * n ^ 2 ) ),
+        Denominador
+    )
+RETURN
+    IF ( n > 0 && NOT ISBLANK ( p ), MAX ( 0, Centro - MeiaLargura ) )
+
+Favoravel % IC superior =
+VAR p = [Favoravel bem-estar %]
+VAR n = [Respondentes]
+VAR z = 1.96
+VAR Denominador = 1 + DIVIDE ( z ^ 2, n )
+VAR Centro = DIVIDE ( p + DIVIDE ( z ^ 2, 2 * n ), Denominador )
+VAR MeiaLargura =
+    DIVIDE (
+        z * SQRT ( DIVIDE ( p * ( 1 - p ), n ) + DIVIDE ( z ^ 2, 4 * n ^ 2 ) ),
+        Denominador
+    )
+RETURN
+    IF ( n > 0 && NOT ISBLANK ( p ), MIN ( 1, Centro + MeiaLargura ) )
+
+Saida % padronizada por modo =
+VAR BaseGeral =
+    CALCULATE (
+        [Base 90 dias],
+        REMOVEFILTERS ( dim_campus ),
+        REMOVEFILTERS ( dim_modo_trabalho ),
+        REMOVEFILTERS ( dim_operacao )
+    )
+RETURN
+    SUMX (
+        ALL ( dim_modo_trabalho[modo_trabalho] ),
+        VAR PesoModo =
+            DIVIDE (
+                CALCULATE (
+                    [Base 90 dias],
+                    REMOVEFILTERS ( dim_campus ),
+                    REMOVEFILTERS ( dim_operacao )
+                ),
+                BaseGeral
+            )
+        VAR TaxaCampusModo =
+            CALCULATE ( [Saida ate 90 dias %], REMOVEFILTERS ( dim_operacao ) )
+        RETURN
+            PesoModo * TaxaCampusModo
+    )
+// Uso: grafico por campus, bruta x padronizada lado a lado, sem
+// filtro de modo selecionado. Celula campus x modo vazia torna a
+// padronizada nao comparavel: conferir a matriz antes.
+
+Sinal de base =
+VAR n = [Base 90 dias]
+RETURN
+    SWITCH (
+        TRUE (),
+        ISBLANK ( n ) || n = 0, "Sem base",
+        n < 30, "Base muito pequena - nao ranquear",
+        n < 100, "Base pequena - ler com o IC",
+        "Base adequada"
+    )
+
+Saida % (suprimida n<30) =
+IF ( [Base 90 dias] >= 30, [Saida ate 90 dias %] )
+// Uso opcional nas matrizes faixa x modo e operacao x modo:
+// celula com base menor que 30 fica em branco (decisao 8).
+
+// Validacao esperada (sem filtro):
+// Saida % geral 24,7% · Fora da base 643 e 8,0% ·
+// Diferenca Natal +3,5 p.p., Presencial +3,9, Remoto -4,8
+// (a partir dos % exibidos; vale precisao cheia do painel) ·
+// soma das contribuicoes de uma particao = 24,7 ·
+// soma das participacoes = 100% · IC contem a taxa, dentro de
+// 0-100%, mais largo onde a base e menor · padronizada: pesos
+// somam 1, comparar bruta x padronizada por campus e registrar.

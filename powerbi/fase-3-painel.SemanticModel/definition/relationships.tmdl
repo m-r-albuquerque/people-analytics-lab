@@ -1,0 +1,34 @@
+relationship f61c7e23-97f7-47ae-99e0-c223196e9750
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fato_admissoes.data_admissao
+	toColumn: LocalDateTable_b3742185-b9c3-4949-be31-2e2a6aebebe6.Date
+
+relationship a9e3e326-977e-4dd1-b39e-2ae74ba88ac3
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fato_admissoes.data_desligamento
+	toColumn: LocalDateTable_37443aa6-e66d-437a-9dd5-d5e61608e182.Date
+
+relationship AutoDetected_2ab913d0-06be-4ca3-ba27-2f4e3b220b55
+	fromColumn: fato_respondentes.campus
+	toColumn: dim_campus.campus
+
+relationship AutoDetected_4d77889f-2de9-4c28-afa8-0a30017d2d81
+	fromColumn: fato_admissoes.campus
+	toColumn: dim_campus.campus
+
+relationship AutoDetected_84fd4bb4-86af-4af0-9025-98b9280094e8
+	fromColumn: fato_respondentes.modo_trabalho
+	toColumn: dim_modo_trabalho.modo_trabalho
+
+relationship AutoDetected_93bafeb6-2a44-4879-a8ee-f42095a26935
+	fromColumn: fato_admissoes.modo_trabalho
+	toColumn: dim_modo_trabalho.modo_trabalho
+
+relationship AutoDetected_ec6b29f7-49ef-4e6a-a390-032b0a2f4335
+	fromColumn: fato_respondentes.operacao
+	toColumn: dim_operacao.operacao
+
+relationship AutoDetected_ed99fbcf-f4ff-4568-9f37-ba67e3418b7c
+	fromColumn: fato_admissoes.operacao
+	toColumn: dim_operacao.operacao
+

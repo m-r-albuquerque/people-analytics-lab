@@ -1,0 +1,200 @@
+table fato_admissoes
+	lineageTag: efb9d542-eaad-4546-be95-76b89654d8ce
+
+	measure Admissoes = COUNTROWS ( fato_admissoes )
+		formatString: #,0
+		lineageTag: 88a13842-7f19-4a38-9f75-73c13eac6c8d
+
+	measure 'Base 90 dias' =
+			
+			CALCULATE ( [Admissoes], fato_admissoes[janela_completa_90] = TRUE () )
+		formatString: #,0
+		lineageTag: 676baa92-cee1-4a2c-86de-284a7bfb27e4
+
+	measure 'Saidas ate 90 dias' =
+			
+			CALCULATE (
+			    [Admissoes],
+			    fato_admissoes[janela_completa_90] = TRUE (),
+			    fato_admissoes[dias_ate_saida] <> BLANK (),
+			    fato_admissoes[dias_ate_saida] <= 90
+			)
+		formatString: 0
+		lineageTag: 93c09502-7ed6-4091-99bb-cbae3fc79b31
+
+	measure 'Saida ate 90 dias %' =
+			
+			DIVIDE ( [Saidas ate 90 dias], [Base 90 dias] )
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: f0c5d2ad-6652-477f-874a-6b9c6088fdbd
+
+	measure 'Retencao 90 dias %' = 1 - [Saida ate 90 dias %]
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: a9a3434a-1c96-4e5a-bae7-c97edc3cedd2
+
+	measure 'Saida 90 vs geral (pp)' =
+			
+			VAR geral =
+			    CALCULATE ( [Saida ate 90 dias %], ALL ( dim_campus ), ALL ( dim_modo_trabalho ), ALL ( dim_operacao ) )
+			RETURN
+			    ( [Saida ate 90 dias %] - geral ) * 100
+		formatString: 0.0
+		lineageTag: 3a85913a-4b12-4947-ac0b-1fde960adbb5
+
+	column id_funcionario
+		dataType: int64
+		formatString: 0
+		lineageTag: 3b603e20-2448-4c41-878f-f3b195adb00d
+		summarizeBy: sum
+		sourceColumn: id_funcionario
+
+		annotation SummarizationSetBy = Automatic
+
+	column data_admissao
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 5a64ac4f-afb6-4d6d-8949-a592af5e8ad5
+		summarizeBy: none
+		sourceColumn: data_admissao
+
+		variation Variação
+			isDefault
+			relationship: f61c7e23-97f7-47ae-99e0-c223196e9750
+			defaultHierarchy: LocalDateTable_b3742185-b9c3-4949-be31-2e2a6aebebe6.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column data_desligamento
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 4d9a2bc1-3870-4014-a252-aa52307c5aa5
+		summarizeBy: none
+		sourceColumn: data_desligamento
+
+		variation Variação
+			isDefault
+			relationship: a9e3e326-977e-4dd1-b39e-2ae74ba88ac3
+			defaultHierarchy: LocalDateTable_37443aa6-e66d-437a-9dd5-d5e61608e182.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column campus
+		dataType: string
+		lineageTag: 483df1d8-a476-47c8-8ffb-26f02a178a0c
+		summarizeBy: none
+		sourceColumn: campus
+
+		annotation SummarizationSetBy = Automatic
+
+	column operacao
+		dataType: string
+		lineageTag: 21e84750-3854-431f-8fb2-deaa2ea25326
+		summarizeBy: none
+		sourceColumn: operacao
+
+		annotation SummarizationSetBy = Automatic
+
+	column modo_trabalho
+		dataType: string
+		lineageTag: 2d7c4ed4-fcaf-4c57-9077-7337f6c79019
+		summarizeBy: none
+		sourceColumn: modo_trabalho
+
+		annotation SummarizationSetBy = Automatic
+
+	column escolaridade
+		dataType: string
+		lineageTag: 4800b076-4838-453d-abba-37df5647fefd
+		summarizeBy: none
+		sourceColumn: escolaridade
+
+		annotation SummarizationSetBy = Automatic
+
+	column salario_entrada
+		dataType: double
+		formatString: 0
+		lineageTag: d3edbc83-ed1b-42ac-9a09-d1145a1ac0a0
+		summarizeBy: sum
+		sourceColumn: salario_entrada
+
+		annotation SummarizationSetBy = Automatic
+
+	column dias_ate_saida
+		dataType: int64
+		formatString: 0
+		lineageTag: 2d50c531-6dfb-458f-9e87-fe4a93c58442
+		summarizeBy: sum
+		sourceColumn: dias_ate_saida
+
+		annotation SummarizationSetBy = Automatic
+
+	column janela_completa_90
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: b79d4845-cee3-4619-91e5-5b5046619f10
+		summarizeBy: none
+		sourceColumn: janela_completa_90
+
+		annotation SummarizationSetBy = Automatic
+
+	column janela_completa_30
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: f23ee0e4-f959-4d76-ac31-4c0c47cbf681
+		summarizeBy: none
+		sourceColumn: janela_completa_30
+
+		annotation SummarizationSetBy = Automatic
+
+	column janela_completa_60
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 51552740-1bea-4405-9007-24135e17922f
+		summarizeBy: none
+		sourceColumn: janela_completa_60
+
+		annotation SummarizationSetBy = Automatic
+
+	column janela_completa_180
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 84de3c64-f7b7-4b83-a787-fc84a1d3a233
+		summarizeBy: none
+		sourceColumn: janela_completa_180
+
+		annotation SummarizationSetBy = Automatic
+
+	column faixa_salarial
+		dataType: string
+		lineageTag: 3e159723-d7dd-4ff3-a562-da5122d1d27d
+		summarizeBy: none
+		sourceColumn: faixa_salarial
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fato_admissoes = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents("C:\Users\Marcelo\people-analytics-lab\dados\admissoes.csv"),[Delimiter=",", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"id_funcionario", Int64.Type}, {"data_admissao", type date}, {"data_desligamento", type date}, {"campus", type text}, {"operacao", type text}, {"modo_trabalho", type text}, {"escolaridade", type text}, {"salario_entrada", Int64.Type}}),
+				    #"Personalização Adicionada" = Table.AddColumn(#"Tipo Alterado", "dias_ate_saida", each if [data_desligamento] = null then null else Duration.Days([data_desligamento] - [data_admissao])),
+				    #"Personalização Adicionada1" = Table.AddColumn(#"Personalização Adicionada", "janela_completa_90", each Duration.Days(#date(2025,12,31) - [data_admissao]) >= 90),
+				    #"Personalização Adicionada2" = Table.AddColumn(#"Personalização Adicionada1", "janela_completa_30", each Duration.Days(#date(2025,12,31) - [data_admissao]) >= 30),
+				    #"Personalização Adicionada3" = Table.AddColumn(#"Personalização Adicionada2", "janela_completa_60", each Duration.Days(#date(2025,12,31) - [data_admissao]) >= 60),
+				    #"Personalização Adicionada4" = Table.AddColumn(#"Personalização Adicionada3", "janela_completa_180", each Duration.Days(#date(2025,12,31) - [data_admissao]) >= 180),
+				    #"Tipo Alterado1" = Table.TransformColumnTypes(#"Personalização Adicionada4",{{"janela_completa_90", type logical}, {"janela_completa_30", type logical}, {"janela_completa_60", type logical}, {"janela_completa_180", type logical}, {"dias_ate_saida", Int64.Type}, {"salario_entrada", type number}}),
+				    #"Coluna dividida" = Table.TransformColumns(#"Tipo Alterado1", {{"salario_entrada", each _ / 100, type number}}),
+				    #"Coluna Condicional Adicionada" = Table.AddColumn(#"Coluna dividida", "faixa_salarial", each if [salario_entrada] <= 1900 then "Até R$ 1.900" else if [salario_entrada] <= 2500 then "R$ 1.901-2.500" else "Acima de R$ 2.500")
+				in
+				    #"Coluna Condicional Adicionada"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,26 @@
+model Model
+	culture: pt-BR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: pt-BR
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["fato_respondentes","fato_admissoes","dim_campus","dim_modo_trabalho","dim_operacao"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table fato_respondentes
+ref table fato_admissoes
+ref table DateTableTemplate_d8f634d5-fdda-4a8d-a2e2-bf30f657648b
+ref table LocalDateTable_b3742185-b9c3-4949-be31-2e2a6aebebe6
+ref table LocalDateTable_37443aa6-e66d-437a-9dd5-d5e61608e182
+ref table dim_campus
+ref table dim_modo_trabalho
+ref table dim_operacao
+
+ref cultureInfo pt-BR
+

@@ -1,0 +1,129 @@
+table fato_respondentes
+	lineageTag: 73ef6619-4963-4541-8b95-8bec6781fe4e
+
+	measure Respondentes = COUNTROWS ( fato_respondentes )
+		formatString: #,0
+		lineageTag: c89a2aaf-0b67-4ace-9c5c-057bc1edeafe
+
+	measure 'Favoravel bem-estar %' =
+			
+			DIVIDE (
+			    CALCULATE ( [Respondentes], fato_respondentes[nota_bem_estar] >= 4 ),
+			    [Respondentes]
+			)
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 68edbf4a-d3af-4800-9a53-160faa669292
+
+	measure 'Margem de erro (pp)' =
+			
+			VAR p = [Favoravel bem-estar %]
+			VAR n = [Respondentes]
+			RETURN
+			    IF ( n > 0, 100 * 1.96 * SQRT ( p * ( 1 - p ) / n ) )
+		formatString: 0.0
+		lineageTag: 28a4ea20-6a5e-45cf-978f-0f45ad7ebcfd
+
+	column id_respondente
+		dataType: string
+		lineageTag: 97888378-314f-4c1c-b18e-d526bdb94f8e
+		summarizeBy: none
+		sourceColumn: id_respondente
+
+		annotation SummarizationSetBy = Automatic
+
+	column campus
+		dataType: string
+		lineageTag: 820c8655-6c1f-44e5-ac72-ef6d09fc0ed5
+		summarizeBy: none
+		sourceColumn: campus
+
+		annotation SummarizationSetBy = Automatic
+
+	column operacao
+		dataType: string
+		lineageTag: 443246ab-5d65-46c5-9e7e-6fecd1e97b02
+		summarizeBy: none
+		sourceColumn: operacao
+
+		annotation SummarizationSetBy = Automatic
+
+	column modo_trabalho
+		dataType: string
+		lineageTag: 23d1933e-9e89-441b-9895-7fc0210c1128
+		summarizeBy: none
+		sourceColumn: modo_trabalho
+
+		annotation SummarizationSetBy = Automatic
+
+	column tempo_casa_meses
+		dataType: int64
+		formatString: 0
+		lineageTag: daf7206e-1320-4e6b-aa95-6a6a0589e94b
+		summarizeBy: sum
+		sourceColumn: tempo_casa_meses
+
+		annotation SummarizationSetBy = Automatic
+
+	column nota_lideranca
+		dataType: int64
+		formatString: 0
+		lineageTag: 488b6198-c69e-4658-bf5f-9856019a9ef4
+		summarizeBy: sum
+		sourceColumn: nota_lideranca
+
+		annotation SummarizationSetBy = Automatic
+
+	column nota_reconhecimento
+		dataType: int64
+		formatString: 0
+		lineageTag: 8ec47ca8-59fe-486e-b959-c32845505564
+		summarizeBy: sum
+		sourceColumn: nota_reconhecimento
+
+		annotation SummarizationSetBy = Automatic
+
+	column nota_desenvolvimento
+		dataType: int64
+		formatString: 0
+		lineageTag: 9f7e5d9d-66f4-4967-b93c-6ebdf225d220
+		summarizeBy: sum
+		sourceColumn: nota_desenvolvimento
+
+		annotation SummarizationSetBy = Automatic
+
+	column nota_bem_estar
+		dataType: int64
+		formatString: 0
+		lineageTag: 56708283-52a3-426a-90f1-2a0d4551c909
+		summarizeBy: sum
+		sourceColumn: nota_bem_estar
+
+		annotation SummarizationSetBy = Automatic
+
+	column nota_pertencimento
+		dataType: int64
+		formatString: 0
+		lineageTag: dfc2bc95-95f1-4a6f-9c96-2a380eaf496f
+		summarizeBy: sum
+		sourceColumn: nota_pertencimento
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fato_respondentes = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents("C:\Users\Marcelo\people-analytics-lab\dados\respondentes.csv"),[Delimiter=",", Columns=10, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"id_respondente", type text}, {"campus", type text}, {"operacao", type text}, {"modo_trabalho", type text}, {"tempo_casa_meses", Int64.Type}, {"nota_lideranca", Int64.Type}, {"nota_reconhecimento", Int64.Type}, {"nota_desenvolvimento", Int64.Type}, {"nota_bem_estar", Int64.Type}, {"nota_pertencimento", Int64.Type}}),
+				    #"Valor Substituído" = Table.ReplaceValue(#"Tipo Alterado","Back office","Backoffice",Replacer.ReplaceText,{"operacao"}),
+				    #"Valor Substituído1" = Table.ReplaceValue(#"Valor Substituído","presencial","Presencial",Replacer.ReplaceText,{"modo_trabalho"}),
+				    #"Valor Substituído2" = Table.ReplaceValue(#"Valor Substituído1","híbrido","Híbrido",Replacer.ReplaceText,{"modo_trabalho"}),
+				    #"Valor Substituído3" = Table.ReplaceValue(#"Valor Substituído2","remoto","Remoto",Replacer.ReplaceText,{"modo_trabalho"})
+				in
+				    #"Valor Substituído3"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

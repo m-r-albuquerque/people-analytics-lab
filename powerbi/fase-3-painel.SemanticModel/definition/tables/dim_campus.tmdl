@@ -1,0 +1,22 @@
+table dim_campus
+	lineageTag: c74f7727-9095-480f-9466-22ee51312a18
+
+	column campus
+		dataType: string
+		lineageTag: 907343b9-879c-4135-ac87-75d51f886248
+		summarizeBy: none
+		sourceColumn: campus
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_campus = m
+		mode: import
+		source =
+				let
+				    Fonte = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i45W8kssScxRitWJVgo+vDhfISCxNCcfzHUuLcosyUxKBHOcUnPyFTzyizKr8vNKUpViYwE=", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [campus = _t]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(Fonte,{{"campus", type text}})
+				in
+				    #"Tipo Alterado"
+
+	annotation PBI_ResultType = Table
+

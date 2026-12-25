@@ -1,0 +1,22 @@
+table dim_modo_trabalho
+	lineageTag: ba5bbfde-637a-4f7e-9c83-9c78befaf850
+
+	column modo_trabalho
+		dataType: string
+		lineageTag: f406a212-20fc-4282-8580-d8369873e58e
+		summarizeBy: none
+		sourceColumn: modo_trabalho
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_modo_trabalho = m
+		mode: import
+		source =
+				let
+				    Fonte = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i45WCihKLU7NS85MzFGK1YlW8ji8NqkoMyUfzAlKzc0vATJjAQ==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [modo_trabalho = _t]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(Fonte,{{"modo_trabalho", type text}})
+				in
+				    #"Tipo Alterado"
+
+	annotation PBI_ResultType = Table
+

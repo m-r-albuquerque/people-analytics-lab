@@ -6,3 +6,7 @@ __pycache__/
 .DS_Store
 .streamlit/secrets.toml
 python/resultado_diretoria.json
+**/.pbi/
+**/definition-backup-*/
+powerbi/aplicar_layout.py
+powerbi/fase-3-painel.pbix
