@@ -128,7 +128,7 @@ ferramenta de BI.
 
 | Contexto | Desenho indicado | Por quê |
 |---|---|---|
-| Avaliação de competência em BI / vaga que pede Power BI | Power BI | É a prova direta de modelo estrela e DAX |
+| Leitura de gestão em ferramenta de BI corporativa | Power BI | Modelo estrela e DAX inspecionáveis na ferramenta de mercado |
 | Auditoria de método e reprodução por terceiros | Streamlit | Código e dados abertos, sem licença |
 | Leitura executiva recorrente em área de negócio | Power BI | Filtro e página prontos, sem ambiente de código |
 | Análise com sobrevivência e incerteza desenhada | Streamlit | Kaplan-Meier e IC no mesmo artefato |
@@ -174,8 +174,10 @@ Regras da conferência:
   blocos (Streamlit) não são comparáveis entre si; cada um se confere
   contra a sua própria definição.
 
-**Estado da conferência.** O painel Streamlit já reproduz os valores
-de referência. As medidas DAX estão versionadas e corrigidas, mas a
-montagem do `.pbix` e a conferência medida a medida dentro do Power
-BI são o passo que fecha o desenho 1; até lá, o Power BI consta como
-desenho oficial em montagem, não como prova executada.
+**Estado da conferência.** Os dois desenhos estão executados e
+conferidos contra os valores de referência: o painel Streamlit
+reproduz a análise por código e o painel Power BI estendido, de cinco
+páginas, está montado sobre o mart estrela com medidas DAX
+versionadas e capturas publicadas em `powerbi/`. O Power BI consta
+como prova executada; o Streamlit segue como conferência
+reproduzível por código.

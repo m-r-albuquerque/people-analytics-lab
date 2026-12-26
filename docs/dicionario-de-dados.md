@@ -135,38 +135,26 @@ operações.
 - O painel reproduz os números da leitura da fase 2; painel que não
   reproduz a análise é decoração.
 
-## Fase 4 — dados/base_modelagem.csv; dados/lista_operacional_simulada.csv
+## Fase 4 — dados/admissoes.csv; fase-4/pipeline_fase4.py
 
-### base_modelagem.csv
-Admissões com janela completa de 90 dias (7.357 linhas), extraídas da
-base da fase 2 por `python/base_modelagem.py`. Só variáveis conhecidas
-na admissão entram como preditoras.
-
-| Campo | Descrição |
-|---|---|
-| id_funcionario, data_admissao | Identificador e data da admissão |
-| campus, operacao, modo_trabalho, escolaridade, salario_entrada | Variáveis de admissão (preditoras) |
-| saiu_90 | Alvo: 1 se houve desligamento até 90 dias, 0 caso contrário |
-
-### lista_operacional_simulada.csv
-Simulação de implantação sobre a safra de 2025 (2.056 linhas), gerada
-por `python/simulacao_implementacao.py`.
-
-| Campo | Descrição |
-|---|---|
-| id_funcionario, data_admissao, campus, modo_trabalho | Identificação e recorte da admissão |
-| prob | Probabilidade prevista de saída até 90 dias pelo modelo |
-| faixa | Faixa de risco dentro do recorte campus × modo: alta (topo de 20%), média (20–50%) ou baixa |
-| grupo | `acompanhamento` (score exibido, acompanhamento acionado) ou `controle` (20% sem exibição do score) |
-| acoes | Ações de acompanhamento previstas para a faixa e o grupo |
+O score de turnover em 90 dias lê a base da fase 2
+(`dados/admissoes.csv`) e deriva, dentro do pipeline, as três safras
+disjuntas do desenho vigente: treino (admissões de 2023), limiar
+(abr–dez/2024, só scores) e operação/teste (jan–02/out/2025, janela
+completa), com embargo de 90 dias entre elas. Só variáveis conhecidas
+na admissão entram como preditoras: campus, operação, modo de
+trabalho, escolaridade e faixa salarial de entrada. O alvo é o
+desligamento até 90 dias após a admissão. Desenho, resultados e
+reprodução em `fase-4/README.md` e `fase-4/model-card.md`.
 
 ### Regras da fase 4
-- Validação por corte temporal: treino anterior a 2025, teste de 2025
-  em diante.
-- Sinalização dentro de cada recorte campus × modo, nunca por limiar
-  global único; score alto vira acompanhamento, nunca veto.
-- Limiar e faixas são quantis da própria safra avaliada (leitura
-  retrospectiva); em operação, viriam da safra anterior fechada.
+
+- Limiar global herdado da safra anterior fechada (quantis congelados
+  em 2024-12-31); o teste nunca escolhe o próprio limiar.
+- Grupo de controle de 20% estratificado por faixa × campus × modo,
+  sorteado na admissão; efeito desenhado, não medido.
+- Score alto vira acompanhamento, nunca veto; cobertura por recorte
+  auditada como monitoramento, com concentração declarada.
 
 ## Fase 5 — dados/candidatas.csv
 

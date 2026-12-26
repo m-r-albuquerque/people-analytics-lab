@@ -96,12 +96,12 @@ sozinho, sem apresentação.
 **Uma tarde — fase a fase.** Leituras, scripts e painéis, na ordem
 dos atos:
 
-1. **Ouvir** — [`docs/fase-1-roteiro.md`](docs/fase-1-roteiro.md),
+1. **Ouvir** — [`docs/fase-1-desenho.md`](docs/fase-1-desenho.md),
    [`docs/dicionario-de-dados.md`](docs/dicionario-de-dados.md),
    [`docs/checklist-lgpd.md`](docs/checklist-lgpd.md),
    [`sql/`](sql/) e [`python/raking.py`](python/raking.py).
 2. **Medir** — [`docs/fase-2-leitura.md`](docs/fase-2-leitura.md),
-   [`docs/fase-2-roteiro.md`](docs/fase-2-roteiro.md) e
+   [`docs/fase-2-desenho.md`](docs/fase-2-desenho.md) e
    [`python/gerar_admissoes_sinteticas.py`](python/gerar_admissoes_sinteticas.py).
 3. **Ver junto** — [`docs/fase-3-leitura.md`](docs/fase-3-leitura.md), o painel em [`python/painel_coortes.py`](python/painel_coortes.py) e o painel Power BI em [`powerbi/README.md`](powerbi/README.md), com capturas das cinco páginas.
 4. **Agir sem vetar** — [`fase-4/README.md`](fase-4/README.md), com [leitura executiva](fase-4/leitura-executiva.md), [model card](fase-4/model-card.md), pipeline e testes em [`fase-4/`](fase-4/) e apresentações executiva e técnica em [`fase-4/apresentacoes/`](fase-4/apresentacoes/). Score de turnover em 90 dias com três safras disjuntas, embargo, limiar herdado da safra anterior e controle estratificado: AUC 0,577, no teto do oráculo, e empate prático com a regra simples na mesma capacidade (11,24 × 11,33 casos capturados por 100).

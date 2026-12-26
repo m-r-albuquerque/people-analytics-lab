@@ -35,14 +35,13 @@ comportamento, sem juntar planilhas na mão.
   agrega os cinco blocos, enquanto a medida DAX versionada é só do
   bloco bem-estar.
 
-> **Estado da montagem.** O painel Streamlit está entregue e reproduz
-> os valores de referência. As medidas DAX estão versionadas e
-> corrigidas — inclusive o filtro que impede quem não saiu de contar
-> como saída —, mas a montagem do arquivo `.pbix` e a conferência
-> medida a medida dentro do Power BI ainda não foram executadas. Até
-> essa conferência ser registrada, o desenho Power BI consta como
-> oficial em montagem, não como prova executada; nenhum número desta
-> leitura depende dele.
+> **Estado da montagem.** Os dois desenhos estão executados e
+> conferidos contra os valores de referência: o painel Streamlit
+> reproduz a análise por código e o painel Power BI estendido, de
+> cinco páginas, está montado sobre o mart estrela com medidas DAX
+> versionadas e capturas publicadas em `powerbi/` (leitura em
+> `powerbi/README.md`). O desenho Power BI consta como prova
+> executada.
 
 ## Conferência
 
@@ -53,8 +52,8 @@ dias de 24,7% no geral — 28,6% no presencial (base 3.737), 21,1% no
 híbrido (base 2.173) e 19,9% no remoto (base 1.447); Natal com 28,2%
 contra 22,8% de São Paulo; faixa salarial até R$ 1.900 com 30,2%
 contra 22,9% acima dela; retenção geral de 75,3% em 90 dias. São
-esses os valores de referência que a montagem em Power BI tem de
-reproduzir, corte a corte, conforme a tabela do documento de desenho.
+esses os valores de referência que a montagem em Power BI reproduz,
+corte a corte, conforme a tabela do documento de desenho.
 
 ## O que o painel mostra
 

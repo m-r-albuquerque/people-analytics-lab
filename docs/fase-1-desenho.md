@@ -1,7 +1,7 @@
 # Fase 1 — pipeline SQL de survey
 
 ## Objetivo
-Provar, em SQL executável, o ciclo completo de uma pesquisa de clima: ingestão, limpeza, mart analítico, margem de erro, ponderação por não-resposta e proteção de células pequenas.
+Executar, em SQL, o ciclo completo de uma pesquisa de clima: ingestão, limpeza, mart analítico, margem de erro, ponderação por não-resposta e proteção de células pequenas.
 
 ## Passos
 1. Gerar base sintética de respondentes (Python, seed fixa) com campus, operação, modo de trabalho, tempo de casa e respostas Likert.
